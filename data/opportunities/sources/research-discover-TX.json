@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-16",
+  "generatedAt": "2026-11-30",
   "scope": "TX",
   "job": "discover",
-  "topic": "creative-hands",
+  "topic": "health",
   "updates": [],
   "additions": [
     {
@@ -157,6 +157,97 @@
       "lastVerified": "2026-11-16",
       "source": "web-research",
       "evidenceUrl": "https://pvfa.tamu.edu/academics/visualization-program/viz-camp"
+    },
+    {
+      "states": [
+        "TX"
+      ],
+      "recurring": true,
+      "lastVerified": "2026-11-30",
+      "source": "web-research",
+      "id": "md-anderson-catalyst-hs-summer-program",
+      "title": "MD Anderson CATALYST High School Summer Program",
+      "org": "UT MD Anderson Cancer Center",
+      "type": "research",
+      "location": "Houston, TX",
+      "grades": [
+        12
+      ],
+      "minAge": 18,
+      "cost": "stipend",
+      "costNote": "$7,200 stipend for 10 weeks (taxable); no program fee listed. Housing, transportation and meals are the student's own.",
+      "deadline": "2027-01-13",
+      "opens": "2026-11-16",
+      "cycle": "Summer 2027",
+      "status": "open",
+      "areas": [
+        "health",
+        "sci"
+      ],
+      "url": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/high-school-summer-program.html",
+      "description": "Paid summer program, June 7 to Aug 13, 2027, for Texas high school seniors who are 18+ and college-accepted for fall. No research experience needed; allied health interest preferred. Notifications Feb 23.",
+      "evidenceUrl": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/high-school-summer-program.html"
+    },
+    {
+      "states": [
+        "TX"
+      ],
+      "recurring": true,
+      "lastVerified": "2026-11-30",
+      "source": "web-research",
+      "id": "houston-methodist-summer-scholars",
+      "title": "Houston Methodist Summer Scholars Program",
+      "org": "Houston Methodist",
+      "type": "internship",
+      "location": "Houston, TX",
+      "grades": [
+        10,
+        11
+      ],
+      "cost": "varies",
+      "costNote": "Page lists no stipend or fee; application includes a statement of financial need",
+      "deadline": "2027-01-08",
+      "opens": "2026-12-01",
+      "cycle": "Summer 2027",
+      "status": "upcoming",
+      "areas": [
+        "health"
+      ],
+      "url": "https://www.houstonmethodist.org/about-us/office-of-culture-and-engagement/summer-scholarship-program/",
+      "description": "Ten-week full-time summer program, June 1 to Aug 6, 2027, for students entering their junior or senior year with a 3.0+ GPA. Applications open Dec 1, 2026.",
+      "evidenceUrl": "https://www.houstonmethodist.org/about-us/office-of-culture-and-engagement/summer-scholarship-program/"
+    },
+    {
+      "states": [
+        "TX"
+      ],
+      "recurring": true,
+      "lastVerified": "2026-11-30",
+      "source": "web-research",
+      "id": "cook-childrens-rise-star",
+      "title": "Duke-Cook Children's RISE-STAR Affiliate Program",
+      "org": "Cook Children's Medical Center",
+      "type": "research",
+      "location": "Fort Worth, TX",
+      "grades": [
+        10,
+        11,
+        12
+      ],
+      "minAge": 16,
+      "cost": "stipend",
+      "costNote": "Stipend provided; amount not published",
+      "deadline": "2027-01-04",
+      "opens": "2026-12-01",
+      "cycle": "Summer 2027",
+      "status": "upcoming",
+      "areas": [
+        "health",
+        "sci"
+      ],
+      "url": "https://dcri.org/duke-cook-childrens-rise-star-affiliate-program",
+      "description": "In-person clinical research program, June 7 to July 9, 2027, for Texas high school students 16+. Requires transcript, two recommendation letters and personal statement. Application cycle opens Dec 1, 2026.",
+      "evidenceUrl": "https://dcri.org/duke-cook-childrens-rise-star-affiliate-program"
     }
   ],
   "targetSuggestions": [
@@ -177,6 +268,18 @@
       "url": "https://www.txdot.gov/about/programs/civil-rights/transportation-industry-workforce-development/connecting-career-pathways/summer-transportation-camps.html",
       "kind": "summer-program",
       "note": "Statewide summer transportation camps; dates not published, contact ccp@txdot.gov"
+    },
+    {
+      "org": "UTHealth Houston McGovern Medical School",
+      "url": "https://med.uth.edu/professionalism/our-curricula/pathway-programs/impact-program-new/",
+      "kind": "research",
+      "note": "IMPACT week-long pathway program ($1,200; aid not confirmed)"
+    },
+    {
+      "org": "Baylor College of Medicine",
+      "url": "https://www.bcm.edu/about-us/community-engagement-health-equity/programs/saturday-morning-science/saturday-morning-science-summer-research-program",
+      "kind": "research",
+      "note": "Saturday Morning Science summer research; 2027 dates pending"
     }
   ]
 }
