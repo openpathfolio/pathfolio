@@ -18,7 +18,7 @@ const OPPORTUNITIES = [
   "cost": "stipend",
   "costNote": "Free, with stipend, room and board",
   "deadline": null,
-  "deadlineNote": "Usually mid-February",
+  "deadlineNote": "2027 program runs June 20 - Aug 5, 2027; application deadline not shown on the home page (usually mid-February), see Application Components page",
   "areas": [
    "sci",
    "eng",
@@ -30,8 +30,41 @@ const OPPORTUNITIES = [
   "url": "https://www.depts.ttu.edu/clarkscholars/",
   "description": "Highly selective 7-week summer research program for rising high school seniors (and recent graduates), pairing students with Texas Tech faculty in many fields.",
   "recurring": true,
-  "lastVerified": null,
-  "source": "curated"
+  "lastVerified": "2026-11-30",
+  "source": "curated",
+  "cycle": "Summer 2027",
+  "status": "unknown",
+  "evidenceUrl": "https://www.depts.ttu.edu/clarkscholars/"
+ },
+ {
+  "id": "apa-topss-student-competition",
+  "title": "APA TOPSS Competition for High School Psychology Students",
+  "org": "American Psychological Association",
+  "type": "competition",
+  "states": [
+   "US"
+  ],
+  "location": "Online",
+  "grades": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "cost": "free",
+  "deadline": null,
+  "cycle": "2027",
+  "deadlineNote": "Deadline listed as spring 2027; exact date and 2027 topic not yet published.",
+  "areas": [
+   "psych"
+  ],
+  "url": "https://www.apa.org/ed/precollege/topss/student-competition",
+  "description": "Individual high school students submit a short video grounded in psychological science on an annual topic. Up to three winners each receive a $300 award. A teacher must approve the submission; team entries are not accepted and international students may compete.",
+  "recurring": true,
+  "lastVerified": "2026-11-30",
+  "evidenceUrl": "https://www.apa.org/ed/precollege/topss/student-competition",
+  "status": "upcoming",
+  "source": "web-research"
  },
  {
   "id": "congressional-app-challenge",
@@ -100,6 +133,38 @@ const OPPORTUNITIES = [
   "recurring": true,
   "lastVerified": null,
   "source": "curated"
+ },
+ {
+  "states": [
+   "TX"
+  ],
+  "recurring": true,
+  "lastVerified": "2026-11-30",
+  "source": "web-research",
+  "id": "cook-childrens-rise-star",
+  "title": "Duke-Cook Children's RISE-STAR Affiliate Program",
+  "org": "Cook Children's Medical Center",
+  "type": "research",
+  "location": "Fort Worth, TX",
+  "grades": [
+   10,
+   11,
+   12
+  ],
+  "minAge": 16,
+  "cost": "stipend",
+  "costNote": "Stipend provided; amount not published",
+  "deadline": "2027-01-04",
+  "opens": "2026-12-01",
+  "cycle": "Summer 2027",
+  "status": "upcoming",
+  "areas": [
+   "health",
+   "sci"
+  ],
+  "url": "https://dcri.org/duke-cook-childrens-rise-star-affiliate-program",
+  "description": "In-person clinical research program, June 7 to July 9, 2027, for Texas high school students 16+. Requires transcript, two recommendation letters and personal statement. Application cycle opens Dec 1, 2026.",
+  "evidenceUrl": "https://dcri.org/duke-cook-childrens-rise-star-affiliate-program"
  },
  {
   "id": "eaa-chapter-35-air-academy-scholarship",
@@ -218,7 +283,7 @@ const OPPORTUNITIES = [
   "cost": "fee",
   "costNote": "Chapter membership dues",
   "deadline": null,
-  "deadlineNote": "Join in fall; area/state conferences in winter–spring",
+  "deadlineNote": "No 2027 dates on the home page; membership is through a school or local chapter. See the International Leadership Conference page for event dates",
   "areas": [
    "health",
    "nursing"
@@ -226,8 +291,39 @@ const OPPORTUNITIES = [
   "url": "https://hosa.org",
   "description": "Student organization with health-science competitions, leadership and service.",
   "recurring": true,
-  "lastVerified": null,
-  "source": "curated"
+  "lastVerified": "2026-11-30",
+  "source": "curated",
+  "status": "unknown",
+  "evidenceUrl": "https://hosa.org"
+ },
+ {
+  "states": [
+   "TX"
+  ],
+  "recurring": true,
+  "lastVerified": "2026-11-30",
+  "source": "web-research",
+  "id": "houston-methodist-summer-scholars",
+  "title": "Houston Methodist Summer Scholars Program",
+  "org": "Houston Methodist",
+  "type": "internship",
+  "location": "Houston, TX",
+  "grades": [
+   10,
+   11
+  ],
+  "cost": "varies",
+  "costNote": "Page lists no stipend or fee; application includes a statement of financial need",
+  "deadline": "2027-01-08",
+  "opens": "2026-12-01",
+  "cycle": "Summer 2027",
+  "status": "upcoming",
+  "areas": [
+   "health"
+  ],
+  "url": "https://www.houstonmethodist.org/about-us/office-of-culture-and-engagement/summer-scholarship-program/",
+  "description": "Ten-week full-time summer program, June 1 to Aug 6, 2027, for students entering their junior or senior year with a 3.0+ GPA. Applications open Dec 1, 2026.",
+  "evidenceUrl": "https://www.houstonmethodist.org/about-us/office-of-culture-and-engagement/summer-scholarship-program/"
  },
  {
   "id": "john-locke-essay",
@@ -282,7 +378,7 @@ const OPPORTUNITIES = [
   "cost": "free",
   "costNote": "No publication fee",
   "deadline": null,
-  "deadlineNote": "Rolling submissions",
+  "deadlineNote": "Rolling submissions; no fixed deadline published on the home page, see Submission Guidelines",
   "areas": [
    "sci",
    "health",
@@ -294,8 +390,40 @@ const OPPORTUNITIES = [
   "url": "https://emerginginvestigators.org",
   "description": "Peer-reviewed science journal for middle- and high-school research, mentored by graduate students.",
   "recurring": true,
-  "lastVerified": null,
-  "source": "curated"
+  "lastVerified": "2026-11-30",
+  "source": "curated",
+  "status": "open",
+  "evidenceUrl": "https://emerginginvestigators.org"
+ },
+ {
+  "states": [
+   "TX"
+  ],
+  "recurring": true,
+  "lastVerified": "2026-11-30",
+  "source": "web-research",
+  "id": "md-anderson-catalyst-hs-summer-program",
+  "title": "MD Anderson CATALYST High School Summer Program",
+  "org": "UT MD Anderson Cancer Center",
+  "type": "research",
+  "location": "Houston, TX",
+  "grades": [
+   12
+  ],
+  "minAge": 18,
+  "cost": "stipend",
+  "costNote": "$7,200 stipend for 10 weeks (taxable); no program fee listed. Housing, transportation and meals are the student's own.",
+  "deadline": "2027-01-13",
+  "opens": "2026-11-16",
+  "cycle": "Summer 2027",
+  "status": "open",
+  "areas": [
+   "health",
+   "sci"
+  ],
+  "url": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/high-school-summer-program.html",
+  "description": "Paid summer program, June 7 to Aug 13, 2027, for Texas high school seniors who are 18+ and college-accepted for fall. No research experience needed; allied health interest preferred. Notifications Feb 23.",
+  "evidenceUrl": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/high-school-summer-program.html"
  },
  {
   "id": "mit-bwsi",
@@ -455,6 +583,37 @@ const OPPORTUNITIES = [
   "recurring": true,
   "lastVerified": "2026-11-16",
   "evidenceUrl": "https://www.nps.gov/subjects/youthprograms/ycc.htm",
+  "status": "upcoming",
+  "source": "web-research"
+ },
+ {
+  "id": "nih-summer-internship-program",
+  "title": "NIH Summer Internship Program (graduating seniors)",
+  "org": "National Institutes of Health",
+  "type": "internship",
+  "states": [
+   "US"
+  ],
+  "location": "Bethesda, MD and other NIH campuses (in person)",
+  "grades": [
+   12
+  ],
+  "minAge": 17,
+  "cost": "stipend",
+  "costNote": "Paid stipend; amount depends on education level. NIH does not provide housing.",
+  "deadline": "2027-01-26",
+  "cycle": "2027",
+  "deadlineNote": "Closes Jan 26, 2027 at 12 p.m. ET; reference letters due Feb 2, 2027. Internship runs between May 10 and Aug 31, 2027.",
+  "areas": [
+   "health",
+   "sci",
+   "psych"
+  ],
+  "url": "https://www.training.nih.gov/research-training/hs/hs-sip/histep",
+  "description": "Full-time in-person biomedical, behavioral or social science research internship in an NIH lab. Graduating high school seniors qualify if they are U.S. citizens or permanent residents, are 18 by Sept 30, 2027, or are 17 on June 1 and live within 40 miles of an NIH campus.",
+  "recurring": true,
+  "lastVerified": "2026-11-30",
+  "evidenceUrl": "https://www.training.nih.gov/research-training/hs/hs-sip/histep",
   "status": "upcoming",
   "source": "web-research"
  },
@@ -714,7 +873,7 @@ const OPPORTUNITIES = [
   "cost": "free",
   "costNote": "Through school/regional fairs",
   "deadline": null,
-  "deadlineNote": "2027 fair is April 2-3, 2027; registration deadline not confirmed on the home page",
+  "deadlineNote": "2027 fair is April 2-3, 2027 (home page also says 'each March'); students must first qualify at a regional fair; no registration deadline published on the home page",
   "areas": [
    "sci",
    "eng",
@@ -726,7 +885,7 @@ const OPPORTUNITIES = [
   "url": "https://txsef.tamu.edu/",
   "description": "Texas' statewide science fair. Top high-school projects advance to Regeneron ISEF.",
   "recurring": true,
-  "lastVerified": "2026-11-16",
+  "lastVerified": "2026-11-30",
   "source": "curated",
   "cycle": "2026-27",
   "status": "unknown",
@@ -821,10 +980,11 @@ const OPPORTUNITIES = [
   "url": "https://www.utsouthwestern.edu/education/programs/stars/programs/summer-research-opportunities.html",
   "description": "Eight-week, non-residential biomedical research program in a UT Southwestern lab with a faculty host. For North Texas juniors, 16+ by June 1, with no prior research experience. Students present results at the end.",
   "recurring": true,
-  "lastVerified": "2026-11-16",
+  "lastVerified": "2026-11-30",
   "evidenceUrl": "https://www.utsouthwestern.edu/education/programs/stars/programs/summer-research-opportunities.html",
   "status": "open",
-  "source": "web-research"
+  "source": "web-research",
+  "deadlineNote": "Applications open Nov 16, 2026 and close Jan 22, 2027"
  },
  {
   "id": "wharton-investment",

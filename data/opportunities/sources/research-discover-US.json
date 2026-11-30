@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-16",
+  "generatedAt": "2026-11-30",
   "scope": "US",
   "job": "discover",
-  "topic": "creative-hands (Arts, design, media, agriculture, environment, aviation & skilled trades)",
+  "topic": "health (Health, medicine, life sciences & psychology)",
   "updates": [],
   "additions": [
     {
@@ -201,6 +201,67 @@
       "lastVerified": "2026-11-16",
       "evidenceUrl": "https://www.nationalflightacademy.com/",
       "source": "web-research"
+    },
+    {
+      "id": "apa-topss-student-competition",
+      "title": "APA TOPSS Competition for High School Psychology Students",
+      "org": "American Psychological Association",
+      "type": "competition",
+      "states": [
+        "US"
+      ],
+      "location": "Online",
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "cost": "free",
+      "deadline": null,
+      "cycle": "2027",
+      "deadlineNote": "Deadline listed as spring 2027; exact date and 2027 topic not yet published.",
+      "areas": [
+        "psych"
+      ],
+      "url": "https://www.apa.org/ed/precollege/topss/student-competition",
+      "description": "Individual high school students submit a short video grounded in psychological science on an annual topic. Up to three winners each receive a $300 award. A teacher must approve the submission; team entries are not accepted and international students may compete.",
+      "recurring": true,
+      "lastVerified": "2026-11-30",
+      "evidenceUrl": "https://www.apa.org/ed/precollege/topss/student-competition",
+      "status": "upcoming",
+      "source": "web-research"
+    },
+    {
+      "id": "nih-summer-internship-program",
+      "title": "NIH Summer Internship Program (graduating seniors)",
+      "org": "National Institutes of Health",
+      "type": "internship",
+      "states": [
+        "US"
+      ],
+      "location": "Bethesda, MD and other NIH campuses (in person)",
+      "grades": [
+        12
+      ],
+      "minAge": 17,
+      "cost": "stipend",
+      "costNote": "Paid stipend; amount depends on education level. NIH does not provide housing.",
+      "deadline": "2027-01-26",
+      "cycle": "2027",
+      "deadlineNote": "Closes Jan 26, 2027 at 12 p.m. ET; reference letters due Feb 2, 2027. Internship runs between May 10 and Aug 31, 2027.",
+      "areas": [
+        "health",
+        "sci",
+        "psych"
+      ],
+      "url": "https://www.training.nih.gov/research-training/hs/hs-sip/histep",
+      "description": "Full-time in-person biomedical, behavioral or social science research internship in an NIH lab. Graduating high school seniors qualify if they are U.S. citizens or permanent residents, are 18 by Sept 30, 2027, or are 17 on June 1 and live within 40 miles of an NIH campus.",
+      "recurring": true,
+      "lastVerified": "2026-11-30",
+      "evidenceUrl": "https://www.training.nih.gov/research-training/hs/hs-sip/histep",
+      "status": "upcoming",
+      "source": "web-research"
     }
   ],
   "targetSuggestions": [
@@ -227,6 +288,18 @@
       "url": "https://www.nationalflightacademy.com/",
       "kind": "summer-program",
       "note": "Aviation immersion program for grades 6-12 with registration and funding info."
+    },
+    {
+      "org": "NIH Office of Intramural Training & Education",
+      "url": "https://www.training.nih.gov/research-training/hs/hs-sip/histep",
+      "kind": "internship",
+      "note": "Official NIH Summer Internship Program page with yearly deadlines."
+    },
+    {
+      "org": "American Psychological Association",
+      "url": "https://www.apa.org/ed/precollege/topss/student-competition",
+      "kind": "competition",
+      "note": "Annual TOPSS psychology video competition for high school students."
     }
   ]
 }
