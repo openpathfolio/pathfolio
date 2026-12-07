@@ -18,7 +18,7 @@ const OPPORTUNITIES = [
   "cost": "stipend",
   "costNote": "Free, with stipend, room and board",
   "deadline": null,
-  "deadlineNote": "Usually mid-February",
+  "deadlineNote": "Summer 2027 program runs June 20 to Aug 5, 2027; application deadline not shown on the main page (usually mid-February). Check Application Components page.",
   "areas": [
    "sci",
    "eng",
@@ -30,8 +30,11 @@ const OPPORTUNITIES = [
   "url": "https://www.depts.ttu.edu/clarkscholars/",
   "description": "Highly selective 7-week summer research program for rising high school seniors (and recent graduates), pairing students with Texas Tech faculty in many fields.",
   "recurring": true,
-  "lastVerified": null,
-  "source": "curated"
+  "lastVerified": "2026-12-07",
+  "source": "curated",
+  "cycle": "Summer 2027",
+  "status": "unknown",
+  "evidenceUrl": "https://www.depts.ttu.edu/clarkscholars/"
  },
  {
   "id": "congressional-app-challenge",
@@ -200,6 +203,38 @@ const OPPORTUNITIES = [
   "source": "curated"
  },
  {
+  "id": "high-school-fed-challenge",
+  "title": "High School Fed Challenge",
+  "org": "Federal Reserve Banks (New York Fed)",
+  "type": "competition",
+  "states": [
+   "US"
+  ],
+  "location": "Online submission; school teams",
+  "grades": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "cost": "free",
+  "costNote": "No cost listed on the program page; confirm with the New York Fed economic education team.",
+  "deadline": "2027-02-15",
+  "cycle": "2026-27",
+  "deadlineNote": "Faculty advisors register teams by Feb 15, 2027; papers due Mar 15, 2027.",
+  "areas": [
+   "business",
+   "psych"
+  ],
+  "url": "https://newyorkfed.org/outreach-and-education/high-school/high-school-fed-challenge",
+  "description": "National team competition on the economy and monetary policy. The 2026-27 theme is the Economics of Housing. A faculty advisor registers one team per school; results are announced in May 2027.",
+  "recurring": true,
+  "lastVerified": "2026-12-07",
+  "evidenceUrl": "https://newyorkfed.org/outreach-and-education/high-school/high-school-fed-challenge",
+  "status": "open",
+  "source": "web-research"
+ },
+ {
   "id": "hosa",
   "title": "HOSA: Future Health Professionals",
   "org": "HOSA",
@@ -248,7 +283,7 @@ const OPPORTUNITIES = [
   "cost": "free",
   "costNote": "Free to enter",
   "deadline": null,
-  "deadlineNote": "Usually late June",
+  "deadlineNote": "2026 Global Essay Prize closed (submissions were due May 31, 2026); 2027 dates not yet announced. Registration ran Feb-Mar in 2026.",
   "areas": [
    "law",
    "psych",
@@ -257,8 +292,11 @@ const OPPORTUNITIES = [
   "url": "https://www.johnlockeinstitute.com/essay-competition",
   "description": "Essays in philosophy, politics, economics, history, psychology, theology and law.",
   "recurring": true,
-  "lastVerified": null,
-  "source": "curated"
+  "lastVerified": "2026-12-07",
+  "source": "curated",
+  "cycle": "2026",
+  "status": "unknown",
+  "evidenceUrl": "https://www.johnlockeinstitute.com/essay-competition"
  },
  {
   "id": "jei",
@@ -296,6 +334,63 @@ const OPPORTUNITIES = [
   "recurring": true,
   "lastVerified": null,
   "source": "curated"
+ },
+ {
+  "id": "mccombs-dynamc-accounting",
+  "title": "McCombs DYNAMC Accounting Careers Program",
+  "org": "McCombs School of Business, UT Austin",
+  "type": "summer-program",
+  "states": [
+   "TX"
+  ],
+  "location": "Austin, TX",
+  "grades": [
+   10,
+   11
+  ],
+  "cost": "free",
+  "costNote": "Free; tuition, food and housing covered. Travel to campus is the student's cost.",
+  "deadline": "2027-02-01",
+  "opens": "2026-11-01",
+  "cycle": "Summer 2027",
+  "status": "open",
+  "areas": [
+   "business"
+  ],
+  "url": "https://www.mccombs.utexas.edu/undergraduate-programs/bba/academics/summer-high-school-programs/",
+  "description": "Residential program at UT Austin, June 20-25, 2027, introducing Texas sophomores and juniors to accounting majors and careers, supported by Ernst & Young. Supplemental materials due Feb 8, 2027; decisions by mid-April.",
+  "recurring": true,
+  "lastVerified": "2026-12-07",
+  "source": "web-research",
+  "evidenceUrl": "https://www.mccombs.utexas.edu/undergraduate-programs/bba/academics/summer-high-school-programs/"
+ },
+ {
+  "id": "mccombs-future-executive-academy",
+  "title": "McCombs Future Executive Academy (MFEA)",
+  "org": "McCombs School of Business, UT Austin",
+  "type": "summer-program",
+  "states": [
+   "TX"
+  ],
+  "location": "Austin, TX",
+  "grades": [
+   11
+  ],
+  "cost": "free",
+  "costNote": "Free; tuition, food and housing covered. Travel to campus is the student's cost.",
+  "deadline": "2027-02-01",
+  "opens": "2026-11-01",
+  "cycle": "Summer 2027",
+  "status": "open",
+  "areas": [
+   "business"
+  ],
+  "url": "https://www.mccombs.utexas.edu/undergraduate-programs/bba/academics/summer-high-school-programs/",
+  "description": "Week-long residential business program on the UT Austin campus, June 6-11, 2027, for Texas high school juniors. Workshops, networking, a case competition and mentoring. Supplemental materials due Feb 8, 2027; decisions by mid-April.",
+  "recurring": true,
+  "lastVerified": "2026-12-07",
+  "source": "web-research",
+  "evidenceUrl": "https://www.mccombs.utexas.edu/undergraduate-programs/bba/academics/summer-high-school-programs/"
  },
  {
   "id": "mit-bwsi",
@@ -629,6 +724,34 @@ const OPPORTUNITIES = [
   "source": "web-research"
  },
  {
+  "id": "mccombs-subiendo-academy",
+  "title": "Subiendo: The Academy for Rising Leaders (McCombs)",
+  "org": "McCombs School of Business, UT Austin",
+  "type": "summer-program",
+  "states": [
+   "TX"
+  ],
+  "location": "Austin, TX",
+  "grades": [
+   11
+  ],
+  "cost": "free",
+  "costNote": "Free; tuition, food, housing and travel covered.",
+  "deadline": "2027-02-01",
+  "opens": "2026-11-01",
+  "cycle": "Summer 2027",
+  "status": "open",
+  "areas": [
+   "business"
+  ],
+  "url": "https://www.mccombs.utexas.edu/undergraduate-programs/bba/academics/summer-high-school-programs/",
+  "description": "Five-day residential leadership program at UT Austin, June 13-17, 2027, for Texas high school juniors. Includes a case competition and mentoring. Supplemental materials due Feb 8, 2027; decisions by mid-April.",
+  "recurring": true,
+  "lastVerified": "2026-12-07",
+  "source": "web-research",
+  "evidenceUrl": "https://www.mccombs.utexas.edu/undergraduate-programs/bba/academics/summer-high-school-programs/"
+ },
+ {
   "id": "tamu-viz-summer-camp",
   "title": "Texas A&M VIZ Summer Camp",
   "org": "Texas A&M University, Department of Visualization",
@@ -765,6 +888,66 @@ const OPPORTUNITIES = [
   "deadlineNote": "Entries must be postmarked by Feb 27, 2027; 2027 theme Texas in Flight"
  },
  {
+  "id": "senate-page-program",
+  "title": "U.S. Senate Page Program",
+  "org": "U.S. Senate",
+  "type": "internship",
+  "states": [
+   "US"
+  ],
+  "location": "Washington, DC",
+  "grades": [
+   11,
+   12
+  ],
+  "minAge": 16,
+  "cost": "varies",
+  "costNote": "Pay and housing details are not on the application page; confirm with the sponsoring senator office and pageprogram.senate.gov.",
+  "deadline": null,
+  "cycle": "Summer 2027",
+  "deadlineNote": "Each senator office sets its own deadline; Summer 2027 sessions (June and July) are TBA and deadlines were not yet published.",
+  "areas": [
+   "law"
+  ],
+  "url": "https://pageprogram.senate.gov/apply/",
+  "description": "Rising juniors and seniors (summer) or juniors (semester) serve as Senate pages. Must be 16-17, U.S. citizens or permanent residents, with a 3.0 GPA. Apply through a senator office, not the Page Program.",
+  "recurring": true,
+  "lastVerified": "2026-12-07",
+  "evidenceUrl": "https://pageprogram.senate.gov/apply/",
+  "status": "unknown",
+  "source": "web-research"
+ },
+ {
+  "id": "ussyp",
+  "title": "United States Senate Youth Program",
+  "org": "The Hearst Foundations / U.S. Senate",
+  "type": "scholarship",
+  "states": [
+   "US"
+  ],
+  "location": "Washington, DC (Washington Week)",
+  "grades": [
+   11,
+   12
+  ],
+  "cost": "free",
+  "costNote": "Hearst Foundations cover transportation, hotel and meals; each delegate also receives a $12,500 undergraduate scholarship.",
+  "deadline": null,
+  "cycle": "2027",
+  "deadlineNote": "Selection is through each state education agency with its own deadline (2027 deadlines were in October 2026 and have passed). 2028 applications usually open in early fall 2027.",
+  "areas": [
+   "law",
+   "business"
+  ],
+  "url": "https://ussenateyouth.org/",
+  "description": "Two student leaders per state, DC and DoDEA are selected for Washington Week (March 6-13, 2027): meetings with senators, Supreme Court justices and officials. Applicants must hold elected or appointed student leadership roles.",
+  "recurring": true,
+  "lastVerified": "2026-12-07",
+  "evidenceUrl": "https://ussenateyouth.org/",
+  "status": "closed",
+  "source": "web-research"
+ },
+ {
   "id": "usaco",
   "title": "USA Computing Olympiad (USACO)",
   "org": "USACO",
@@ -845,15 +1028,18 @@ const OPPORTUNITIES = [
   "cost": "free",
   "costNote": "Free",
   "deadline": null,
-  "deadlineNote": "Registration usually in early fall",
+  "deadlineNote": "2026-27 registration closed Sep 11, 2026; team rosters were due Oct 9, 2026. Next cycle dates not yet announced.",
   "areas": [
    "business"
   ],
   "url": "https://globalyouth.wharton.upenn.edu/competitions/",
   "description": "Teams manage a virtual portfolio and present an investment strategy.",
   "recurring": true,
-  "lastVerified": null,
-  "source": "curated"
+  "lastVerified": "2026-12-07",
+  "source": "curated",
+  "cycle": "2026-27",
+  "status": "closed",
+  "evidenceUrl": "https://globalyouth.wharton.upenn.edu/competitions/investment-competition/register-now/"
  },
  {
   "id": "youngarts-national-arts-competition",

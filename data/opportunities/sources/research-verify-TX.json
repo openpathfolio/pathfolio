@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16",
+  "generatedAt": "2026-12-07",
   "scope": "TX",
   "job": "verify",
   "updates": [
@@ -54,7 +54,7 @@
   "skipped": [
     {
       "id": "utsw-stars-summer-research",
-      "reason": "outside creative-hands topic; not re-checked this run"
+      "reason": "no business-public topic listings in TX scope; not re-checked this run"
     }
   ]
 }
