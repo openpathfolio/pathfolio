@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-16",
+  "generatedAt": "2026-12-07",
   "scope": "TX",
   "job": "discover",
-  "topic": "creative-hands",
+  "topic": "business-public",
   "updates": [],
   "additions": [
     {
@@ -157,6 +157,91 @@
       "lastVerified": "2026-11-16",
       "source": "web-research",
       "evidenceUrl": "https://pvfa.tamu.edu/academics/visualization-program/viz-camp"
+    },
+    {
+      "id": "mccombs-future-executive-academy",
+      "title": "McCombs Future Executive Academy (MFEA)",
+      "org": "McCombs School of Business, UT Austin",
+      "type": "summer-program",
+      "states": [
+        "TX"
+      ],
+      "location": "Austin, TX",
+      "grades": [
+        11
+      ],
+      "cost": "free",
+      "costNote": "Free; tuition, food and housing covered. Travel to campus is the student's cost.",
+      "deadline": "2027-02-01",
+      "opens": "2026-11-01",
+      "cycle": "Summer 2027",
+      "status": "open",
+      "areas": [
+        "business"
+      ],
+      "url": "https://www.mccombs.utexas.edu/undergraduate-programs/bba/academics/summer-high-school-programs/",
+      "description": "Week-long residential business program on the UT Austin campus, June 6-11, 2027, for Texas high school juniors. Workshops, networking, a case competition and mentoring. Supplemental materials due Feb 8, 2027; decisions by mid-April.",
+      "recurring": true,
+      "lastVerified": "2026-12-07",
+      "source": "web-research",
+      "evidenceUrl": "https://www.mccombs.utexas.edu/undergraduate-programs/bba/academics/summer-high-school-programs/"
+    },
+    {
+      "id": "mccombs-subiendo-academy",
+      "title": "Subiendo: The Academy for Rising Leaders (McCombs)",
+      "org": "McCombs School of Business, UT Austin",
+      "type": "summer-program",
+      "states": [
+        "TX"
+      ],
+      "location": "Austin, TX",
+      "grades": [
+        11
+      ],
+      "cost": "free",
+      "costNote": "Free; tuition, food, housing and travel covered.",
+      "deadline": "2027-02-01",
+      "opens": "2026-11-01",
+      "cycle": "Summer 2027",
+      "status": "open",
+      "areas": [
+        "business"
+      ],
+      "url": "https://www.mccombs.utexas.edu/undergraduate-programs/bba/academics/summer-high-school-programs/",
+      "description": "Five-day residential leadership program at UT Austin, June 13-17, 2027, for Texas high school juniors. Includes a case competition and mentoring. Supplemental materials due Feb 8, 2027; decisions by mid-April.",
+      "recurring": true,
+      "lastVerified": "2026-12-07",
+      "source": "web-research",
+      "evidenceUrl": "https://www.mccombs.utexas.edu/undergraduate-programs/bba/academics/summer-high-school-programs/"
+    },
+    {
+      "id": "mccombs-dynamc-accounting",
+      "title": "McCombs DYNAMC Accounting Careers Program",
+      "org": "McCombs School of Business, UT Austin",
+      "type": "summer-program",
+      "states": [
+        "TX"
+      ],
+      "location": "Austin, TX",
+      "grades": [
+        10,
+        11
+      ],
+      "cost": "free",
+      "costNote": "Free; tuition, food and housing covered. Travel to campus is the student's cost.",
+      "deadline": "2027-02-01",
+      "opens": "2026-11-01",
+      "cycle": "Summer 2027",
+      "status": "open",
+      "areas": [
+        "business"
+      ],
+      "url": "https://www.mccombs.utexas.edu/undergraduate-programs/bba/academics/summer-high-school-programs/",
+      "description": "Residential program at UT Austin, June 20-25, 2027, introducing Texas sophomores and juniors to accounting majors and careers, supported by Ernst & Young. Supplemental materials due Feb 8, 2027; decisions by mid-April.",
+      "recurring": true,
+      "lastVerified": "2026-12-07",
+      "source": "web-research",
+      "evidenceUrl": "https://www.mccombs.utexas.edu/undergraduate-programs/bba/academics/summer-high-school-programs/"
     }
   ],
   "targetSuggestions": [
@@ -177,6 +262,12 @@
       "url": "https://www.txdot.gov/about/programs/civil-rights/transportation-industry-workforce-development/connecting-career-pathways/summer-transportation-camps.html",
       "kind": "summer-program",
       "note": "Statewide summer transportation camps; dates not published, contact ccp@txdot.gov"
+    },
+    {
+      "org": "McCombs School of Business, UT Austin",
+      "url": "https://www.mccombs.utexas.edu/undergraduate-programs/bba/academics/summer-high-school-programs/",
+      "kind": "summer-program",
+      "note": "Free summer business programs for Texas juniors (MFEA, Subiendo, DYNAMC)"
     }
   ]
 }

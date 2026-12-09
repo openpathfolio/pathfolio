@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-16",
+  "generatedAt": "2026-12-07",
   "scope": "US",
   "job": "discover",
-  "topic": "creative-hands (Arts, design, media, agriculture, environment, aviation & skilled trades)",
+  "topic": "business-public (Business, finance, law, government & education)",
   "updates": [],
   "additions": [
     {
@@ -201,6 +201,98 @@
       "lastVerified": "2026-11-16",
       "evidenceUrl": "https://www.nationalflightacademy.com/",
       "source": "web-research"
+    },
+    {
+      "id": "ussyp",
+      "title": "United States Senate Youth Program",
+      "org": "The Hearst Foundations / U.S. Senate",
+      "type": "scholarship",
+      "states": [
+        "US"
+      ],
+      "location": "Washington, DC (Washington Week)",
+      "grades": [
+        11,
+        12
+      ],
+      "cost": "free",
+      "costNote": "Hearst Foundations cover transportation, hotel and meals; each delegate also receives a $12,500 undergraduate scholarship.",
+      "deadline": null,
+      "cycle": "2027",
+      "deadlineNote": "Selection is through each state education agency with its own deadline (2027 deadlines were in October 2026 and have passed). 2028 applications usually open in early fall 2027.",
+      "areas": [
+        "law",
+        "business"
+      ],
+      "url": "https://ussenateyouth.org/",
+      "description": "Two student leaders per state, DC and DoDEA are selected for Washington Week (March 6-13, 2027): meetings with senators, Supreme Court justices and officials. Applicants must hold elected or appointed student leadership roles.",
+      "recurring": true,
+      "lastVerified": "2026-12-07",
+      "evidenceUrl": "https://ussenateyouth.org/",
+      "status": "closed",
+      "source": "web-research"
+    },
+    {
+      "id": "senate-page-program",
+      "title": "U.S. Senate Page Program",
+      "org": "U.S. Senate",
+      "type": "internship",
+      "states": [
+        "US"
+      ],
+      "location": "Washington, DC",
+      "grades": [
+        11,
+        12
+      ],
+      "minAge": 16,
+      "cost": "varies",
+      "costNote": "Pay and housing details are not on the application page; confirm with the sponsoring senator office and pageprogram.senate.gov.",
+      "deadline": null,
+      "cycle": "Summer 2027",
+      "deadlineNote": "Each senator office sets its own deadline; Summer 2027 sessions (June and July) are TBA and deadlines were not yet published.",
+      "areas": [
+        "law"
+      ],
+      "url": "https://pageprogram.senate.gov/apply/",
+      "description": "Rising juniors and seniors (summer) or juniors (semester) serve as Senate pages. Must be 16-17, U.S. citizens or permanent residents, with a 3.0 GPA. Apply through a senator office, not the Page Program.",
+      "recurring": true,
+      "lastVerified": "2026-12-07",
+      "evidenceUrl": "https://pageprogram.senate.gov/apply/",
+      "status": "unknown",
+      "source": "web-research"
+    },
+    {
+      "id": "high-school-fed-challenge",
+      "title": "High School Fed Challenge",
+      "org": "Federal Reserve Banks (New York Fed)",
+      "type": "competition",
+      "states": [
+        "US"
+      ],
+      "location": "Online submission; school teams",
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "cost": "free",
+      "costNote": "No cost listed on the program page; confirm with the New York Fed economic education team.",
+      "deadline": "2027-02-15",
+      "cycle": "2026-27",
+      "deadlineNote": "Faculty advisors register teams by Feb 15, 2027; papers due Mar 15, 2027.",
+      "areas": [
+        "business",
+        "psych"
+      ],
+      "url": "https://newyorkfed.org/outreach-and-education/high-school/high-school-fed-challenge",
+      "description": "National team competition on the economy and monetary policy. The 2026-27 theme is the Economics of Housing. A faculty advisor registers one team per school; results are announced in May 2027.",
+      "recurring": true,
+      "lastVerified": "2026-12-07",
+      "evidenceUrl": "https://newyorkfed.org/outreach-and-education/high-school/high-school-fed-challenge",
+      "status": "open",
+      "source": "web-research"
     }
   ],
   "targetSuggestions": [
@@ -227,6 +319,30 @@
       "url": "https://www.nationalflightacademy.com/",
       "kind": "summer-program",
       "note": "Aviation immersion program for grades 6-12 with registration and funding info."
+    },
+    {
+      "org": "U.S. Senate Page Program",
+      "url": "https://pageprogram.senate.gov/apply/",
+      "kind": "internship",
+      "note": "Official eligibility and session dates; deadlines set by each senator office."
+    },
+    {
+      "org": "New York Fed High School Fed Challenge",
+      "url": "https://newyorkfed.org/outreach-and-education/high-school/high-school-fed-challenge",
+      "kind": "competition",
+      "note": "Annual national economics team competition; registration closes mid-February."
+    },
+    {
+      "org": "U.S. Chamber of Commerce Foundation National Civics Bee",
+      "url": "https://civics.uschamberfoundation.org",
+      "kind": "competition",
+      "note": "Civics essay competition; 2027 entry deadline Feb 2, 2027. Grade eligibility and prizes not confirmed, so not added yet."
+    },
+    {
+      "org": "United States Senate Youth Program",
+      "url": "https://ussenateyouth.org/",
+      "kind": "scholarship",
+      "note": "Hearst-funded Washington Week and $12,500 scholarship; state-run selection each fall."
     }
   ]
 }
