@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-16",
+  "generatedAt": "2026-12-21",
   "scope": "TX",
   "job": "discover",
-  "topic": "creative-hands",
+  "topic": "stem",
   "updates": [],
   "additions": [
     {
@@ -157,6 +157,97 @@
       "lastVerified": "2026-11-16",
       "source": "web-research",
       "evidenceUrl": "https://pvfa.tamu.edu/academics/visualization-program/viz-camp"
+    },
+    {
+      "id": "ut-austin-mite",
+      "title": "My Introduction to Engineering (MITE)",
+      "org": "UT Austin, Cockrell School of Engineering",
+      "type": "summer-program",
+      "states": [
+        "US"
+      ],
+      "location": "Austin, TX (residential)",
+      "grades": [
+        11
+      ],
+      "cost": "fee",
+      "costNote": "$500 per participant, due after acceptance; full or partial scholarships available",
+      "deadline": "2027-02-28",
+      "opens": "2026-12-01",
+      "cycle": "Summer 2027",
+      "areas": [
+        "eng"
+      ],
+      "url": "https://cockrell.utexas.edu/connect/k-12-outreach/mite/application",
+      "description": "Five-day residential engineering camp on the UT Austin campus for current juniors entering senior year in fall 2027. Requires Algebra II completed or in progress with a C or better, a transcript and written responses.",
+      "recurring": true,
+      "lastVerified": "2026-12-21",
+      "evidenceUrl": "https://cockrell.utexas.edu/connect/k-12-outreach/mite/application",
+      "status": "open",
+      "source": "web-research"
+    },
+    {
+      "id": "tamu-camp-soar",
+      "title": "Camp SOAR (Summer Opportunities in Aerospace Research)",
+      "org": "Texas A&M University, Aerospace Engineering",
+      "type": "summer-program",
+      "states": [
+        "US"
+      ],
+      "location": "College Station, TX (residential)",
+      "grades": [
+        10,
+        11
+      ],
+      "cost": "fee",
+      "costNote": "$1,150 per session including room and board; need-based scholarships available; $20 application fee",
+      "deadline": null,
+      "deadlineNote": "Deadline not published; applications open January 1, 2027",
+      "opens": "2027-01-01",
+      "cycle": "Summer 2027",
+      "areas": [
+        "eng",
+        "aviation"
+      ],
+      "url": "https://engineering.tamu.edu/aerospace/future-students/undergraduate/camp-soar.html",
+      "description": "Week-long residential aerospace research camp for students who will be high school juniors or seniors in fall 2027. Sessions June 13-18 and July 11-16, 2027. Application needs a transcript and an essay.",
+      "recurring": true,
+      "lastVerified": "2026-12-21",
+      "evidenceUrl": "https://engineering.tamu.edu/aerospace/future-students/undergraduate/camp-soar.html",
+      "status": "upcoming",
+      "source": "web-research"
+    },
+    {
+      "id": "ut-austin-hsra",
+      "title": "High School Research Academy (HSRA)",
+      "org": "UT Austin, Freshman Research Initiative",
+      "type": "research",
+      "states": [
+        "TX"
+      ],
+      "location": "Austin, TX",
+      "grades": [
+        10,
+        11,
+        12
+      ],
+      "minAge": 15,
+      "cost": "fee",
+      "costNote": "$4,500 tuition including UT course credit; limited need-based scholarships (stipend plus free tuition)",
+      "deadline": null,
+      "deadlineNote": "Applications due March 2027; opens mid-January 2027",
+      "cycle": "Summer 2027",
+      "areas": [
+        "sci",
+        "eng"
+      ],
+      "url": "https://fri.cns.utexas.edu/community-outreach/high-school-research-academy",
+      "description": "Five-week in-person research placement in a UT Austin lab, June 7 to July 14, 2027, earning UT course credit. Texas residents prioritized; applicants must be 15 by June 1, 2027. Housing and transport not provided.",
+      "recurring": true,
+      "lastVerified": "2026-12-21",
+      "evidenceUrl": "https://fri.cns.utexas.edu/community-outreach/high-school-research-academy",
+      "status": "upcoming",
+      "source": "web-research"
     }
   ],
   "targetSuggestions": [
@@ -177,6 +268,18 @@
       "url": "https://www.txdot.gov/about/programs/civil-rights/transportation-industry-workforce-development/connecting-career-pathways/summer-transportation-camps.html",
       "kind": "summer-program",
       "note": "Statewide summer transportation camps; dates not published, contact ccp@txdot.gov"
+    },
+    {
+      "org": "UT Austin Cockrell School of Engineering",
+      "url": "https://cockrell.utexas.edu/connect/k-12-outreach/mite/application",
+      "kind": "summer-program",
+      "note": "MITE and Longhorn Engineering Summer Camp"
+    },
+    {
+      "org": "UT Austin Computer Science",
+      "url": "https://www.cs.utexas.edu/engage/k-12-outreach/academies/all",
+      "kind": "summer-program",
+      "note": "Free residential CS Scholars Academies (2027 round closed Dec 20, 2026)"
     }
   ]
 }

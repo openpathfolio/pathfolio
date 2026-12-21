@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-16",
+  "generatedAt": "2026-12-21",
   "scope": "US",
   "job": "discover",
-  "topic": "creative-hands (Arts, design, media, agriculture, environment, aviation & skilled trades)",
+  "topic": "stem (Engineering, computing, math & physical sciences)",
   "updates": [],
   "additions": [
     {
@@ -201,6 +201,163 @@
       "lastVerified": "2026-11-16",
       "evidenceUrl": "https://www.nationalflightacademy.com/",
       "source": "web-research"
+    },
+    {
+      "id": "nih-summer-internship-program",
+      "title": "NIH Summer Internship Program (high school)",
+      "org": "National Institutes of Health",
+      "type": "internship",
+      "states": [
+        "US"
+      ],
+      "location": "NIH campuses, including Bethesda, MD",
+      "grades": [
+        12
+      ],
+      "cost": "stipend",
+      "costNote": "Paid stipend that varies by education level; NIH does not provide housing.",
+      "deadline": "2027-01-26",
+      "cycle": "2027",
+      "deadlineNote": "Application closes noon ET; reference letters due Feb 2, 2027. Internship runs between May 10 and Aug 31, 2027.",
+      "areas": [
+        "health",
+        "sci",
+        "eng"
+      ],
+      "url": "https://www.training.nih.gov/programs/sip",
+      "description": "Full-time, in-person summer research internship in an NIH lab. Applicants must be U.S. citizens or permanent residents who are 18 by Sept 30, 2027 and enrolled at least half-time as high school seniors; 17-year-olds living within 40 miles of an NIH campus may qualify.",
+      "status": "open",
+      "lastVerified": "2026-12-21",
+      "source": "web-research",
+      "recurring": true,
+      "evidenceUrl": "https://www.training.nih.gov/programs/sip"
+    },
+    {
+      "id": "ornl-next-generation-stem-internship",
+      "title": "Next Generation STEM Internship (Oak Ridge National Laboratory)",
+      "org": "Oak Ridge National Laboratory",
+      "type": "internship",
+      "states": [
+        "TN"
+      ],
+      "location": "Oak Ridge, TN",
+      "grades": [
+        11,
+        12
+      ],
+      "minAge": 16,
+      "cost": "stipend",
+      "costNote": "$500 per week stipend.",
+      "deadline": "2027-02-26",
+      "cycle": "2027",
+      "deadlineNote": "Recommendations are also due by Feb 26, 2027. Program runs June 7 to July 23, 2027 (7-11 weeks).",
+      "areas": [
+        "eng",
+        "cs",
+        "sci",
+        "env"
+      ],
+      "url": "https://www.ornl.gov/next-generation-stem-internship/",
+      "description": "Paid on-site research internship at ORNL for students in eligible East Tennessee counties (Anderson, Blount, Campbell, Knox, Loudon, McMinn, Monroe, Morgan, Roane, Sevier). U.S. citizen or permanent resident, 16+, 3.0 GPA, entering grade 11 or 12 in 2027-28 or a recent graduate not yet in college.",
+      "status": "open",
+      "lastVerified": "2026-12-21",
+      "source": "web-research",
+      "recurring": true,
+      "evidenceUrl": "https://www.ornl.gov/next-generation-stem-internship/"
+    },
+    {
+      "id": "fermilab-prism",
+      "title": "Fermilab PRISM (Program for Research, Innovation, and STEM Mentorship)",
+      "org": "Fermilab",
+      "type": "internship",
+      "states": [
+        "IL"
+      ],
+      "location": "Batavia, IL",
+      "grades": [
+        12
+      ],
+      "cost": "stipend",
+      "costNote": "$500 per week; housing not provided.",
+      "deadline": "2027-03-01",
+      "opens": "2027-01-12",
+      "cycle": "2027",
+      "deadlineNote": "Program runs July 12 to Aug 6, 2027; offers expected April 12, 2027.",
+      "areas": [
+        "sci",
+        "eng",
+        "cs"
+      ],
+      "url": "https://internships.fnal.gov/fermilab-program-for-research-innovation-and-stem-mentorship-prism/",
+      "description": "Four-week paid summer program at Fermilab for rising high school seniors and 2027 graduates enrolled in an Illinois high school. U.S. citizenship and proof of medical insurance required.",
+      "status": "upcoming",
+      "lastVerified": "2026-12-21",
+      "source": "web-research",
+      "recurring": true,
+      "evidenceUrl": "https://internships.fnal.gov/fermilab-program-for-research-innovation-and-stem-mentorship-prism/"
+    },
+    {
+      "id": "aeop-high-school-internships",
+      "title": "AEOP Internships (Army Educational Outreach Program)",
+      "org": "Army Educational Outreach Program",
+      "type": "internship",
+      "states": [
+        "US"
+      ],
+      "location": "University and Army laboratories nationwide",
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "cost": "stipend",
+      "costNote": "Paid internship; stipend amount set per placement. Confirm on usaeop.com.",
+      "deadline": null,
+      "deadlineNote": "2027 dates not confirmed. Applications have typically opened after New Year with a late-winter deadline; check usaeop.com.",
+      "areas": [
+        "eng",
+        "cs",
+        "sci"
+      ],
+      "url": "https://www.usaeop.com",
+      "description": "STEM internships for high school students in university labs or Army research laboratories. Applicants must be U.S. citizens or lawful permanent residents currently in high school. Materials include a transcript, personal statement and list of STEM courses; no recommendations for high school students.",
+      "status": "upcoming",
+      "lastVerified": "2026-12-21",
+      "source": "web-research",
+      "recurring": true,
+      "evidenceUrl": "https://www.usaeop.com"
+    },
+    {
+      "id": "navy-seap",
+      "title": "Navy Science & Engineering Apprenticeship Program (SEAP)",
+      "org": "Office of Naval Research",
+      "type": "internship",
+      "states": [
+        "US"
+      ],
+      "location": "Department of the Navy laboratories",
+      "grades": [
+        10,
+        11,
+        12
+      ],
+      "cost": "stipend",
+      "costNote": "Stipend reported at about $4,000 for new participants; confirm on the official page.",
+      "deadline": null,
+      "deadlineNote": "Official page says the application opens Aug 1 and closes Nov 1 each year; the summer 2027 window has likely closed. Plan for fall 2027.",
+      "areas": [
+        "eng",
+        "cs",
+        "sci"
+      ],
+      "url": "https://www.onr.navy.mil/Education-Outreach/K-12-Programs/SEAP",
+      "description": "Eight-week summer apprenticeship placing high school students in Navy laboratories to work on real naval research with a mentor. Eligibility rules are set by the program; check the official page.",
+      "status": "closed",
+      "lastVerified": "2026-12-21",
+      "source": "web-research",
+      "recurring": true,
+      "evidenceUrl": "https://www.onr.navy.mil/Education-Outreach/K-12-Programs/SEAP"
     }
   ],
   "targetSuggestions": [
@@ -227,6 +384,36 @@
       "url": "https://www.nationalflightacademy.com/",
       "kind": "summer-program",
       "note": "Aviation immersion program for grades 6-12 with registration and funding info."
+    },
+    {
+      "org": "Fermilab",
+      "url": "https://internships.fnal.gov/",
+      "kind": "internship",
+      "note": "Fermilab internship portal lists high school programs for Illinois students."
+    },
+    {
+      "org": "Oak Ridge National Laboratory",
+      "url": "https://www.ornl.gov/next-generation-stem-internship/",
+      "kind": "internship",
+      "note": "Paid high school internship for East Tennessee students."
+    },
+    {
+      "org": "NIH Training",
+      "url": "https://www.training.nih.gov/programs/sip",
+      "kind": "internship",
+      "note": "NIH Summer Internship Program page for high school seniors."
+    },
+    {
+      "org": "Army Educational Outreach Program",
+      "url": "https://www.usaeop.com",
+      "kind": "internship",
+      "note": "AEOP internships in university and Army labs."
+    },
+    {
+      "org": "Office of Naval Research",
+      "url": "https://www.onr.navy.mil/Education-Outreach/K-12-Programs/SEAP",
+      "kind": "internship",
+      "note": "Navy SEAP annual high school apprenticeship."
     }
   ]
 }

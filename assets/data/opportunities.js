@@ -2,6 +2,38 @@
    Edit data/opportunities/curated.json, or let the weekly research workflow update data/opportunities/sources/. */
 const OPPORTUNITIES = [
  {
+  "id": "aeop-high-school-internships",
+  "title": "AEOP Internships (Army Educational Outreach Program)",
+  "org": "Army Educational Outreach Program",
+  "type": "internship",
+  "states": [
+   "US"
+  ],
+  "location": "University and Army laboratories nationwide",
+  "grades": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "cost": "stipend",
+  "costNote": "Paid internship; stipend amount set per placement. Confirm on usaeop.com.",
+  "deadline": null,
+  "deadlineNote": "2027 dates not confirmed. Applications have typically opened after New Year with a late-winter deadline; check usaeop.com.",
+  "areas": [
+   "eng",
+   "cs",
+   "sci"
+  ],
+  "url": "https://www.usaeop.com",
+  "description": "STEM internships for high school students in university labs or Army research laboratories. Applicants must be U.S. citizens or lawful permanent residents currently in high school. Materials include a transcript, personal statement and list of STEM courses; no recommendations for high school students.",
+  "status": "upcoming",
+  "lastVerified": "2026-12-21",
+  "source": "web-research",
+  "recurring": true,
+  "evidenceUrl": "https://www.usaeop.com"
+ },
+ {
   "id": "clark-scholars",
   "title": "Anson L. Clark Scholars Program",
   "org": "Texas Tech University",
@@ -17,8 +49,8 @@ const OPPORTUNITIES = [
   "minAge": 17,
   "cost": "stipend",
   "costNote": "Free, with stipend, room and board",
-  "deadline": null,
-  "deadlineNote": "Usually mid-February",
+  "deadline": "2027-02-15",
+  "deadlineNote": "Deadline Feb 15, 2027 11:59 PM CT; program runs June 20 - Aug 5, 2027",
   "areas": [
    "sci",
    "eng",
@@ -30,8 +62,43 @@ const OPPORTUNITIES = [
   "url": "https://www.depts.ttu.edu/clarkscholars/",
   "description": "Highly selective 7-week summer research program for rising high school seniors (and recent graduates), pairing students with Texas Tech faculty in many fields.",
   "recurring": true,
-  "lastVerified": null,
-  "source": "curated"
+  "lastVerified": "2026-12-21",
+  "source": "curated",
+  "opens": "2027-01-02",
+  "cycle": "Summer 2027",
+  "status": "upcoming",
+  "evidenceUrl": "https://www.depts.ttu.edu/clarkscholars/ApplicationDetails.php"
+ },
+ {
+  "id": "tamu-camp-soar",
+  "title": "Camp SOAR (Summer Opportunities in Aerospace Research)",
+  "org": "Texas A&M University, Aerospace Engineering",
+  "type": "summer-program",
+  "states": [
+   "US"
+  ],
+  "location": "College Station, TX (residential)",
+  "grades": [
+   10,
+   11
+  ],
+  "cost": "fee",
+  "costNote": "$1,150 per session including room and board; need-based scholarships available; $20 application fee",
+  "deadline": null,
+  "deadlineNote": "Deadline not published; applications open January 1, 2027",
+  "opens": "2027-01-01",
+  "cycle": "Summer 2027",
+  "areas": [
+   "eng",
+   "aviation"
+  ],
+  "url": "https://engineering.tamu.edu/aerospace/future-students/undergraduate/camp-soar.html",
+  "description": "Week-long residential aerospace research camp for students who will be high school juniors or seniors in fall 2027. Sessions June 13-18 and July 11-16, 2027. Application needs a transcript and an essay.",
+  "recurring": true,
+  "lastVerified": "2026-12-21",
+  "evidenceUrl": "https://engineering.tamu.edu/aerospace/future-students/undergraduate/camp-soar.html",
+  "status": "upcoming",
+  "source": "web-research"
  },
  {
   "id": "congressional-app-challenge",
@@ -91,15 +158,18 @@ const OPPORTUNITIES = [
   "cost": "fee",
   "costNote": "Team registration fee (waivers available)",
   "deadline": null,
-  "deadlineNote": "Team registration usually closes in early fall",
+  "deadlineNote": "CyberPatriot 19 (2026-27): State Round Dec 10-13, 2026; Semifinals Jan 21-23, 2027; National Finals Mar 12-16, 2027. No registration deadline published on the schedule page; see the Register page.",
   "areas": [
    "cs"
   ],
   "url": "https://www.uscyberpatriot.org",
   "description": "National youth cyber-defense competition for school teams.",
   "recurring": true,
-  "lastVerified": null,
-  "source": "curated"
+  "lastVerified": "2026-12-21",
+  "source": "curated",
+  "cycle": "2026-27",
+  "status": "unknown",
+  "evidenceUrl": "https://www.uscyberpatriot.org/competition-schedule/"
  },
  {
   "id": "eaa-chapter-35-air-academy-scholarship",
@@ -117,7 +187,7 @@ const OPPORTUNITIES = [
   "costNote": "Full scholarship covers tuition, room, meals and transportation",
   "deadline": "2026-11-30",
   "cycle": "2027",
-  "status": "open",
+  "status": "closed",
   "areas": [
    "aviation"
   ],
@@ -127,10 +197,10 @@ const OPPORTUNITIES = [
    "TX"
   ],
   "recurring": true,
-  "lastVerified": "2026-11-16",
+  "lastVerified": "2026-12-21",
   "source": "web-research",
   "evidenceUrl": "https://chapters.eaa.org/EAA35/Air-Academy-Scholarship",
-  "deadlineNote": "Application and essay/audio/video must be received by Nov 30, 2026; camp July 20-28, 2027"
+  "deadlineNote": "Application deadline of Nov 30, 2026 has passed; camp is July 20-28, 2027"
  },
  {
   "id": "eaa-young-eagles",
@@ -168,6 +238,37 @@ const OPPORTUNITIES = [
   "evidenceUrl": "https://www.eaa.org/eaa/youth/free-ye-flights"
  },
  {
+  "id": "fermilab-prism",
+  "title": "Fermilab PRISM (Program for Research, Innovation, and STEM Mentorship)",
+  "org": "Fermilab",
+  "type": "internship",
+  "states": [
+   "IL"
+  ],
+  "location": "Batavia, IL",
+  "grades": [
+   12
+  ],
+  "cost": "stipend",
+  "costNote": "$500 per week; housing not provided.",
+  "deadline": "2027-03-01",
+  "opens": "2027-01-12",
+  "cycle": "2027",
+  "deadlineNote": "Program runs July 12 to Aug 6, 2027; offers expected April 12, 2027.",
+  "areas": [
+   "sci",
+   "eng",
+   "cs"
+  ],
+  "url": "https://internships.fnal.gov/fermilab-program-for-research-innovation-and-stem-mentorship-prism/",
+  "description": "Four-week paid summer program at Fermilab for rising high school seniors and 2027 graduates enrolled in an Illinois high school. U.S. citizenship and proof of medical insurance required.",
+  "status": "upcoming",
+  "lastVerified": "2026-12-21",
+  "source": "web-research",
+  "recurring": true,
+  "evidenceUrl": "https://internships.fnal.gov/fermilab-program-for-research-innovation-and-stem-mentorship-prism/"
+ },
+ {
   "id": "gencyber",
   "title": "GenCyber Camps",
   "org": "NSA / NSF (hosted by universities)",
@@ -198,6 +299,38 @@ const OPPORTUNITIES = [
   "recurring": true,
   "lastVerified": null,
   "source": "curated"
+ },
+ {
+  "id": "ut-austin-hsra",
+  "title": "High School Research Academy (HSRA)",
+  "org": "UT Austin, Freshman Research Initiative",
+  "type": "research",
+  "states": [
+   "TX"
+  ],
+  "location": "Austin, TX",
+  "grades": [
+   10,
+   11,
+   12
+  ],
+  "minAge": 15,
+  "cost": "fee",
+  "costNote": "$4,500 tuition including UT course credit; limited need-based scholarships (stipend plus free tuition)",
+  "deadline": null,
+  "deadlineNote": "Applications due March 2027; opens mid-January 2027",
+  "cycle": "Summer 2027",
+  "areas": [
+   "sci",
+   "eng"
+  ],
+  "url": "https://fri.cns.utexas.edu/community-outreach/high-school-research-academy",
+  "description": "Five-week in-person research placement in a UT Austin lab, June 7 to July 14, 2027, earning UT course credit. Texas residents prioritized; applicants must be 15 by June 1, 2027. Housing and transport not provided.",
+  "recurring": true,
+  "lastVerified": "2026-12-21",
+  "evidenceUrl": "https://fri.cns.utexas.edu/community-outreach/high-school-research-academy",
+  "status": "upcoming",
+  "source": "web-research"
  },
  {
   "id": "hosa",
@@ -329,6 +462,34 @@ const OPPORTUNITIES = [
   "evidenceUrl": "https://beaverworks.ll.mit.edu/CMS/bw/bwsi"
  },
  {
+  "id": "ut-austin-mite",
+  "title": "My Introduction to Engineering (MITE)",
+  "org": "UT Austin, Cockrell School of Engineering",
+  "type": "summer-program",
+  "states": [
+   "US"
+  ],
+  "location": "Austin, TX (residential)",
+  "grades": [
+   11
+  ],
+  "cost": "fee",
+  "costNote": "$500 per participant, due after acceptance; full or partial scholarships available",
+  "deadline": "2027-02-28",
+  "opens": "2026-12-01",
+  "cycle": "Summer 2027",
+  "areas": [
+   "eng"
+  ],
+  "url": "https://cockrell.utexas.edu/connect/k-12-outreach/mite/application",
+  "description": "Five-day residential engineering camp on the UT Austin campus for current juniors entering senior year in fall 2027. Requires Algebra II completed or in progress with a C or better, a transcript and written responses.",
+  "recurring": true,
+  "lastVerified": "2026-12-21",
+  "evidenceUrl": "https://cockrell.utexas.edu/connect/k-12-outreach/mite/application",
+  "status": "open",
+  "source": "web-research"
+ },
+ {
   "id": "nasa-ostem-internships",
   "title": "NASA OSTEM Internships (high school)",
   "org": "NASA",
@@ -457,6 +618,100 @@ const OPPORTUNITIES = [
   "evidenceUrl": "https://www.nps.gov/subjects/youthprograms/ycc.htm",
   "status": "upcoming",
   "source": "web-research"
+ },
+ {
+  "id": "navy-seap",
+  "title": "Navy Science & Engineering Apprenticeship Program (SEAP)",
+  "org": "Office of Naval Research",
+  "type": "internship",
+  "states": [
+   "US"
+  ],
+  "location": "Department of the Navy laboratories",
+  "grades": [
+   10,
+   11,
+   12
+  ],
+  "cost": "stipend",
+  "costNote": "Stipend reported at about $4,000 for new participants; confirm on the official page.",
+  "deadline": null,
+  "deadlineNote": "Official page says the application opens Aug 1 and closes Nov 1 each year; the summer 2027 window has likely closed. Plan for fall 2027.",
+  "areas": [
+   "eng",
+   "cs",
+   "sci"
+  ],
+  "url": "https://www.onr.navy.mil/Education-Outreach/K-12-Programs/SEAP",
+  "description": "Eight-week summer apprenticeship placing high school students in Navy laboratories to work on real naval research with a mentor. Eligibility rules are set by the program; check the official page.",
+  "status": "closed",
+  "lastVerified": "2026-12-21",
+  "source": "web-research",
+  "recurring": true,
+  "evidenceUrl": "https://www.onr.navy.mil/Education-Outreach/K-12-Programs/SEAP"
+ },
+ {
+  "id": "ornl-next-generation-stem-internship",
+  "title": "Next Generation STEM Internship (Oak Ridge National Laboratory)",
+  "org": "Oak Ridge National Laboratory",
+  "type": "internship",
+  "states": [
+   "TN"
+  ],
+  "location": "Oak Ridge, TN",
+  "grades": [
+   11,
+   12
+  ],
+  "minAge": 16,
+  "cost": "stipend",
+  "costNote": "$500 per week stipend.",
+  "deadline": "2027-02-26",
+  "cycle": "2027",
+  "deadlineNote": "Recommendations are also due by Feb 26, 2027. Program runs June 7 to July 23, 2027 (7-11 weeks).",
+  "areas": [
+   "eng",
+   "cs",
+   "sci",
+   "env"
+  ],
+  "url": "https://www.ornl.gov/next-generation-stem-internship/",
+  "description": "Paid on-site research internship at ORNL for students in eligible East Tennessee counties (Anderson, Blount, Campbell, Knox, Loudon, McMinn, Monroe, Morgan, Roane, Sevier). U.S. citizen or permanent resident, 16+, 3.0 GPA, entering grade 11 or 12 in 2027-28 or a recent graduate not yet in college.",
+  "status": "open",
+  "lastVerified": "2026-12-21",
+  "source": "web-research",
+  "recurring": true,
+  "evidenceUrl": "https://www.ornl.gov/next-generation-stem-internship/"
+ },
+ {
+  "id": "nih-summer-internship-program",
+  "title": "NIH Summer Internship Program (high school)",
+  "org": "National Institutes of Health",
+  "type": "internship",
+  "states": [
+   "US"
+  ],
+  "location": "NIH campuses, including Bethesda, MD",
+  "grades": [
+   12
+  ],
+  "cost": "stipend",
+  "costNote": "Paid stipend that varies by education level; NIH does not provide housing.",
+  "deadline": "2027-01-26",
+  "cycle": "2027",
+  "deadlineNote": "Application closes noon ET; reference letters due Feb 2, 2027. Internship runs between May 10 and Aug 31, 2027.",
+  "areas": [
+   "health",
+   "sci",
+   "eng"
+  ],
+  "url": "https://www.training.nih.gov/programs/sip",
+  "description": "Full-time, in-person summer research internship in an NIH lab. Applicants must be U.S. citizens or permanent residents who are 18 by Sept 30, 2027 and enrolled at least half-time as high school seniors; 17-year-olds living within 40 miles of an NIH campus may qualify.",
+  "status": "open",
+  "lastVerified": "2026-12-21",
+  "source": "web-research",
+  "recurring": true,
+  "evidenceUrl": "https://www.training.nih.gov/programs/sip"
  },
  {
   "id": "picoctf",
@@ -714,7 +969,7 @@ const OPPORTUNITIES = [
   "cost": "free",
   "costNote": "Through school/regional fairs",
   "deadline": null,
-  "deadlineNote": "2027 fair is April 2-3, 2027; registration deadline not confirmed on the home page",
+  "deadlineNote": "2027 fair is April 2-3, 2027; students must qualify at a regional fair first, so deadlines vary by region",
   "areas": [
    "sci",
    "eng",
@@ -726,7 +981,7 @@ const OPPORTUNITIES = [
   "url": "https://txsef.tamu.edu/",
   "description": "Texas' statewide science fair. Top high-school projects advance to Regeneron ISEF.",
   "recurring": true,
-  "lastVerified": "2026-11-16",
+  "lastVerified": "2026-12-21",
   "source": "curated",
   "cycle": "2026-27",
   "status": "unknown",
@@ -821,10 +1076,11 @@ const OPPORTUNITIES = [
   "url": "https://www.utsouthwestern.edu/education/programs/stars/programs/summer-research-opportunities.html",
   "description": "Eight-week, non-residential biomedical research program in a UT Southwestern lab with a faculty host. For North Texas juniors, 16+ by June 1, with no prior research experience. Students present results at the end.",
   "recurring": true,
-  "lastVerified": "2026-11-16",
+  "lastVerified": "2026-12-21",
   "evidenceUrl": "https://www.utsouthwestern.edu/education/programs/stars/programs/summer-research-opportunities.html",
   "status": "open",
-  "source": "web-research"
+  "source": "web-research",
+  "deadlineNote": "Applications open Nov 16, 2026 and close Jan 22, 2027"
  },
  {
   "id": "wharton-investment",
