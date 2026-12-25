@@ -18,7 +18,7 @@ const OPPORTUNITIES = [
   "cost": "varies",
   "costNote": "Check the official site for cost and financial aid",
   "deadline": null,
-  "deadlineNote": "Timing varies; check the official site",
+  "deadlineNote": "AMP 2027 runs June 28 - July 30, 2027; student applications open early 2027 (exact dates not yet published)",
   "areas": [
    "cs",
    "sci",
@@ -27,8 +27,11 @@ const OPPORTUNITIES = [
   "url": "https://www.janestreet.com/join-jane-street/programs-and-events/amp/",
   "description": "Summer program in mathematics and programming for students from low-income, first-generation or underrepresented backgrounds.",
   "recurring": true,
-  "lastVerified": null,
-  "source": "curated"
+  "lastVerified": "2026-12-25",
+  "source": "curated",
+  "cycle": "Summer 2027",
+  "status": "upcoming",
+  "evidenceUrl": "https://www.janestreet.com/join-jane-street/programs-and-events/amp/"
  },
  {
   "id": "columbia-adrc-scholars",
@@ -146,6 +149,37 @@ const OPPORTUNITIES = [
   "recurring": true,
   "lastVerified": null,
   "source": "curated"
+ },
+ {
+  "states": [
+   "TX"
+  ],
+  "source": "web-research",
+  "lastVerified": "2026-12-25",
+  "id": "ttu-clark-scholars-program",
+  "title": "Anson L. Clark Scholar Program",
+  "org": "Texas Tech University",
+  "type": "research",
+  "location": "Lubbock, TX",
+  "grades": [
+   11,
+   12
+  ],
+  "minAge": 17,
+  "cost": "stipend",
+  "costNote": "No program fees; room, board and meals covered; $750 stipend after the final report; $25 application fee; travel not covered",
+  "deadline": null,
+  "deadlineNote": "2027 deadline not published; contact clark.scholars@ttu.edu",
+  "cycle": "Summer 2027",
+  "status": "upcoming",
+  "areas": [
+   "sci",
+   "eng"
+  ],
+  "url": "https://www.depts.ttu.edu/clarkscholars/ProgramDetails.php",
+  "description": "Seven-week summer research program with Texas Tech faculty (2026: June 21 to August 6). Applicants must be 17 by the start date, U.S. citizens or permanent residents, and graduating in the current or following year.",
+  "recurring": true,
+  "evidenceUrl": "https://www.depts.ttu.edu/clarkscholars/ProgramDetails.php"
  },
  {
   "id": "clark-scholars",
@@ -445,6 +479,40 @@ const OPPORTUNITIES = [
   "recurring": true,
   "lastVerified": "2026-12-21",
   "evidenceUrl": "https://engineering.tamu.edu/aerospace/future-students/undergraduate/camp-soar.html",
+  "status": "upcoming",
+  "source": "web-research"
+ },
+ {
+  "id": "mathcamp",
+  "title": "Canada/USA Mathcamp",
+  "org": "Mathcamp",
+  "type": "summer-program",
+  "states": [
+   "US"
+  ],
+  "location": "Linfield University, McMinnville, OR",
+  "grades": [
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "minAge": 13,
+  "cost": "fee",
+  "costNote": "Base cost $8,000 with no application fee; need-based aid (over $100,000/yr) can reduce it to $0, and US/Canadian families under $100,000 income can attend free.",
+  "deadline": "2027-02-17",
+  "opens": "2027-01-11",
+  "cycle": "2027",
+  "deadlineNote": "Application and financial aid deadline Feb 17, 2027, 11:59 pm ET; late applications not accepted. Session June 27 - Aug 1, 2027.",
+  "areas": [
+   "sci"
+  ],
+  "url": "https://www.mathcamp.org/",
+  "description": "Five-week residential summer program for mathematically talented students ages 13-18, with courses and guest talks in advanced mathematics. Admission uses a qualifying quiz and application.",
+  "recurring": true,
+  "lastVerified": "2026-12-25",
+  "evidenceUrl": "https://www.mathcamp.org/admission/deadlines",
   "status": "upcoming",
   "source": "web-research"
  },
@@ -894,6 +962,39 @@ const OPPORTUNITIES = [
   "evidenceUrl": "https://internships.fnal.gov/fermilab-program-for-research-innovation-and-stem-mentorship-prism/"
  },
  {
+  "id": "first-robotics-competition",
+  "title": "FIRST Robotics Competition (FRC)",
+  "org": "FIRST",
+  "type": "competition",
+  "states": [
+   "US"
+  ],
+  "location": "Local teams and regional events; national championship",
+  "grades": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "minAge": 14,
+  "cost": "varies",
+  "costNote": "Teams pay registration and materials costs; see FIRST costs and materials page. Many teams fundraise or receive sponsor support.",
+  "deadline": null,
+  "cycle": "2027",
+  "deadlineNote": "2027 BIOCORE challenge releases Jan 9, 2027. Team registration dates not confirmed; see FIRST site.",
+  "areas": [
+   "eng",
+   "cs"
+  ],
+  "url": "https://www.firstinspires.org/robotics/frc",
+  "description": "Team robotics competition for ages 14-18 (grades 9-12). Student teams design, build and program a robot to play a field game against other teams, guided by adult mentors.",
+  "recurring": true,
+  "lastVerified": "2026-12-25",
+  "evidenceUrl": "https://www.firstinspires.org/robotics/frc",
+  "status": "upcoming",
+  "source": "web-research"
+ },
+ {
   "id": "wave-hill-forest-project",
   "title": "Forest Project",
   "org": "Wave Hill",
@@ -1227,10 +1328,10 @@ const OPPORTUNITIES = [
    12
   ],
   "minAge": 15,
-  "cost": "fee",
-  "costNote": "$4,500 tuition including UT course credit; limited need-based scholarships (stipend plus free tuition)",
+  "cost": "paid",
+  "costNote": "$4,500 tuition (Summer 2027), due only after a placement is accepted",
   "deadline": null,
-  "deadlineNote": "Applications due March 2027; opens mid-January 2027",
+  "deadlineNote": "Application opens Jan 20, 2027 (page also says mid-January); deadline listed only as March 2027, no day given. Program June 7 - July 14, 2027",
   "cycle": "Summer 2027",
   "areas": [
    "sci",
@@ -1239,10 +1340,11 @@ const OPPORTUNITIES = [
   "url": "https://fri.cns.utexas.edu/community-outreach/high-school-research-academy",
   "description": "Five-week in-person research placement in a UT Austin lab, June 7 to July 14, 2027, earning UT course credit. Texas residents prioritized; applicants must be 15 by June 1, 2027. Housing and transport not provided.",
   "recurring": true,
-  "lastVerified": "2026-12-21",
+  "lastVerified": "2026-12-25",
   "evidenceUrl": "https://fri.cns.utexas.edu/community-outreach/high-school-research-academy",
   "status": "upcoming",
-  "source": "web-research"
+  "source": "web-research",
+  "opens": "2027-01-20"
  },
  {
   "id": "magee-womens-hs-internship",
@@ -1710,6 +1812,36 @@ const OPPORTUNITIES = [
   "source": "curated"
  },
  {
+  "states": [
+   "TX"
+  ],
+  "source": "web-research",
+  "lastVerified": "2026-12-25",
+  "id": "ut-austin-longhorn-engineering-summer-camp",
+  "title": "Longhorn Engineering Summer Camp (LESC)",
+  "org": "UT Austin Cockrell School of Engineering",
+  "type": "summer-program",
+  "location": "Austin and San Antonio, TX",
+  "grades": [
+   8,
+   9
+  ],
+  "cost": "fee",
+  "costNote": "$100 per participant in Austin, $50 in San Antonio; financial aid not mentioned, but review considers socioeconomic circumstances",
+  "deadline": "2027-03-12",
+  "opens": "2026-12-01",
+  "cycle": "Summer 2027",
+  "status": "open",
+  "areas": [
+   "eng",
+   "cs"
+  ],
+  "url": "https://cockrell.utexas.edu/?p=3002",
+  "description": "Three-day-camp sessions for rising 8th and 9th graders: Austin July 6-9 and July 12-15, 2027, and San Antonio (John Jay High School) July 19-22, 2027. Day camp, 9 AM to 4 PM. Registration closes March 12, 2027.",
+  "recurring": true,
+  "evidenceUrl": "https://cockrell.utexas.edu/?p=3002"
+ },
+ {
   "id": "choc-mi4-internship",
   "title": "Mi4 Summer Internship",
   "org": "CHOC Medical Intelligence and Innovation Institute",
@@ -1769,6 +1901,35 @@ const OPPORTUNITIES = [
   "cycle": "Summer 2027",
   "status": "unknown",
   "evidenceUrl": "https://beaverworks.ll.mit.edu/CMS/bw/bwsi"
+ },
+ {
+  "id": "mit-primes-usa",
+  "title": "MIT PRIMES / PRIMES-USA",
+  "org": "MIT Department of Mathematics",
+  "type": "research",
+  "states": [
+   "US"
+  ],
+  "location": "MIT campus (Boston area); PRIMES-USA online",
+  "grades": [
+   10,
+   11
+  ],
+  "cost": "free",
+  "deadline": null,
+  "cycle": "2027",
+  "deadlineNote": "Deadline not listed on the overview page; see the How to Apply pages.",
+  "areas": [
+   "sci",
+   "cs"
+  ],
+  "url": "https://math.mit.edu/research/highschool/primes/",
+  "description": "Free year-long math research program for US high school sophomores and juniors. MIT PRIMES serves Greater Boston students on campus; PRIMES-USA offers online mentoring for students elsewhere in the US.",
+  "recurring": true,
+  "lastVerified": "2026-12-25",
+  "evidenceUrl": "https://math.mit.edu/research/highschool/primes/apply.php",
+  "status": "upcoming",
+  "source": "web-research"
  },
  {
   "id": "mit-mites-semester",
@@ -2250,7 +2411,7 @@ const OPPORTUNITIES = [
   "cost": "fee",
   "costNote": "Free for families with income under ≈$80k; aid for others",
   "deadline": null,
-  "deadlineNote": "Usually around February 27 (community-reported); confirm on the official site",
+  "deadlineNote": "2027 application dates not shown on the programs page; see the To Apply pages",
   "areas": [
    "sci",
    "cs"
@@ -2258,8 +2419,10 @@ const OPPORTUNITIES = [
   "url": "https://promys.org/programs/",
   "description": "Six-week residential mathematics program where students work deeply on challenging number theory problems with mentorship from mathematicians.",
   "recurring": true,
-  "lastVerified": null,
-  "source": "curated"
+  "lastVerified": "2026-12-25",
+  "source": "curated",
+  "status": "unknown",
+  "evidenceUrl": "https://promys.org/programs/"
  },
  {
   "id": "regeneron-sts",
@@ -3316,7 +3479,7 @@ const OPPORTUNITIES = [
    "TX"
   ],
   "recurring": true,
-  "lastVerified": "2026-11-16",
+  "lastVerified": "2026-12-25",
   "source": "web-research",
   "evidenceUrl": "https://nasa.gov/learning-resources/texas-aerospace-scholars/tas-junior-experience",
   "deadline": "2026-09-16",
@@ -3360,6 +3523,37 @@ const OPPORTUNITIES = [
   "cycle": "2026-27",
   "status": "unknown",
   "evidenceUrl": "https://txsef.tamu.edu/"
+ },
+ {
+  "states": [
+   "TX"
+  ],
+  "source": "web-research",
+  "lastVerified": "2026-12-25",
+  "id": "ttu-explore-engineering-camp",
+  "title": "Texas Tech Explore Engineering Camp",
+  "org": "Texas Tech University, Whitacre College of Engineering",
+  "type": "summer-program",
+  "location": "Lubbock, TX",
+  "grades": [
+   10,
+   11,
+   12
+  ],
+  "cost": "fee",
+  "costNote": "2026 camp: $1,100 full cost, with an automatic $700 scholarship so students paid $400; 2027 cost not yet published",
+  "deadline": null,
+  "deadlineNote": "2027 applications open February 1, 2027; deadline not yet published (2026 deadline was March 27)",
+  "opens": "2027-02-01",
+  "cycle": "Summer 2027",
+  "status": "upcoming",
+  "areas": [
+   "eng"
+  ],
+  "url": "https://www.depts.ttu.edu/coe/eoc/explore/camp.php",
+  "description": "Five-day on-campus engineering camp run by the Engineering Opportunities Center for high school sophomores, juniors and seniors. The 2026 camp ran June 14-18. 2027 dates are not yet published.",
+  "recurring": true,
+  "evidenceUrl": "https://www.depts.ttu.edu/coe/eoc/explore/camp.php"
  },
  {
   "id": "mit-think-scholars",

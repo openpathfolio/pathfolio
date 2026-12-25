@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-25",
   "scope": "TX",
   "job": "verify",
   "updates": [
@@ -40,16 +40,6 @@
       "deadlineNote": "Entries must be postmarked by Feb 27, 2027; 2027 theme Texas in Flight"
     },
     {
-      "id": "texas-aerospace-scholars-junior",
-      "deadline": "2026-09-16",
-      "opens": "2026-07-01",
-      "cycle": "2026-27",
-      "status": "closed",
-      "lastVerified": "2026-11-16",
-      "evidenceUrl": "https://nasa.gov/learning-resources/texas-aerospace-scholars/tas-junior-experience",
-      "deadlineNote": "2026 application window July 1 - Sept 16, 2026 has closed; next window not yet announced"
-    },
-    {
       "id": "utsw-stars-summer-research",
       "opens": "2026-11-16",
       "deadline": "2027-01-22",
@@ -58,14 +48,31 @@
       "lastVerified": "2026-12-21",
       "evidenceUrl": "https://www.utsouthwestern.edu/education/programs/stars/programs/summer-research-opportunities.html",
       "deadlineNote": "Applications open Nov 16, 2026 and close Jan 22, 2027"
+    },
+    {
+      "id": "texas-aerospace-scholars-junior",
+      "deadline": "2026-09-16",
+      "opens": "2026-07-01",
+      "cycle": "2026-27",
+      "status": "closed",
+      "lastVerified": "2026-12-25",
+      "evidenceUrl": "https://nasa.gov/learning-resources/texas-aerospace-scholars/tas-junior-experience",
+      "deadlineNote": "2026 application window July 1 - Sept 16, 2026 has closed; next window not yet announced"
+    },
+    {
+      "id": "ut-austin-hsra",
+      "opens": "2027-01-20",
+      "cycle": "Summer 2027",
+      "status": "upcoming",
+      "lastVerified": "2026-12-25",
+      "evidenceUrl": "https://fri.cns.utexas.edu/community-outreach/high-school-research-academy",
+      "cost": "paid",
+      "deadlineNote": "Application opens Jan 20, 2027 (page also says mid-January); deadline listed only as March 2027, no day given. Program June 7 - July 14, 2027",
+      "costNote": "$4,500 tuition (Summer 2027), due only after a placement is accepted"
     }
   ],
   "additions": [],
   "skipped": [
-    {
-      "id": "texas-aerospace-scholars-junior",
-      "reason": "NASA page returned HTTP 429; not re-checked this run (earlier update kept)"
-    },
     {
       "id": "tamu-viz-summer-camp",
       "reason": "outside stem topic; not re-checked this run"
