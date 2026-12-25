@@ -13,7 +13,7 @@
   };
   const hash = s => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) | 0; return "i" + (h >>> 0).toString(36); };
   const PATH_BY_ID = Object.fromEntries(PATHS.map(p => [p.id, p]));
-  const employersOf = p => (p.employers && (p.employers[profile.state] || Object.values(p.employers)[0])) || "Varies by region";
+  const employersOf = p => (p.employers && p.employers[profile.state]) || "Varies by region";
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
   $$(".updated").forEach(el => (el.textContent = DATA_UPDATED));
@@ -25,22 +25,41 @@
     const schoolEnd = now.getMonth() >= 7 ? now.getFullYear() + 1 : now.getFullYear();
     return schoolEnd + (12 - grade);
   }
-  let profile = store.get("profile", { state: "TX", grade: 11, gradYear: defaultGradYear(11), rank: null, gpa: "", region: "any", budget: "any", areas: [] });
-
-  if (!STATES[profile.state]) profile.state = "TX";
-  const ST = () => STATES[profile.state];
-  $("#pState").innerHTML = STATE_LIST.map(s => `<option value="${s.code}" ${s.available ? "" : "disabled"}>${esc(s.name)}${s.available ? "" : " (coming soon)"}</option>`).join("");
+  /* Home state = residency (any of 50 + DC); explore = other live state packs to browse (spec 005) */
+  const LIVE = STATE_LIST.filter(s => s.available && STATES[s.code]).map(s => s.code);
+  const LIVE_PACKS = Object.fromEntries(LIVE.map(c => [c, STATES[c]]));
+  const ALL_CODES = US_STATES.map(s => s.code);
+  const stateName = c => (US_STATES.find(s => s.code === c) || {}).name || c;
+  const normalize = p => PF_RES.normalizeProfile(p, LIVE, ALL_CODES);
+  let profile = normalize(store.get("profile", { state: "TX", grade: 11, gradYear: defaultGradYear(11), rank: null, gpa: "", region: "any", budget: "any", areas: [] }));
+  const ST = () => LIVE_PACKS[profile.state] || PF_RES.noGuidePack(profile.state, stateName(profile.state));
+  $("#pState").innerHTML = `<optgroup label="States with a guide">${LIVE.map(c => `<option value="${c}">${esc(stateName(c))}</option>`).join("")}</optgroup>` +
+    `<optgroup label="All other states">${US_STATES.filter(s => !LIVE.includes(s.code)).map(s => `<option value="${s.code}">${esc(s.name)}</option>`).join("")}</optgroup>`;
+  $$(".live-states").forEach(el => (el.textContent = LIVE.map(stateName).join(", ")));
+  function fillExplore(home, checked) {
+    const opts = LIVE.filter(c => c !== home);
+    $("#pExploreWrap").hidden = !opts.length;
+    $("#pExplore").innerHTML = opts.map(c => `<label class="chip"><input type="checkbox" value="${c}" ${checked.includes(c) ? "checked" : ""}><span>${esc(stateName(c))}</span></label>`).join("");
+  }
+  $("#pState").addEventListener("change", () => fillExplore($("#pState").value, $$("#pExplore input:checked").map(i => i.value)));
+  /* One shared notice for a home state without a data pack: nothing from another state is shown as theirs */
+  const noGuideNotice = () => `<div class="card highlight-bar span-all"><p><strong>No ${esc(ST().name)} guide yet.</strong> Admission rules, state aid and in-state universities for ${esc(ST().name)} will appear here once a volunteer adds a guide. Until then, costs and fit use out-of-state rules, and you can explore national universities${LIVE.length ? ` and ${esc(LIVE.map(stateName).join(", "))}` : ""}.</p>
+    <p class="small"><a href="${SITE_REPO}/blob/main/docs/ADDING_A_STATE.md" target="_blank" rel="noopener">Help add your state ↗</a> · <a href="${SITE_REPO}/issues?q=is%3Aopen+label%3Aroadmap+%22State+pack%22" target="_blank" rel="noopener">State guides in progress ↗</a></p></div>`;
   function fillRegions() {
     $("#pRegion").innerHTML = `<option value="any">Anywhere in ${esc(ST().name)}</option>` + ST().regions.map(r => `<option>${esc(r)}</option>`).join("");
+    $("#pRegion").closest("div").hidden = !!ST().noGuide;
+    fillUniScope();
     fillUniRegions();
     $$(".state-name").forEach(el => (el.textContent = ST().name));
+    $$(".home-only").forEach(el => (el.hidden = !!ST().noGuide));
+    $$(".no-guide-only").forEach(el => (el.hidden = !ST().noGuide));
   }
   fillRegions();
   $("#pAreas").innerHTML = Object.entries(AREAS).map(([k, v]) =>
     `<label class="chip"><input type="checkbox" value="${k}"><span>${esc(v)}</span></label>`).join("");
 
   function fillProfileForm() {
-    $("#pState").value = profile.state; $("#pGrade").value = profile.grade; $("#pGrad").value = profile.gradYear;
+    $("#pState").value = profile.state; fillExplore(profile.state, profile.explore); $("#pGrade").value = profile.grade; $("#pGrad").value = profile.gradYear;
     $("#pRank").value = profile.rank ?? ""; $("#pGpa").value = profile.gpa || "";
     $("#pRegion").value = profile.region; $("#pBudget").value = profile.budget;
     $$("#pAreas input").forEach(i => (i.checked = profile.areas.includes(i.value)));
@@ -50,13 +69,13 @@
   $("#profileForm").addEventListener("submit", e => {
     e.preventDefault();
     const r = parseFloat($("#pRank").value);
-    profile = {
-      state: STATES[$("#pState").value] ? $("#pState").value : "TX",
+    profile = normalize({
+      state: $("#pState").value, explore: $$("#pExplore input:checked").map(i => i.value),
       grade: +$("#pGrade").value, gradYear: +$("#pGrad").value || defaultGradYear(+$("#pGrade").value),
       rank: r > 0 && r <= 100 ? r : null, gpa: $("#pGpa").value.trim(),
       region: $("#pRegion").value, budget: $("#pBudget").value,
       areas: $$("#pAreas input:checked").map(i => i.value)
-    };
+    });
     store.set("profile", profile);
     $("#profileMsg").textContent = "✓ Saved. University fit, roadmap and quiz results now use this profile.";
     fillRegions(); $("#pRegion").value = profile.region; renderStateStatic();
@@ -65,14 +84,20 @@
 
   /* ---------------- Rank check ---------------- */
   function renderRank() {
+    if (ST().noGuide) { $("#rankResult").innerHTML = noGuideNotice(); return; }
     const r = profile.rank;
-    if (!r) return;
+    if (!r) { $("#rankResult").innerHTML = `<p class="muted">Enter a class-rank percentile in the profile above to see which automatic-admission rules apply in your state.</p>`; return; }
     const rows = ST().rankRules.map(x => [x.label, r <= x.pct, x.yes, x.no]);
     $("#rankResult").innerHTML = `<p>Class rank: <strong>top ${r}%</strong></p><ul class='rank-list'>` + rows.map(([n, ok, yes, no]) =>
       `<li class="${ok ? "ok" : "warn"}"><strong>${ok ? "✅" : "🔎"} ${esc(n)}:</strong> ${esc(ok ? yes : no)}</li>`).join("") + "</ul>";
   }
   renderRank();
   function renderStateStatic() {
+    if (ST().noGuide) {
+      $("#essentials").innerHTML = noGuideNotice(); $("#pathwayList").innerHTML = "";
+      $("#resOfficial").innerHTML = RESOURCES.official.map(r => `<a href="${r.url}" target="_blank" rel="noopener">${esc(r.title)} ↗</a>`).join("");
+      return;
+    }
     $("#essentials").innerHTML = ST().essentials.map(e => `<div class="card"><h3>${esc(e.t)}</h3><p>${esc(e.d)}</p></div>`).join("");
     $("#pathwayList").innerHTML = ST().pathways.map(p => `<a class="card res" href="${p.url}" target="_blank" rel="noopener"><div><strong>${esc(p.name)} ↗</strong><p class="small muted">${esc(p.desc)}</p></div></a>`).join("");
     $("#resOfficial").innerHTML = [...ST().officialLinks, ...RESOURCES.official].map(r => `<a href="${r.url}" target="_blank" rel="noopener">${esc(r.title)} ↗</a>`).join("");
@@ -80,27 +105,13 @@
 
   /* ---------------- Residency-aware costs & rules (spec 003) ---------------- */
   const NAT = typeof NATIONAL !== "undefined" ? NATIONAL : { regions: [], universities: [] };
-  const isResident = u => u.state === profile.state;
-  /** Tuition/cost as it applies to this family: in-state for their own state, otherwise out-of-state. */
+  /* Residency rules live in assets/residency.js (PF_RES, unit-tested): the HOME state decides residency */
+  const isResident = u => PF_RES.isResident(u, profile.state);
   /* Official federal figures (College Scorecard, spec 004), refreshed monthly by a reviewed PR */
   const OFF = (typeof OFFICIAL !== "undefined" && OFFICIAL.schools) || {};
   const officialOf = u => (OFF[u.id] && OFF[u.id].match !== "unresolved" ? OFF[u.id] : null);
-  /* Scorecard's cost of attendance uses in-state tuition at public universities; derive the out-of-state total */
-  const officialCoaOut = o => o.coa == null ? null : (o.ownership === "public" && o.tuitionIn != null && o.tuitionOut != null ? o.coa + (o.tuitionOut - o.tuitionIn) : o.coa);
-  function costOf(u) {
-    const o = officialOf(u), estimated = u.tuitionOut != null;   /* national-list costs are estimates; prefer official */
-    if (isResident(u)) {
-      if (estimated && o && o.tuitionIn != null) return { tuition: o.tuitionIn, coa: o.coa, label: "in-state", official: true };
-      const tuition = u.tuitionIn ?? u.tuition;
-      const coa = u.coa ?? (u.coaOut != null ? u.coaOut - ((u.tuitionOut ?? 0) - (u.tuitionIn ?? 0)) : null);
-      return { tuition, coa, label: "in-state", approx: estimated };
-    }
-    if (estimated) {
-      if (o && o.tuitionOut != null) return { tuition: o.tuitionOut, coa: officialCoaOut(o) ?? u.coaOut, label: "out-of-state", official: true, coaDerived: o.ownership === "public" };
-      return { tuition: u.tuitionOut, coa: u.coaOut, label: "out-of-state", approx: true };
-    }
-    return { tuition: u.tuition, coa: u.coa, label: "resident rate; out-of-state not listed" };
-  }
+  /** Tuition/cost as it applies to this family: in-state, out-of-state, a single private rate, or not listed. */
+  const costOf = u => PF_RES.costOf(u, profile.state, officialOf(u));
   const pctTxt = v => (v == null ? "—" : `${Math.round(v * 1000) / 10}%`);
   function officialBlock(u) {
     const o = officialOf(u); if (!o) return "";
@@ -120,16 +131,24 @@
       <p class="muted small">Most recent federal data (often 1–2 years behind), retrieved ${esc(OFFICIAL.retrieved || "—")}. <a href="${esc(OFFICIAL.sourceUrl || "https://collegescorecard.ed.gov/")}" target="_blank" rel="noopener">Source ↗</a></p>
     </div>`;
   }
-  function scopedUniversities(scope) {
-    if (scope === "national") return NAT.universities;
-    if (scope === "all") return [...ST().universities, ...NAT.universities];
-    return ST().universities;
+  const scopedUniversities = scope => PF_RES.universityPool(scope, profile.state, profile.explore, LIVE_PACKS, NAT);
+  /* Scope options: home pack (if any), each explore state, national, all (spec 005) */
+  function fillUniScope() {
+    const sel = $("#fScope"), cur = sel.value === "state" ? "home" : sel.value;
+    const hasHome = !ST().noGuide;
+    const opts = [...(hasHome ? [["home", `In my state (${ST().name})`]] : []), ...profile.explore.map(c => [`st:${c}`, stateName(c)]),
+      ["national", "Out-of-state & national"], ["all", "All"]];
+    sel.innerHTML = opts.map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join("");
+    sel.value = opts.some(([v]) => v === cur) ? cur : (hasHome ? "home" : "national");
   }
   function fillUniRegions() {
     /* Runs at startup via fillRegions(), before NAT is initialized below, so read the global directly */
     const natRegions = typeof NATIONAL !== "undefined" ? NATIONAL.regions : [];
-    const scope = $("#fScope") ? $("#fScope").value : "home";
-    const regions = scope === "national" ? natRegions : scope === "all" ? [...ST().regions, ...natRegions] : ST().regions;
+    const scope = $("#fScope").value;
+    const packRegions = c => (LIVE_PACKS[c] && LIVE_PACKS[c].regions) || [];
+    const regions = scope === "national" ? natRegions
+      : scope === "all" ? [...new Set([...ST().regions, ...profile.explore.flatMap(packRegions), ...natRegions])]
+      : scope.startsWith("st:") ? packRegions(scope.slice(3)) : ST().regions;
     const cur = $("#fRegion").value;
     $("#fRegion").innerHTML = `<option value="all">All regions</option>` + regions.map(r => `<option>${esc(r)}</option>`).join("");
     if (regions.includes(cur)) $("#fRegion").value = cur;
@@ -141,8 +160,7 @@
     if (rank == null) return null;
     const auto = !!(u.autoPct && isResident(u) && rank <= u.autoPct);   /* state rules apply only to residents (FR-004) */
     /* Public universities admit non-residents at lower rates, so treat them one selectivity level harder (spec 003) */
-    const STEP = { accessible: "moderate", moderate: "selective", selective: "highly", highly: "highly" };
-    const sel = u.type === "Public" && !isResident(u) ? STEP[u.sel] : u.sel;
+    const sel = PF_RES.fitSelectivity(u, profile.state);
     let tier;
     if (sel === "highly") tier = auto ? "target" : "reach";
     else if (sel === "selective") tier = auto || rank <= 25 ? "target" : "reach";
@@ -164,21 +182,25 @@
     if (!allLinks.cost && o && o.priceCalculatorUrl) allLinks.cost = o.priceCalculatorUrl;
     const links = Object.entries(allLinks).map(([k, v]) => `<a href="${esc(v)}" target="_blank" rel="noopener">${esc(LINK_LABEL[k] || k[0].toUpperCase() + k.slice(1))} ↗</a>`).join("");
     const c = costOf(u), resident = isResident(u), national = u.tuitionOut != null;
+    const npc = allLinks.cost || u.links.netPrice || u.links.admissions || u.links.home;
+    const regional = PF_RES.regionalFor(u, profile.state, typeof REGIONAL_PROGRAMS !== "undefined" ? REGIONAL_PROGRAMS : {});
     const acceptance = o && o.admissionRate != null ? `${pctTxt(o.admissionRate)} <small class="fed">(federal data)</small>` : esc(u.acceptance);
-    const over = profile.budget !== "any" && c.tuition > +profile.budget;
+    const over = profile.budget !== "any" && c.tuition != null && c.tuition > +profile.budget;
     const autoLine = u.autoPct
-      ? (resident ? `Top ${u.autoPct}% of ${esc(ST().name)} class${u.autoPct === 5 ? " (major not guaranteed)" : ""}` : "Not available to out-of-state applicants (holistic review)")
+      ? (resident ? `Top ${u.autoPct}% of ${esc(ST().name)} class${u.autoPct === 5 ? " (major not guaranteed)" : ""}` : `For ${esc(stateName(u.state))} residents only (holistic review for others)`)
       : u.type === "Private" ? "None (private, holistic)" : (resident ? "None (holistic review)" : "Not applicable: out-of-state applicants are reviewed holistically, often with higher standards");
-    return `<article class="card uni${national && !resident ? " uni-out" : ""}">
-      <div class="uni-head"><div><h3>${esc(u.name)}</h3><p class="muted small">${esc(u.city)}${national ? `, ${esc(u.state)}` : ""} · ${esc(u.region)} · ${u.type}${u.ivy ? ` · <span class="tag">Ivy League</span>` : ""}${!resident ? ` · <span class="oos">Out-of-state</span>` : ""}</p></div></div>
+    return `<article class="card uni${!resident ? " uni-out" : ""}">
+      <div class="uni-head"><div><h3>${esc(u.name)}</h3><p class="muted small">${esc(u.city)}${national || !resident ? `, ${esc(u.state)}` : ""} · ${esc(u.region)} · ${u.type}${u.ivy ? ` · <span class="tag">Ivy League</span>` : ""}${!resident ? ` · <span class="oos">Out-of-state</span>` : ""}</p></div></div>
       <div class="badges">${fitBadge(u)}${over ? `<span class="badge warnb">Above budget: check aid</span>` : ""}</div>
       <p class="small rank-line">🏅 ${esc(u.rankLabel)}</p>
       <div class="kv">
-        <div><span>Tuition / yr (${c.label}${c.official ? ", official" : ""})</span><strong>${c.approx ? "≈ " : ""}${money(c.tuition)}</strong></div>
+        <div><span>Tuition / yr${c.label === "single" ? (c.official ? " (official)" : "") : ` (${c.label}${c.official ? ", official" : ""})`}</span><strong>${c.notListed ? "Not listed" : (c.approx ? "≈ " : "") + money(c.tuition)}</strong></div>
         <div><span>Total cost / yr</span><strong>${c.coa != null ? (c.approx || c.coaDerived ? "≈ " : "") + money(c.coa) : "—"}</strong></div>
         <div><span>Acceptance</span><strong>${acceptance}</strong></div>
       </div>
-      ${u.costNote && !c.official ? `<p class="small cost-note">💲 ${esc(u.costNote)}</p>` : ""}
+      ${c.notListed ? `<p class="small cost-note">💲 Out-of-state cost not listed. Use the <a href="${esc(npc)}" target="_blank" rel="noopener">net price calculator ↗</a> for your family's cost.</p>` : ""}
+      ${u.costNote && !c.official && !c.notListed ? `<p class="small cost-note">💲 ${esc(u.costNote)}</p>` : ""}
+      ${regional.map(r => `<p class="small regional">🤝 <strong>${esc(r.programName)}:</strong> ${esc(r.note)}${r.perProgram ? " Applies only to approved degree programs." : ""} <a href="${esc(r.url)}" target="_blank" rel="noopener">Official details ↗</a></p>`).join("")}
       <p class="small"><strong>Automatic admission:</strong> ${autoLine}</p>
       <p class="small"><strong>Known for:</strong> ${esc(u.notable)}</p>
       <p class="small"><strong>Aid:</strong> ${esc(u.aid)}</p>
@@ -194,12 +216,15 @@
     const scope = $("#fScope").value, area = $("#fArea").value, type = $("#fType").value, region = $("#fRegion").value, cost = +$("#fCost").value, sort = $("#fSort").value;
     const pool = scopedUniversities(scope);
     const list = pool.filter(u => (area === "all" || u.areas.includes(area)) && (type === "all" || u.type === type || (type === "ivy" && u.ivy)) &&
-      (region === "all" || u.region === region) && costOf(u).tuition <= cost)
-      .sort((a, b) => sort === "name" ? a.name.localeCompare(b.name) : sort === "tuition" ? costOf(a).tuition - costOf(b).tuition : a.rankSort - b.rankSort);
+      (region === "all" || u.region === region) && (costOf(u).tuition == null ? cost >= 999999 : costOf(u).tuition <= cost))
+      .sort((a, b) => sort === "name" ? a.name.localeCompare(b.name) : sort === "tuition" ? (costOf(a).tuition ?? Infinity) - (costOf(b).tuition ?? Infinity) : a.rankSort - b.rankSort);
     $("#uniList").innerHTML = list.map(uniCard).join("") || "<p>No universities match these filters. Try widening them.</p>";
-    const where = scope === "national" ? "out-of-state & national universities" : scope === "all" ? `universities (${ST().name} + national)` : `universities in ${ST().name}`;
+    const packsShown = [...(ST().noGuide ? [] : [ST().name]), ...profile.explore.map(stateName)];
+    const where = scope === "national" ? "out-of-state & national universities"
+      : scope === "all" ? `universities (${[...packsShown, "national"].join(" + ")})`
+      : scope.startsWith("st:") ? `universities in ${stateName(scope.slice(3))} (out-of-state for you)` : `universities in ${ST().name}`;
     $("#uniCount").textContent = `Showing ${list.length} of ${pool.length} ${where}` + (profile.rank ? ` · fit based on top ${profile.rank}% class rank` : " · add class rank in your profile to see Reach / Target / Likely");
-    $("#pathwayBlock").hidden = scope === "national";
+    $("#pathwayBlock").hidden = ST().noGuide || !(scope === "home" || scope === "all");
   }
   $("#fScope").addEventListener("change", () => { fillUniRegions(); renderUnis(); });
   ["#fArea", "#fType", "#fRegion", "#fCost", "#fSort"].forEach(s => $(s).addEventListener("change", renderUnis));
@@ -510,7 +535,7 @@
     if (!e.key || !e.key.startsWith("pathfolio:")) return;
     if (e.key === "pathfolio:plan") { plan = store.get("plan", []); updatePlanCount(); }
     else if (e.key === "pathfolio:application") appState = Object.assign({ activityOrder: [], honorOrder: [], note: "", resume: {} }, store.get("application", {}));
-    else if (e.key === "pathfolio:profile") { profile = store.get("profile", profile); fillProfileForm(); }
+    else if (e.key === "pathfolio:profile") { profile = normalize(store.get("profile", profile)); fillRegions(); fillProfileForm(); renderStateStatic(); renderRank(); renderUnis(); renderRoadmap(); renderOpps(); }
     else return;
     const view = (location.hash || "#home").slice(1);
     if (view === "plan") renderPlan(); else if (view === "application") renderApplication();
@@ -560,7 +585,7 @@
       appState = { activityOrder: data.application.activityOrder, honorOrder: data.application.honorOrder, note: data.application.note || "", resume: data.application.resume || {} };
     }
     lastRestoreWarning = warning;
-    if (data.profile && typeof data.profile === "object") { profile = { ...profile, ...data.profile }; if (!STATES[profile.state]) profile.state = "TX"; store.set("profile", profile); }
+    if (data.profile && typeof data.profile === "object") { profile = normalize({ ...profile, ...data.profile }); store.set("profile", profile); }
     if (data.quiz) store.set("quiz", data.quiz);
     savePlan(); saveApp(); markBackedUp(); requestPersistence();
     fillRegions(); fillProfileForm(); renderStateStatic(); renderRank(); renderUnis(); renderRoadmap(); renderOpps(); renderPlan();
@@ -678,7 +703,7 @@
       <div class="grid g3">
         <div class="card stat"><span class="stat-label">Median pay (US)</span><span class="stat-value sm">${esc(p.pay)}</span></div>
         <div class="card stat"><span class="stat-label">Job growth 2024–34</span><span class="stat-value sm">${esc(p.growth)}</span></div>
-        <div class="card stat"><span class="stat-label">${esc(ST().name)} employers</span><span class="small">${esc(employersOf(p))}</span></div>
+        <div class="card stat"><span class="stat-label">${ST().noGuide ? "Employers" : esc(ST().name) + " employers"}</span><span class="small">${esc(employersOf(p))}</span></div>
       </div>
       <div class="card"><h2>🎓 College majors</h2><div class="tags">${p.majors.map(m => `<span class="tag lg">${esc(m)}</span>`).join("")}</div></div>
 
@@ -692,8 +717,8 @@
       ${(() => { const rel = oppsForState().filter(o => o.areas.some(a => p.areas.includes(a))).sort((a, b) => dateInfo(a).rank - dateInfo(b).rank).slice(0, 6);
         return rel.length ? `<h2 class="section-title">📌 Related opportunities</h2><div class="grid g3">${rel.map(oppCard).join("")}</div><p class="small"><a href="#opportunities">See all opportunities →</a></p>` : ""; })()}
 
-      <h2 class="section-title">🏫 ${esc(ST().name)} universities for this path</h2>
-      ${pathways}${uniBlock}${natBlock}
+      <h2 class="section-title">🏫 ${ST().noGuide ? "Universities" : esc(ST().name) + " universities"} for this path</h2>
+      ${ST().noGuide ? `<p class="muted small">No ${esc(ST().name)} guide yet, so these are national and out-of-state options.</p>` : pathways + uniBlock}${natBlock}
 
       <h2 class="section-title">🎬 Watch & learn</h2>
       <div class="grid g3">
@@ -705,7 +730,7 @@
   function uniMini(u) {
     const c = costOf(u), f = fitFor(u, profile.rank);
     return `<li><a href="${u.links.admissions || u.links.home}" target="_blank" rel="noopener"><strong>${esc(u.name)}</strong></a>
-      ${isResident(u) && u.region === profile.region ? "📍" : ""}<span class="muted small"> · ${c.approx ? "≈ " : ""}${money(c.tuition)}/yr${c.label === "out-of-state" ? " out-of-state" : ""}${f ? ` · ${TIER[f.tier]}` : ""}${f && f.auto ? " · auto-admit ✓" : ""}</span></li>`;
+      ${isResident(u) && u.region === profile.region ? "📍" : ""}<span class="muted small"> · ${c.notListed ? "out-of-state cost not listed" : `${c.approx ? "≈ " : ""}${money(c.tuition)}/yr${c.label === "out-of-state" ? " out-of-state" : ""}`}${f ? ` · ${TIER[f.tier]}` : ""}${f && f.auto ? " · auto-admit ✓" : ""}</span></li>`;
   }
 
   /* ---------------- Opportunities ---------------- */
