@@ -76,7 +76,7 @@ description: "Tasks for the multi-state data model (home state vs. states to exp
 - [X] T026 [P] Update `CLAUDE.md`: `assets/residency.js` (PF_RES) in the repository map, `test-residency.mjs` in Commands, and the convention "`profile.state` = home state (any of 50 + DC); `profile.explore` = live packs to browse"
 - [X] T027 Run all checks: `test-residency`, `test-application`, `test-universities`, `validate-data`, `build-opportunities --check`, `build-universities --check`, and `node --check` on all JS
 - [X] T028 Browser check, headless, at 1280px and 390px: quickstart scenarios A–H, with no console errors
-- [ ] T029 PR to `main`: `Closes #13`, spec link, tasks completed; note that the regional member lists need a reviewer to fill them from the official pages
+- [X] T029 PR to `main`: `Closes #13`, spec link, tasks completed; note that the regional member lists need a reviewer to fill them from the official pages
 
 ## Dependencies & execution order
 
