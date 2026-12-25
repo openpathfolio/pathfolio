@@ -112,6 +112,26 @@ if (PRUNE) {
   }
 }
 
+/* ---------- Near-duplicate detection ----------
+   Automated additions sometimes re-discover a listed program under a new id and a deeper URL
+   (e.g. /clarkscholars/ProgramDetails.php for /clarkscholars/). Treat an addition as a duplicate
+   when it shares a host with an existing listing and either the same URL folder with similar
+   titles, or near-identical titles. */
+const STOP = new Set(["the", "and", "for", "of", "at", "in", "program", "programs", "summer", "high", "school", "student", "students"]);
+const titleWords = t => new Set(t.toLowerCase().replace(/\([^)]*\)/g, " ").split(/[^a-z0-9]+/).filter(w => w.length > 2 && !STOP.has(w)).map(w => w.replace(/s$/, "")));
+const similarity = (a, b) => { const A = titleWords(a), B = titleWords(b); if (!A.size || !B.size) return 0; let n = 0; for (const w of A) if (B.has(w)) n++; return n / (A.size + B.size - n); };
+const urlParts = u => { try { const x = new URL(u); return { host: x.hostname.replace(/^www\./, ""), dir: x.pathname.replace(/\/[^/]*\.[a-z0-9]+$/i, "").replace(/\/+$/, "").toLowerCase() }; } catch { return { host: "", dir: "" }; } };
+function nearDuplicate(e, existing) {
+  const a = urlParts(e.url);
+  for (const o of existing) {
+    const b = urlParts(o.url);
+    if (!a.host || a.host !== b.host) continue;
+    const sim = similarity(e.title, o.title);
+    if ((a.dir === b.dir && sim >= 0.5) || sim >= 0.8) return o;
+  }
+  return null;
+}
+
 /* ---------- Merge ---------- */
 const byId = new Map();
 const origin = new Map();
@@ -126,6 +146,8 @@ for (const s of sources) {
     const e = { ...o, source: o.source || s.name };
     validateFull(e, `${s.name}:${o.id || "(no id)"}`);
     if (byId.has(e.id)) { warnings.push(`${s.name}: addition "${e.id}" already exists, so it was ignored (send it as an update instead)`); continue; }
+    const dup = nearDuplicate(e, byId.values());
+    if (dup) { warnings.push(`${s.name}: addition "${e.id}" looks like existing "${dup.id}", so it was ignored (send it as an update to "${dup.id}" instead)`); continue; }
     byId.set(e.id, e); origin.set(e.id, s.name);
   }
 }

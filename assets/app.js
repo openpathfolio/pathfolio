@@ -712,7 +712,9 @@
   const OPP_TYPES = { internship: "💼 Internship", "summer-program": "☀️ Summer program", research: "🔬 Research", competition: "🏆 Competition", scholarship: "🎓 Scholarship", certification: "🏅 Certification", volunteer: "🤝 Volunteer / experience", publication: "📰 Publication" };
   const OPP_CAT = { internship: "intern", "summer-program": "summer", research: "research", competition: "compete", scholarship: "custom", certification: "cert", volunteer: "intern", publication: "publish" };
   const COST = { free: "Free", paid: "Paid", stipend: "Paid / stipend", fee: "Fee", varies: "Cost varies" };
-  const oppsForState = () => (typeof OPPORTUNITIES === "undefined" ? [] : OPPORTUNITIES).filter(o => o.states.includes("US") || o.states.includes(profile.state));
+  const allOpps = () => (typeof OPPORTUNITIES === "undefined" ? [] : OPPORTUNITIES);
+  const isLocalOpp = o => o.states.includes("US") || o.states.includes(profile.state);
+  const oppsForState = () => allOpps().filter(isLocalOpp);
   /* Deadline status: computed in the browser from today's date */
   const parseDay = s => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
   const fmtDay = s => parseDay(s).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
@@ -745,6 +747,7 @@
       <h3><a href="${o.url}" target="_blank" rel="noopener">${esc(o.title)} ↗</a></h3>
       <p class="small muted">${esc(o.org)}${o.location ? " · " + esc(o.location) : ""}</p>
       <p class="small">${esc(o.description)}</p>${fresh}
+      ${isLocalOpp(o) ? "" : `<p class="small stale-note">📍 Outside ${esc(ST().name)}: may be limited to students who live in ${esc(o.states.join(", "))}. Check eligibility.</p>`}
       <div class="badges"><span class="badge ${o.cost === "fee" ? "warnb" : "likely"}">${COST[o.cost]}</span>
         <span class="badge neutral">${Math.min(...o.grades) === Math.max(...o.grades) ? `Grade ${o.grades[0]}` : `Grades ${Math.min(...o.grades)}–${Math.max(...o.grades)}`}${o.minAge ? ` · ${o.minAge}+` : ""}</span>
         ${["none", "closed"].includes(di.kind) ? `<span class="badge neutral">${DATE_ICON[di.kind]} ${esc(di.label)}</span>` : ""}</div>
@@ -754,8 +757,8 @@
   $("#oType").innerHTML = `<option value="all">All types</option>` + Object.entries(OPP_TYPES).map(([k, v]) => `<option value="${k}">${v}</option>`).join("");
   $("#oArea").innerHTML = `<option value="all">All areas</option>` + Object.entries(AREAS).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join("");
   function renderOpps() {
-    const type = $("#oType").value, area = $("#oArea").value, grade = $("#oGrade").value, cost = $("#oCost").value, dl = $("#oStatus").value, q = $("#oSearch").value.trim().toLowerCase();
-    const all = oppsForState().map(o => ({ o, di: dateInfo(o) }));
+    const where = $("#oWhere").value, type = $("#oType").value, area = $("#oArea").value, grade = $("#oGrade").value, cost = $("#oCost").value, dl = $("#oStatus").value, q = $("#oSearch").value.trim().toLowerCase();
+    const all = (where === "all" ? allOpps() : oppsForState()).map(o => ({ o, di: dateInfo(o) }));
     const list = all.filter(({ o, di }) => (type === "all" || o.type === type) && (area === "all" || o.areas.includes(area)) &&
       (grade === "all" || o.grades.includes(+grade)) && (cost === "all" || (cost === "free" ? ["free", "paid", "stipend"].includes(o.cost) : o.cost === cost)) &&
       (dl === "all" || (dl === "published" && ["open", "soon", "upcoming"].includes(di.kind)) || (dl === "soon30" && di.days != null && di.days <= 30 && di.kind !== "upcoming") || (dl === "nodate" && di.kind === "none")) &&
@@ -768,7 +771,7 @@
       : `🗓️ No deadlines for the upcoming cycle have been published yet. The weekly research update adds them as soon as programs announce dates.`;
     const sp = $("#showPublished"); if (sp) sp.onclick = () => { $("#oStatus").value = "published"; renderOpps(); };
     $("#oppList").innerHTML = list.map(x => oppCard(x.o)).join("") || "<p>No opportunities match. Try widening the filters.</p>";
-    $("#oppCount").textContent = `Showing ${list.length} of ${all.length} opportunities (national + ${ST().name}), soonest deadlines first`;
+    $("#oppCount").textContent = `Showing ${list.length} of ${all.length} opportunities (${where === "all" ? "all locations" : `national + ${ST().name}`}), soonest deadlines first${where === "all" ? "" : ` · ${allOpps().length - all.length} more in other states (set Where to All locations)`}`;
     renderHomeDeadlines();
   }
   function renderHomeDeadlines() {
@@ -776,7 +779,7 @@
     $("#homeDeadlines").innerHTML = up.length ? `<div class="card"><h2>📅 Upcoming deadlines</h2><ul class="kit-list">${up.map(x =>
       `<li><span><a href="${x.o.url}" target="_blank" rel="noopener"><strong>${esc(x.o.title)}</strong></a><br><span class="small dl-text dl-${x.di.kind}">${DATE_ICON[x.di.kind]} ${esc(x.di.label)}</span></span></li>`).join("")}</ul><p class="small"><a href="#opportunities">See all opportunities →</a></p></div>` : "";
   }
-  ["#oType", "#oArea", "#oGrade", "#oCost", "#oStatus"].forEach(s => $(s).addEventListener("change", renderOpps));
+  ["#oWhere", "#oType", "#oArea", "#oGrade", "#oCost", "#oStatus"].forEach(s => $(s).addEventListener("change", renderOpps));
   $("#oSearch").addEventListener("input", renderOpps);
 
   /* ---------------- Build profile page ---------------- */

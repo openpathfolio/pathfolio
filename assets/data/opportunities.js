@@ -151,37 +151,6 @@ const OPPORTUNITIES = [
   "source": "curated"
  },
  {
-  "states": [
-   "TX"
-  ],
-  "source": "web-research",
-  "lastVerified": "2026-12-25",
-  "id": "ttu-clark-scholars-program",
-  "title": "Anson L. Clark Scholar Program",
-  "org": "Texas Tech University",
-  "type": "research",
-  "location": "Lubbock, TX",
-  "grades": [
-   11,
-   12
-  ],
-  "minAge": 17,
-  "cost": "stipend",
-  "costNote": "No program fees; room, board and meals covered; $750 stipend after the final report; $25 application fee; travel not covered",
-  "deadline": null,
-  "deadlineNote": "2027 deadline not published; contact clark.scholars@ttu.edu",
-  "cycle": "Summer 2027",
-  "status": "upcoming",
-  "areas": [
-   "sci",
-   "eng"
-  ],
-  "url": "https://www.depts.ttu.edu/clarkscholars/ProgramDetails.php",
-  "description": "Seven-week summer research program with Texas Tech faculty (2026: June 21 to August 6). Applicants must be 17 by the start date, U.S. citizens or permanent residents, and graduating in the current or following year.",
-  "recurring": true,
-  "evidenceUrl": "https://www.depts.ttu.edu/clarkscholars/ProgramDetails.php"
- },
- {
   "id": "clark-scholars",
   "title": "Anson L. Clark Scholars Program",
   "org": "Texas Tech University",
@@ -1328,7 +1297,7 @@ const OPPORTUNITIES = [
    12
   ],
   "minAge": 15,
-  "cost": "paid",
+  "cost": "fee",
   "costNote": "$4,500 tuition (Summer 2027), due only after a placement is accepted",
   "deadline": null,
   "deadlineNote": "Application opens Jan 20, 2027 (page also says mid-January); deadline listed only as March 2027, no day given. Program June 7 - July 14, 2027",

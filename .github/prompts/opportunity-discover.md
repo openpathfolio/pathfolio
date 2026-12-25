@@ -9,7 +9,7 @@ Find up to **MAX_NEW** new, real opportunities for high-school students in **SCO
 ## Where to look (in this order)
 1. **Targets:** `data/opportunities/targets/SCOPE.json` lists official organizations, with known pages and search hints. Check the known `pages` first, then use the `searchHints`, which are restricted to the official domain.
 2. **Open web search** for TOPIC in SCOPE. For a state: its universities, medical centers, state agencies and statewide nonprofits. For `US`: federal agencies, national labs and national nonprofits.
-3. Skip anything already listed (compare titles and official URLs against `assets/data/opportunities.js`).
+3. Skip anything already listed (compare titles and official URLs against `assets/data/opportunities.js`). The same program on a deeper page of the same site (e.g. `/clarkscholars/ProgramDetails.php` vs `/clarkscholars/`) is already listed: send corrections as an update to its existing id, not a new addition. The build ignores near-duplicate additions.
 
 ## Output file (merge-safe)
 Write `OUTPUT` (e.g. `data/opportunities/sources/research-discover-TX.json`):
@@ -24,7 +24,7 @@ Write `OUTPUT` (e.g. `data/opportunities/sources/research-discover-TX.json`):
   - `id`: a stable lowercase-hyphen slug
   - `states`: `["US"]` or `["SCOPE"]`
   - `grades`: integers 6–12
-  - `cost`: `free` | `paid` | `stipend` | `fee` | `varies`
+  - `cost`: `free` | `paid` | `stipend` | `fee` | `varies` (`paid`/`stipend` mean the **student is paid**; any tuition or fee the family pays is `fee`)
   - `areas`: keys from `AREAS` in `assets/data/common/registry.js`
   - `recurring`: true or false
   - `description`: ≤ 400 characters, plain and factual

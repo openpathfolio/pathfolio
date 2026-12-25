@@ -309,37 +309,6 @@
       "description": "Five-day on-campus engineering camp run by the Engineering Opportunities Center for high school sophomores, juniors and seniors. The 2026 camp ran June 14-18. 2027 dates are not yet published.",
       "recurring": true,
       "evidenceUrl": "https://www.depts.ttu.edu/coe/eoc/explore/camp.php"
-    },
-    {
-      "states": [
-        "TX"
-      ],
-      "source": "web-research",
-      "lastVerified": "2026-12-25",
-      "id": "ttu-clark-scholars-program",
-      "title": "Anson L. Clark Scholar Program",
-      "org": "Texas Tech University",
-      "type": "research",
-      "location": "Lubbock, TX",
-      "grades": [
-        11,
-        12
-      ],
-      "minAge": 17,
-      "cost": "stipend",
-      "costNote": "No program fees; room, board and meals covered; $750 stipend after the final report; $25 application fee; travel not covered",
-      "deadline": null,
-      "deadlineNote": "2027 deadline not published; contact clark.scholars@ttu.edu",
-      "cycle": "Summer 2027",
-      "status": "upcoming",
-      "areas": [
-        "sci",
-        "eng"
-      ],
-      "url": "https://www.depts.ttu.edu/clarkscholars/ProgramDetails.php",
-      "description": "Seven-week summer research program with Texas Tech faculty (2026: June 21 to August 6). Applicants must be 17 by the start date, U.S. citizens or permanent residents, and graduating in the current or following year.",
-      "recurring": true,
-      "evidenceUrl": "https://www.depts.ttu.edu/clarkscholars/ProgramDetails.php"
     }
   ],
   "targetSuggestions": [
