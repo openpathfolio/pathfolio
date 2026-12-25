@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16",
+  "generatedAt": "2026-12-21",
   "scope": "US",
   "job": "verify",
   "updates": [
@@ -97,41 +97,51 @@
       "lastVerified": "2026-11-16",
       "deadlineNote": "Program still offered (1-3 months in summer); no 2027 dates published. Apply through partner conservation corps or local Forest offices.",
       "evidenceUrl": "https://www.fs.usda.gov/working-with-us/opportunities-for-young-people/youth-conservation-corps-opportunities"
+    },
+    {
+      "id": "clark-scholars",
+      "opens": "2027-01-02",
+      "deadline": "2027-02-15",
+      "cycle": "Summer 2027",
+      "status": "upcoming",
+      "lastVerified": "2026-12-21",
+      "evidenceUrl": "https://www.depts.ttu.edu/clarkscholars/ApplicationDetails.php",
+      "deadlineNote": "Deadline Feb 15, 2027 11:59 PM CT; program runs June 20 - Aug 5, 2027"
+    },
+    {
+      "id": "cyberpatriot",
+      "cycle": "2026-27",
+      "status": "unknown",
+      "lastVerified": "2026-12-21",
+      "evidenceUrl": "https://www.uscyberpatriot.org/competition-schedule/",
+      "deadlineNote": "CyberPatriot 19 (2026-27): State Round Dec 10-13, 2026; Semifinals Jan 21-23, 2027; National Finals Mar 12-16, 2027. No registration deadline published on the schedule page; see the Register page."
     }
   ],
   "additions": [],
   "skipped": [
     {
-      "id": "clark-scholars",
-      "reason": "not reached this run (topic focus: creative-hands; limited budget)"
-    },
-    {
-      "id": "cyberpatriot",
-      "reason": "not reached this run (topic focus: creative-hands; limited budget)"
-    },
-    {
       "id": "gencyber",
-      "reason": "not reached this run (topic focus: creative-hands; limited budget)"
+      "reason": "public.cyber.mil/gencyber redirects to cyber.mil page with no readable content; not recorded"
     },
     {
       "id": "hosa",
-      "reason": "not reached this run (topic focus: creative-hands; limited budget)"
+      "reason": "not reached this run (topic focus: stem; limited budget)"
     },
     {
       "id": "john-locke-essay",
-      "reason": "not reached this run (topic focus: creative-hands; limited budget)"
+      "reason": "not reached this run (topic focus: stem; limited budget)"
     },
     {
       "id": "jei",
-      "reason": "not reached this run (topic focus: creative-hands; limited budget)"
+      "reason": "not reached this run (topic focus: stem; limited budget)"
     },
     {
       "id": "usaco",
-      "reason": "not reached this run (topic focus: creative-hands; limited budget)"
+      "reason": "usaco.org returned 403 to fetch; search snippet showed conflicting season data, not recorded"
     },
     {
       "id": "wharton-investment",
-      "reason": "not reached this run (topic focus: creative-hands; limited budget)"
+      "reason": "not reached this run (topic focus: stem; limited budget)"
     }
   ]
 }
