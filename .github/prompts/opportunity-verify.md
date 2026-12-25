@@ -30,7 +30,7 @@ Write `OUTPUT` (e.g. `data/opportunities/sources/research-verify-TX.json`):
 3. If dates are **not published yet**, set `status: "upcoming"` or `"unknown"` and `deadlineNote` (e.g. "2027 dates not yet announced; usually mid-February"), and leave `deadline` unset.
 4. If the program has ended or changed form, set `status: "not-offered"` and explain in `deadlineNote`.
 5. Always set `lastVerified: "TODAY"` for listings you re-checked.
-6. Only these fields may appear in an update: `deadline, opens, deadlineNote, cycle, lastVerified, evidenceUrl, url, cost, costNote, grades, minAge, location, description, status`.
+6. Only these fields may appear in an update: `deadline, opens, deadlineNote, cycle, lastVerified, evidenceUrl, url, cost, costNote, grades, minAge, location, description, status`. For `cost`, `paid`/`stipend` mean the **student is paid**; tuition or any fee the family pays is `fee`. Keep `cost` and `costNote` consistent.
 
 ## Rules (strict)
 - **Never guess or invent dates.** Record only dates you saw on an official page. Aggregators and listicles are not evidence.

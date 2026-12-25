@@ -65,6 +65,7 @@ Manual UI check: open `index.html` in a browser at desktop width and at 390px ph
 - localStorage keys use the prefix `pathfolio:` (`plan`, `profile`, `quiz`, `application`). The backup JSON is **version 2**: `{app:"pathfolio", version: 2, profile, plan, quiz, application}`. Plan items may carry `details`, `isActivity` and `isHonor`. Restores go through `PF_APP.migrateBackup`; keep v1 restorable (fixture: `scripts/fixtures/backup-v1.json`).
 - Application field limits live only in `APP_LIMITS` (`common/content.js`). Optional per-state `appHints` (with https sources) feed the Application Tips tab.
 - Data facts carry a source. Use `≈` for approximate figures. Never invent dates.
+- Opportunity `states`: `["US"]` = open nationally; state codes = limited to residents of those states. By default families see national + their own state; other states appear only under Where → All locations. Automated additions that near-duplicate an existing listing (same site, similar title) are ignored by the build.
 - Opportunity ids are stable lowercase-hyphen slugs. Updates from automation may only touch time-sensitive fields (see `UPDATABLE` in the build script).
 - State-specific text belongs in the state module, never in `common/` or `app.js`.
 - **Residency:** every university has a `state` (state modules get it automatically from `registerState`). Use `costOf(u)` for any displayed cost (in-state for the family's own state, else out-of-state) and never apply `autoPct`/rank rules to non-residents. National entries never set `autoPct`; CI enforces it.
