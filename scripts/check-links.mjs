@@ -31,8 +31,10 @@ function walk(dir, exts, out = []) {
   }
   return out;
 }
+/* data/universities/*.json are raw College Scorecard inputs: the app never shows their links directly
+   (the user-facing ones are generated into assets/data/official.js, which is checked). */
 const files = [join(ROOT, "index.html"), ...walk(join(ROOT, "assets/data"), [".js"]), ...walk(join(ROOT, "data"), [".json"])]
-  .filter(f => !f.endsWith("schema.json"));
+  .filter(f => !f.endsWith("schema.json") && !relative(ROOT, f).startsWith(join("data", "universities")));
 
 /* url → Set(files) */
 const urls = new Map();
@@ -61,8 +63,11 @@ async function check(url) {
   if (r.status === 0 || r.status >= 500) { await new Promise(s => setTimeout(s, 1500)); r = await probe(url, "GET"); } // one retry
   /* blocked = the site refused or ignored an automated check (bot protection, rate limits, timeouts);
      broken  = a definite failure: 404/410, server error, unknown domain, bad TLS certificate */
+  /* Also "blocked", not broken: a temporary DNS failure (EAI_AGAIN), and a server that sends an incomplete
+     certificate chain (browsers fetch the missing intermediate certificate themselves; Node does not). */
+  const MANUAL_ERRORS = ["timeout", "EAI_AGAIN", "UNABLE_TO_VERIFY_LEAF_SIGNATURE"];
   const kind = r.status >= 200 && r.status < 400 ? "ok"
-    : [401, 403, 429, 999].includes(r.status) || r.error === "timeout" ? "blocked" : "broken";
+    : [401, 403, 405, 429, 999].includes(r.status) || MANUAL_ERRORS.includes(r.error) ? "blocked" : "broken";
   return { url, ...r, kind };
 }
 

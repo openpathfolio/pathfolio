@@ -99,7 +99,7 @@ registerState("TX", {
     areas: ["eng", "cs", "sci", "business", "health", "psych", "media", "education", "arts"],
     notable: "Small classes, ABET-accredited engineering science, CS, neuroscience, strong pre-med outcomes.",
     aid: "Generous merit and need-based aid.",
-    links: { home: "https://www.trinity.edu", admissions: "https://www.trinity.edu/admissions", aid: "https://www.trinity.edu/tuition-and-financial-aid-admissions-and-aid" } },
+    links: { home: "https://www.trinity.edu", admissions: "https://www.trinity.edu/admissions", aid: "https://trinity.edu/admissions/aid", cost: "https://trinity.edu/admissions/aid/tuition" } },
 
   { id: "utd", name: "University of Texas at Dallas", city: "Richardson", region: "Dallas–Fort Worth", type: "Public",
     rankSort: 105, rankLabel: "≈ top 110 National", acceptance: "~65–85%", tuition: 15000, coa: 33000, sel: "moderate", autoPct: 10,
@@ -232,7 +232,7 @@ registerState("TX", {
     areas: ["eng", "nursing", "education", "business", "cs", "sci", "env"],
     notable: "Engineering connected to the Gulf Coast petrochemical and energy industry (chemical and industrial engineering).",
     aid: "Merit scholarships.",
-    links: { home: "https://www.lamar.edu", admissions: "https://www.lamar.edu/admissions", aid: "https://www.lamar.edu/financial-aid" } }
+    links: { home: "https://www.lamar.edu", admissions: "https://www.lamar.edu/admissions", aid: "https://www.lamar.edu/financial-aid", cost: "https://admissions.lamar.edu/register/netpricecalculator" } }
 ],
 
   /* Lower-cost and alternative pathways (shown below the university list) */
