@@ -2,7 +2,7 @@
    Official figures from the College Scorecard (U.S. Department of Education). Refreshed monthly by
    .github/workflows/refresh-universities.yml (human-reviewed PR). Spec: specs/004-university-data-pipeline/ */
 const OFFICIAL = {
- "retrieved": "2026-12-04",
+ "retrieved": "2026-12-25",
  "schools": {
   "asu": {
    "admissionRate": 0.8989,
