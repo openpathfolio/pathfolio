@@ -257,6 +257,6 @@ const NATIONAL = {
       sel: "selective", areas: ["sci", "cs", "health", "psych", "arts", "business", "education"],
       notable: "Leading producer of Black women in STEM, pre-med and PhDs; Atlanta University Center partnerships, including a dual-degree engineering pathway.",
       aid: "Merit and need-based aid; use the net price calculator.",
-      links: { home: "https://www.spelman.edu", admissions: "https://www.spelman.edu/admissions", cost: "https://www.spelman.edu/admissions/financial-aid" } }
+      links: { home: "https://www.spelman.edu", admissions: "https://www.spelman.edu/admissions", cost: "https://www.spelman.edu/financial-aid/net-price-calculator.html" } }
   ]
 };

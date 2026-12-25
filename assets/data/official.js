@@ -19,7 +19,7 @@ const OFFICIAL = {
     "75001-110000": 18479
    },
    "ownership": "public",
-   "priceCalculatorUrl": "https://app.meadowfi.com/asu",
+   "priceCalculatorUrl": null,
    "size": 64674,
    "tuitionIn": 12975,
    "tuitionOut": 35167,
@@ -61,7 +61,7 @@ const OFFICIAL = {
     "75001-110000": 16064
    },
    "ownership": "public",
-   "priceCalculatorUrl": "https://financialaid.berkeley.edu/how-aid-works/estimate-your-financial-aid/",
+   "priceCalculatorUrl": null,
    "size": 33068,
    "tuitionIn": 17198,
    "tuitionOut": 54800,
@@ -82,7 +82,7 @@ const OFFICIAL = {
     "75001-110000": 24827
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://npc.collegeboard.org/app/brown",
+   "priceCalculatorUrl": null,
    "size": 7226,
    "tuitionIn": 74650,
    "tuitionOut": 74650,
@@ -103,7 +103,7 @@ const OFFICIAL = {
     "75001-110000": 29762
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://www.finaid.caltech.edu/npc",
+   "priceCalculatorUrl": null,
    "size": 987,
    "tuitionIn": 68208,
    "tuitionOut": 68208,
@@ -124,7 +124,7 @@ const OFFICIAL = {
     "75001-110000": 24455
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://www.cmu.edu/admission/costs-aid/net-price-calculator",
+   "priceCalculatorUrl": null,
    "size": 7304,
    "tuitionIn": 68776,
    "tuitionOut": 68776,
@@ -145,7 +145,7 @@ const OFFICIAL = {
     "75001-110000": 8881
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://cc-seas.financialaid.columbia.edu/estimate-cost",
+   "priceCalculatorUrl": null,
    "size": 8973,
    "tuitionIn": 74180,
    "tuitionOut": 74180,
@@ -166,7 +166,7 @@ const OFFICIAL = {
     "75001-110000": 13422
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://npc.collegeboard.org/app/cornell",
+   "priceCalculatorUrl": null,
    "size": 15995,
    "tuitionIn": 72270,
    "tuitionOut": 72270,
@@ -187,7 +187,7 @@ const OFFICIAL = {
     "75001-110000": 21719
    },
    "ownership": "public",
-   "priceCalculatorUrl": "https://ofa.colorado.edu/netpricecalculator/",
+   "priceCalculatorUrl": null,
    "size": 31939,
    "tuitionIn": 17513,
    "tuitionOut": 47142,
@@ -208,7 +208,7 @@ const OFFICIAL = {
     "75001-110000": 11641
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://admissions.dartmouth.edu/afford/estimate-your-cost",
+   "priceCalculatorUrl": null,
    "size": 4541,
    "tuitionIn": 71525,
    "tuitionOut": 71525,
@@ -229,7 +229,7 @@ const OFFICIAL = {
     "75001-110000": 16813
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://npc.collegeboard.org/student/app/duke",
+   "priceCalculatorUrl": null,
    "size": 6442,
    "tuitionIn": 72795,
    "tuitionOut": 72795,
@@ -250,7 +250,7 @@ const OFFICIAL = {
     "75001-110000": 14175
    },
    "ownership": "public",
-   "priceCalculatorUrl": "https://admission.gatech.edu/npc_2024/",
+   "priceCalculatorUrl": null,
    "size": 18785,
    "tuitionIn": 12008,
    "tuitionOut": 35092,
@@ -271,7 +271,7 @@ const OFFICIAL = {
     "75001-110000": 9995
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://college.harvard.edu/financial-aid/net-price-calculator",
+   "priceCalculatorUrl": null,
    "size": 7601,
    "tuitionIn": 64796,
    "tuitionOut": 64796,
@@ -292,7 +292,7 @@ const OFFICIAL = {
     "75001-110000": 31722
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://www2.howard.edu/student-financial-services/net-price-calculator",
+   "priceCalculatorUrl": null,
    "size": 10108,
    "tuitionIn": 38936,
    "tuitionOut": 38936,
@@ -313,7 +313,7 @@ const OFFICIAL = {
     "75001-110000": 12170
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://npc.collegeboard.org/student/app/jhu",
+   "priceCalculatorUrl": null,
    "size": 5693,
    "tuitionIn": 67170,
    "tuitionOut": 67170,
@@ -334,7 +334,7 @@ const OFFICIAL = {
     "75001-110000": 9623
    },
    "ownership": "public",
-   "priceCalculatorUrl": "https://www.lamar.edu/financial-aid/cost-calculator.html",
+   "priceCalculatorUrl": null,
    "size": 8150,
    "tuitionIn": 8905,
    "tuitionOut": 18625,
@@ -355,7 +355,7 @@ const OFFICIAL = {
     "75001-110000": 28115
    },
    "ownership": "public",
-   "priceCalculatorUrl": "https://inside.mines.edu/npc/",
+   "priceCalculatorUrl": null,
    "size": 6155,
    "tuitionIn": 22658,
    "tuitionOut": 47288,
@@ -376,7 +376,7 @@ const OFFICIAL = {
     "75001-110000": 8020
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://npc.collegeboard.org/app/mit",
+   "priceCalculatorUrl": null,
    "size": 4535,
    "tuitionIn": 64730,
    "tuitionOut": 64730,
@@ -397,7 +397,7 @@ const OFFICIAL = {
     "75001-110000": 11758
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://studentfinance.northeastern.edu/financial-tools-and-calculators/",
+   "priceCalculatorUrl": null,
    "size": 17326,
    "tuitionIn": 69289,
    "tuitionOut": 69289,
@@ -418,7 +418,7 @@ const OFFICIAL = {
     "75001-110000": 18954
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://npc.collegeboard.org/student/app/northwestern",
+   "priceCalculatorUrl": null,
    "size": 9201,
    "tuitionIn": 70589,
    "tuitionOut": 70589,
@@ -439,7 +439,7 @@ const OFFICIAL = {
     "75001-110000": 18203
    },
    "ownership": "public",
-   "priceCalculatorUrl": "https://sfa.osu.edu/incoming-freshmen/about-aid/net-price-calculator",
+   "priceCalculatorUrl": null,
    "size": 45638,
    "tuitionIn": 13641,
    "tuitionOut": 42423,
@@ -460,7 +460,7 @@ const OFFICIAL = {
     "75001-110000": 19131
    },
    "ownership": "public",
-   "priceCalculatorUrl": "https://www.ou.edu/sfc/estimating-costs/net-price-calculator",
+   "priceCalculatorUrl": null,
    "size": 22734,
    "tuitionIn": 10181,
    "tuitionOut": 28301,
@@ -481,7 +481,7 @@ const OFFICIAL = {
     "75001-110000": 4761
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://admission.princeton.edu/cost-aid/financial-aid-estimator",
+   "priceCalculatorUrl": null,
    "size": 5709,
    "tuitionIn": 65510,
    "tuitionOut": 65510,
@@ -502,7 +502,7 @@ const OFFICIAL = {
     "75001-110000": 15253
    },
    "ownership": "public",
-   "priceCalculatorUrl": "https://www.purdue.edu/dfa/cost/calculator",
+   "priceCalculatorUrl": null,
    "size": 44503,
    "tuitionIn": 9992,
    "tuitionOut": 28794,
@@ -649,7 +649,7 @@ const OFFICIAL = {
     "75001-110000": 47999
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://www.spelman.edu/financial-aid/net-price-calculator.html",
+   "priceCalculatorUrl": null,
    "size": 3414,
    "tuitionIn": 32470,
    "tuitionOut": 32470,
@@ -670,7 +670,7 @@ const OFFICIAL = {
     "75001-110000": 6603
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://financialaid.stanford.edu/undergrad/how/calculator/index.html?tab=net-price-calculator",
+   "priceCalculatorUrl": null,
    "size": 7554,
    "tuitionIn": 68544,
    "tuitionOut": 68544,
@@ -754,7 +754,7 @@ const OFFICIAL = {
     "75001-110000": 21393
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://trinity.edu/directory/departments-offices/student-financial-services/tuition-fees",
+   "priceCalculatorUrl": null,
    "size": 2505,
    "tuitionIn": 56496,
    "tuitionOut": 56496,
@@ -859,7 +859,7 @@ const OFFICIAL = {
     "75001-110000": 19256
    },
    "ownership": "public",
-   "priceCalculatorUrl": "https://finaid.uark.edu/aid-calculator.php",
+   "priceCalculatorUrl": null,
    "size": 28677,
    "tuitionIn": 10496,
    "tuitionOut": 31550,
@@ -880,7 +880,7 @@ const OFFICIAL = {
     "75001-110000": 15256
    },
    "ownership": "public",
-   "priceCalculatorUrl": "https://admission.ucla.edu/tuition-aid/net-cost-calculator",
+   "priceCalculatorUrl": null,
    "size": 33475,
    "tuitionIn": 15729,
    "tuitionOut": 53331,
@@ -901,7 +901,7 @@ const OFFICIAL = {
     "75001-110000": 10235
    },
    "ownership": "public",
-   "priceCalculatorUrl": "https://npc.collegeboard.org/app/ufl",
+   "priceCalculatorUrl": null,
    "size": 35629,
    "tuitionIn": 6381,
    "tuitionOut": 30886,
@@ -943,7 +943,7 @@ const OFFICIAL = {
     "75001-110000": 11952
    },
    "ownership": "public",
-   "priceCalculatorUrl": "https://secure.osfa.illinois.edu/npc/npc.asp",
+   "priceCalculatorUrl": null,
    "size": 36258,
    "tuitionIn": 16354,
    "tuitionOut": 36706,
@@ -964,7 +964,7 @@ const OFFICIAL = {
     "75001-110000": 13888
    },
    "ownership": "public",
-   "priceCalculatorUrl": "https://npc.collegeboard.org/app/umich",
+   "priceCalculatorUrl": null,
    "size": 34177,
    "tuitionIn": 18346,
    "tuitionOut": 63962,
@@ -1006,7 +1006,7 @@ const OFFICIAL = {
     "75001-110000": 25263
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://npc.collegeboard.org/student/app/upenn",
+   "priceCalculatorUrl": null,
    "size": 10650,
    "tuitionIn": 71236,
    "tuitionOut": 71236,
@@ -1153,7 +1153,7 @@ const OFFICIAL = {
     "75001-110000": 11427
    },
    "ownership": "public",
-   "priceCalculatorUrl": "https://www.washington.edu/financialaid/getting-started/net-price-calculator/",
+   "priceCalculatorUrl": null,
    "size": 31942,
    "tuitionIn": 13406,
    "tuitionOut": 44640,
@@ -1174,7 +1174,7 @@ const OFFICIAL = {
     "75001-110000": 15839
    },
    "ownership": "public",
-   "priceCalculatorUrl": "https://financialaid.wisc.edu/net-price-calculator/",
+   "priceCalculatorUrl": null,
    "size": 36902,
    "tuitionIn": 12166,
    "tuitionOut": 44191,
@@ -1195,7 +1195,7 @@ const OFFICIAL = {
     "75001-110000": 11284
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://www.vanderbilt.edu/financialaid/net-price-calculator.php",
+   "priceCalculatorUrl": null,
    "size": 7208,
    "tuitionIn": 71226,
    "tuitionOut": 71226,
@@ -1237,7 +1237,7 @@ const OFFICIAL = {
     "75001-110000": 7828
    },
    "ownership": "private",
-   "priceCalculatorUrl": "https://admissions.yale.edu/estimate-your-cost",
+   "priceCalculatorUrl": null,
    "size": 6758,
    "tuitionIn": 69900,
    "tuitionOut": 69900,
