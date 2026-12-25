@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-25",
   "scope": "US",
   "job": "discover",
   "topic": "stem (Engineering, computing, math & physical sciences)",
@@ -358,6 +358,102 @@
       "source": "web-research",
       "recurring": true,
       "evidenceUrl": "https://www.onr.navy.mil/Education-Outreach/K-12-Programs/SEAP"
+    },
+    {
+      "id": "mathcamp",
+      "title": "Canada/USA Mathcamp",
+      "org": "Mathcamp",
+      "type": "summer-program",
+      "states": [
+        "US"
+      ],
+      "location": "Linfield University, McMinnville, OR",
+      "grades": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "minAge": 13,
+      "cost": "fee",
+      "costNote": "Base cost $8,000 with no application fee; need-based aid (over $100,000/yr) can reduce it to $0, and US/Canadian families under $100,000 income can attend free.",
+      "deadline": "2027-02-17",
+      "opens": "2027-01-11",
+      "cycle": "2027",
+      "deadlineNote": "Application and financial aid deadline Feb 17, 2027, 11:59 pm ET; late applications not accepted. Session June 27 - Aug 1, 2027.",
+      "areas": [
+        "sci"
+      ],
+      "url": "https://www.mathcamp.org/",
+      "description": "Five-week residential summer program for mathematically talented students ages 13-18, with courses and guest talks in advanced mathematics. Admission uses a qualifying quiz and application.",
+      "recurring": true,
+      "lastVerified": "2026-12-25",
+      "evidenceUrl": "https://www.mathcamp.org/admission/deadlines",
+      "status": "upcoming",
+      "source": "web-research"
+    },
+    {
+      "id": "first-robotics-competition",
+      "title": "FIRST Robotics Competition (FRC)",
+      "org": "FIRST",
+      "type": "competition",
+      "states": [
+        "US"
+      ],
+      "location": "Local teams and regional events; national championship",
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "minAge": 14,
+      "cost": "varies",
+      "costNote": "Teams pay registration and materials costs; see FIRST costs and materials page. Many teams fundraise or receive sponsor support.",
+      "deadline": null,
+      "cycle": "2027",
+      "deadlineNote": "2027 BIOCORE challenge releases Jan 9, 2027. Team registration dates not confirmed; see FIRST site.",
+      "areas": [
+        "eng",
+        "cs"
+      ],
+      "url": "https://www.firstinspires.org/robotics/frc",
+      "description": "Team robotics competition for ages 14-18 (grades 9-12). Student teams design, build and program a robot to play a field game against other teams, guided by adult mentors.",
+      "recurring": true,
+      "lastVerified": "2026-12-25",
+      "evidenceUrl": "https://www.firstinspires.org/robotics/frc",
+      "status": "upcoming",
+      "source": "web-research"
+    },
+    {
+      "id": "mit-primes-usa",
+      "title": "MIT PRIMES / PRIMES-USA",
+      "org": "MIT Department of Mathematics",
+      "type": "research",
+      "states": [
+        "US"
+      ],
+      "location": "MIT campus (Boston area); PRIMES-USA online",
+      "grades": [
+        10,
+        11
+      ],
+      "cost": "free",
+      "deadline": null,
+      "cycle": "2027",
+      "deadlineNote": "Deadline not listed on the overview page; see the How to Apply pages.",
+      "areas": [
+        "sci",
+        "cs"
+      ],
+      "url": "https://math.mit.edu/research/highschool/primes/",
+      "description": "Free year-long math research program for US high school sophomores and juniors. MIT PRIMES serves Greater Boston students on campus; PRIMES-USA offers online mentoring for students elsewhere in the US.",
+      "recurring": true,
+      "lastVerified": "2026-12-25",
+      "evidenceUrl": "https://math.mit.edu/research/highschool/primes/apply.php",
+      "status": "upcoming",
+      "source": "web-research"
     }
   ],
   "targetSuggestions": [
@@ -414,6 +510,24 @@
       "url": "https://www.onr.navy.mil/Education-Outreach/K-12-Programs/SEAP",
       "kind": "internship",
       "note": "Navy SEAP annual high school apprenticeship."
+    },
+    {
+      "org": "Mathcamp",
+      "url": "https://www.mathcamp.org/",
+      "kind": "summer-program",
+      "note": "Math summer program with need-based aid."
+    },
+    {
+      "org": "FIRST Robotics",
+      "url": "https://www.firstinspires.org/robotics/frc",
+      "kind": "competition",
+      "note": "Team robotics competition."
+    },
+    {
+      "org": "MIT PRIMES",
+      "url": "https://math.mit.edu/research/highschool/primes/",
+      "kind": "research",
+      "note": "Free math research program."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-25",
   "scope": "TX",
   "job": "discover",
   "topic": "stem",
@@ -248,6 +248,98 @@
       "evidenceUrl": "https://fri.cns.utexas.edu/community-outreach/high-school-research-academy",
       "status": "upcoming",
       "source": "web-research"
+    },
+    {
+      "states": [
+        "TX"
+      ],
+      "source": "web-research",
+      "lastVerified": "2026-12-25",
+      "id": "ut-austin-longhorn-engineering-summer-camp",
+      "title": "Longhorn Engineering Summer Camp (LESC)",
+      "org": "UT Austin Cockrell School of Engineering",
+      "type": "summer-program",
+      "location": "Austin and San Antonio, TX",
+      "grades": [
+        8,
+        9
+      ],
+      "cost": "fee",
+      "costNote": "$100 per participant in Austin, $50 in San Antonio; financial aid not mentioned, but review considers socioeconomic circumstances",
+      "deadline": "2027-03-12",
+      "opens": "2026-12-01",
+      "cycle": "Summer 2027",
+      "status": "open",
+      "areas": [
+        "eng",
+        "cs"
+      ],
+      "url": "https://cockrell.utexas.edu/?p=3002",
+      "description": "Three-day-camp sessions for rising 8th and 9th graders: Austin July 6-9 and July 12-15, 2027, and San Antonio (John Jay High School) July 19-22, 2027. Day camp, 9 AM to 4 PM. Registration closes March 12, 2027.",
+      "recurring": true,
+      "evidenceUrl": "https://cockrell.utexas.edu/?p=3002"
+    },
+    {
+      "states": [
+        "TX"
+      ],
+      "source": "web-research",
+      "lastVerified": "2026-12-25",
+      "id": "ttu-explore-engineering-camp",
+      "title": "Texas Tech Explore Engineering Camp",
+      "org": "Texas Tech University, Whitacre College of Engineering",
+      "type": "summer-program",
+      "location": "Lubbock, TX",
+      "grades": [
+        10,
+        11,
+        12
+      ],
+      "cost": "fee",
+      "costNote": "2026 camp: $1,100 full cost, with an automatic $700 scholarship so students paid $400; 2027 cost not yet published",
+      "deadline": null,
+      "deadlineNote": "2027 applications open February 1, 2027; deadline not yet published (2026 deadline was March 27)",
+      "opens": "2027-02-01",
+      "cycle": "Summer 2027",
+      "status": "upcoming",
+      "areas": [
+        "eng"
+      ],
+      "url": "https://www.depts.ttu.edu/coe/eoc/explore/camp.php",
+      "description": "Five-day on-campus engineering camp run by the Engineering Opportunities Center for high school sophomores, juniors and seniors. The 2026 camp ran June 14-18. 2027 dates are not yet published.",
+      "recurring": true,
+      "evidenceUrl": "https://www.depts.ttu.edu/coe/eoc/explore/camp.php"
+    },
+    {
+      "states": [
+        "TX"
+      ],
+      "source": "web-research",
+      "lastVerified": "2026-12-25",
+      "id": "ttu-clark-scholars-program",
+      "title": "Anson L. Clark Scholar Program",
+      "org": "Texas Tech University",
+      "type": "research",
+      "location": "Lubbock, TX",
+      "grades": [
+        11,
+        12
+      ],
+      "minAge": 17,
+      "cost": "stipend",
+      "costNote": "No program fees; room, board and meals covered; $750 stipend after the final report; $25 application fee; travel not covered",
+      "deadline": null,
+      "deadlineNote": "2027 deadline not published; contact clark.scholars@ttu.edu",
+      "cycle": "Summer 2027",
+      "status": "upcoming",
+      "areas": [
+        "sci",
+        "eng"
+      ],
+      "url": "https://www.depts.ttu.edu/clarkscholars/ProgramDetails.php",
+      "description": "Seven-week summer research program with Texas Tech faculty (2026: June 21 to August 6). Applicants must be 17 by the start date, U.S. citizens or permanent residents, and graduating in the current or following year.",
+      "recurring": true,
+      "evidenceUrl": "https://www.depts.ttu.edu/clarkscholars/ProgramDetails.php"
     }
   ],
   "targetSuggestions": [
@@ -280,6 +372,18 @@
       "url": "https://www.cs.utexas.edu/engage/k-12-outreach/academies/all",
       "kind": "summer-program",
       "note": "Free residential CS Scholars Academies (2027 round closed Dec 20, 2026)"
+    },
+    {
+      "org": "Texas Tech Whitacre College of Engineering",
+      "url": "https://www.depts.ttu.edu/coe/eoc/explore/camp.php",
+      "kind": "summer-program",
+      "note": "Explore Engineering camp; 2027 applications open Feb 1, 2027"
+    },
+    {
+      "org": "UT Dallas NanoExplorers",
+      "url": "https://nanotech.utdallas.edu/for-students/nanoexplorers",
+      "kind": "research",
+      "note": "Paid ($5,000) 8-week research program, 2026 closed; watch for 2027 round"
     }
   ]
 }
