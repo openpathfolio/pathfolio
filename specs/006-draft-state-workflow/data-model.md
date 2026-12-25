@@ -17,11 +17,11 @@
 Seeded university skeleton:
 ```js
 { id: "<slug>", name, city, region: "TODO", type: "Public"|"Private", sel, rankSort: <n>, rankLabel: "TODO",
-  tuition, coa, autoPct: null, areas: ["stem"],
+  tuition, coa, autoPct: null, areas: ["TODO"],
   acceptance: "<pct>% (Scorecard)", notable: "TODO", aid: "TODO",
   links: { home, netPrice? }, src: "https://collegescorecard.ed.gov/school/?<UNITID>" }
 ```
-`areas` is seeded as `["stem"]` plus a `TODO` note in `notable`, because the area keys must validate. Research refines them.
+`areas` is seeded as `["TODO"]`, which validation accepts only in drafts. Research replaces it with real `AREAS` keys.
 
 ## Research targets (`data/opportunities/targets/<CODE>.json`)
 Same schema as `TX.json`: `{ scope, note, targets: [...] }`. Seeding writes one `university` target per pack university (name, home URL). Research adds state agencies and programs.

@@ -12,6 +12,7 @@ import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
+import { findTodos, TODO } from "./lib/state-draft.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const errors = [];
@@ -53,7 +54,9 @@ STATE_LIST.forEach(s => {
 });
 Object.keys(STATES).forEach(code => {
   if (!listed.has(code)) err(`states/${code}`, "registered but not in STATE_LIST");
-  else if (!listed.get(code).available) err(`states/${code}`, "registered but STATE_LIST marks it unavailable");
+  /* A registered pack with available:false is a DRAFT (spec 006): allowed, but it must not be loaded by the page. */
+  else if (!listed.get(code).available && html.includes(`src="assets/data/states/${code.toLowerCase()}.js"`))
+    err("index.html", `loads draft state ${code}; publish it (available:true, no TODOs) or remove the <script>`);
 });
 
 /* ---------- Each state module ---------- */
@@ -61,6 +64,18 @@ const SEL = new Set(["highly", "selective", "moderate", "accessible"]);
 const TYPES = new Set(["Public", "Private"]);
 for (const [code, st] of Object.entries(STATES)) {
   const w = `states/${code.toLowerCase()}.js`;
+  const draft = !(listed.get(code) || {}).available;
+  /* Citations (spec 006): required on drafts, optional on live packs, https whenever present */
+  const needSrc = (item, where) => {
+    if (item.src === undefined) { if (draft) err(where, "src is required for draft packs (official https source)"); }
+    else if (!isHttps(item.src)) err(where, "src must be an https URL (official source)");
+  };
+  (st.essentials || []).forEach((e, i) => needSrc(e, `${w} essentials[${i}]`));
+  (st.rankRules || []).forEach((r, i) => needSrc(r, `${w} rankRules[${i}]`));
+  (st.universities || []).forEach((u, i) => needSrc(u, `${w} universities[${u.id || i}]`));
+  (st.pathways || []).forEach((p, i) => { if (p.src !== undefined && !isHttps(p.src)) err(`${w} pathways[${i}]`, "src must be an https URL"); });
+  /* Publish gate: a live pack must not contain TODO markers */
+  if (!draft) findTodos(st).forEach(t => err(w, `remove TODOs before publishing (${t.path})`));
   if (!isStr(st.name)) err(w, "name is required");
   if (!Array.isArray(st.regions) || !st.regions.length) err(w, "regions must be a non-empty array");
   const regions = new Set(st.regions || []);
@@ -79,7 +94,7 @@ for (const [code, st] of Object.entries(STATES)) {
     if (u.autoPct !== null && !(isNum(u.autoPct) && u.autoPct <= 100)) err(uw, "autoPct must be null or 0–100");
     if (u.type === "Private" && u.autoPct) err(uw, "private universities cannot have autoPct");
     if (!Array.isArray(u.areas) || !u.areas.length) err(uw, "areas must be a non-empty array");
-    (u.areas || []).forEach(a => { if (!AREA_KEYS.has(a)) err(uw, `unknown area "${a}"`); });
+    (u.areas || []).forEach(a => { if (!AREA_KEYS.has(a) && !(draft && a === TODO)) err(uw, `unknown area "${a}"`); });
     if (!u.links || !u.links.home) err(uw, "links.home is required");
     Object.entries(u.links || {}).forEach(([k, v]) => { if (!isHttps(v)) err(uw, `links.${k} must be an https URL`); });
   });
@@ -193,10 +208,11 @@ PATHS.forEach((p, i) => {
 const TDIR = join(ROOT, "data/opportunities/targets");
 const TARGET_KINDS = new Set(["university", "medical-center", "agency", "nonprofit", "fair", "company", "school-program"]);
 const PAGE_KINDS = new Set(["precollege", "research", "summer", "internship", "outreach", "competition", "camp", "other"]);
-const scopes = ["US", ...STATE_LIST.filter(s => s.available).map(s => s.code)];
+/* Live scopes plus registered drafts (a draft needs its targets before it can be published) */
+const scopes = ["US", ...STATE_LIST.filter(s => s.available || STATES[s.code]).map(s => s.code)];
 for (const scope of scopes) {
   const file = join(TDIR, `${scope}.json`), w = `targets/${scope}.json`;
-  if (!existsSync(file)) { err(w, "missing (required for every live scope)"); continue; }
+  if (!existsSync(file)) { err(w, "missing (required for every live or draft state)"); continue; }
   let t; try { t = JSON.parse(readFileSync(file, "utf8")); } catch (e) { err(w, e.message); continue; }
   if (t.scope !== scope) err(w, `scope must be "${scope}"`);
   if (!Array.isArray(t.targets) || !t.targets.length) { err(w, "targets must be a non-empty array"); continue; }

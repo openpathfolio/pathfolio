@@ -1,0 +1,128 @@
+name: Draft a state
+
+# Manual: draft a new state guide for HUMAN REVIEW (spec 006).
+# 1. Seed universities and official figures from the College Scorecard (scripts/seed-state.mjs).
+# 2. An AI researcher fills in the rest with an official source for every rule and figure
+#    (.github/prompts/draft-state.md); anything unconfirmed stays TODO.
+# 3. Validate, then open a DRAFT pull request listing sources, TODOs and validation results.
+# The state stays available:false and is not loaded by index.html, so families keep seeing the
+# "no guide yet" notice until a person publishes it in a separate PR. Never pushes to main.
+# Secrets: SCORECARD_API_KEY, plus CLAUDE_CODE_OAUTH_TOKEN or ANTHROPIC_API_KEY.
+# Spec: specs/006-draft-state-workflow/ · Docs: docs/ADDING_A_STATE.md, docs/AUTOMATION.md
+on:
+  workflow_dispatch:
+    inputs:
+      state:
+        description: "State code (e.g. CA)"
+        required: true
+        type: string
+      count:
+        description: "Number of universities to seed (5-40)"
+        type: number
+        default: 25
+      max_turns:
+        description: "Research turn limit"
+        type: number
+        default: 80
+      replace:
+        description: "Replace an existing draft branch for this state (discards edits made on it)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: draft-state-${{ inputs.state }}
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    permissions:
+      contents: write
+      pull-requests: write
+      id-token: write
+    env:
+      STATE_INPUT: ${{ inputs.state }}
+      COUNT: ${{ inputs.count }}
+      REPLACE: ${{ inputs.replace }}
+      HAS_SCORECARD: ${{ secrets.SCORECARD_API_KEY != '' }}
+      HAS_CLAUDE: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' || secrets.ANTHROPIC_API_KEY != '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Guard (state code, existing pack or draft, secrets)
+        id: guard
+        run: |
+          code=$(printf '%s' "$STATE_INPUT" | tr '[:lower:]' '[:upper:]' | tr -cd 'A-Z')
+          if [ "${#code}" -ne 2 ]; then echo "::error::state must be a 2-letter code"; exit 1; fi
+          lower=$(printf '%s' "$code" | tr '[:upper:]' '[:lower:]')
+          if [ -f "assets/data/states/$lower.js" ]; then echo "::error::$code already has a pack on main; edit it instead"; exit 1; fi
+          if git ls-remote --exit-code --heads origin "automation/draft-state-$lower" >/dev/null && [ "$REPLACE" != "true" ]; then
+            echo "::error::A draft branch for $code already exists (automation/draft-state-$lower). Review that PR, or re-run with replace=true to discard it."; exit 1
+          fi
+          [ "$HAS_SCORECARD" = "true" ] || { echo "::error::Missing secret SCORECARD_API_KEY"; exit 1; }
+          [ "$HAS_CLAUDE" = "true" ] || { echo "::error::Missing secret CLAUDE_CODE_OAUTH_TOKEN or ANTHROPIC_API_KEY"; exit 1; }
+          name=$(node -e 'const vm=require("vm"),fs=require("fs");const c=vm.createContext({});vm.runInContext(fs.readFileSync("assets/data/common/registry.js","utf8"),c);const s=vm.runInContext("US_STATES",c).find(x=>x.code===process.argv[1]);if(!s){process.exit(1)}console.log(s.name)' "$code") \
+            || { echo "::error::$code is not one of the 50 states + DC"; exit 1; }
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          echo "lower=$lower" >> "$GITHUB_OUTPUT"
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+
+      - name: Seed from the College Scorecard
+        env:
+          SCORECARD_API_KEY: ${{ secrets.SCORECARD_API_KEY }}
+        run: node scripts/seed-state.mjs "${{ steps.guard.outputs.code }}" --count "$COUNT" --summary "$RUNNER_TEMP/seed.json"
+
+      - name: Research (${{ steps.guard.outputs.name }})
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ github.token }}
+          prompt: |
+            STATE=${{ steps.guard.outputs.code }}
+            STATE_NAME=${{ steps.guard.outputs.name }}
+
+            Follow every instruction in .github/prompts/draft-state.md exactly.
+            Edit only assets/data/states/${{ steps.guard.outputs.lower }}.js and data/opportunities/targets/${{ steps.guard.outputs.code }}.json.
+            Run `node scripts/validate-data.mjs` and fix errors until it passes. Leave TODO for anything you cannot confirm from an official source.
+          claude_args: >-
+            --max-turns ${{ inputs.max_turns }}
+            --allowedTools "WebSearch,WebFetch,Read,Write,Edit,Glob,Grep,Bash(node scripts/validate-data.mjs:*)"
+
+      - name: Validate (result goes into the PR body)
+        run: |
+          { node scripts/validate-data.mjs 2>&1; node scripts/build-universities.mjs 2>&1; } | tee "$RUNNER_TEMP/validation.txt" || true
+
+      - name: Guard (no publishing, no other files)
+        run: |
+          lower="${{ steps.guard.outputs.lower }}"
+          if grep -q "assets/data/states/$lower.js" index.html; then echo "::error::the draft must not be loaded by index.html"; exit 1; fi
+          if grep -Eq "code: \"${{ steps.guard.outputs.code }}\".*available: true" assets/data/common/registry.js; then echo "::error::the draft must stay available:false"; exit 1; fi
+
+      - name: Build PR body
+        run: node scripts/draft-report.mjs "${{ steps.guard.outputs.code }}" --seed "$RUNNER_TEMP/seed.json" --validation "$RUNNER_TEMP/validation.txt" > "$RUNNER_TEMP/pr-body.md"
+
+      - name: Open draft pull request for review
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: automation/draft-state-${{ steps.guard.outputs.lower }}
+          draft: true
+          commit-message: "Draft ${{ steps.guard.outputs.name }} guide (not published)"
+          title: "Draft ${{ steps.guard.outputs.name }} guide (not published)"
+          body-path: ${{ runner.temp }}/pr-body.md
+          add-paths: |
+            assets/data/states/${{ steps.guard.outputs.lower }}.js
+            assets/data/common/registry.js
+            assets/data/official.js
+            data/opportunities/targets/${{ steps.guard.outputs.code }}.json
+            data/universities/scorecard-ids.json
+          labels: state-draft

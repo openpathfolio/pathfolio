@@ -64,7 +64,7 @@ Follow the weekly issue's instructions with any AI assistant that has web search
 Updates may only change time-sensitive fields, and never overwrite a newer verification with an older one.
 
 ## Adding a state to the rotation
-When a state module becomes `available: true` (see [ADDING_A_STATE.md](ADDING_A_STATE.md)), create `data/opportunities/targets/<CODE>.json` with a target for every university in the state. CI enforces this. The state then joins the weekly matrix automatically.
+Every state pack, draft or published, needs `data/opportunities/targets/<CODE>.json` with a target for every university (the Draft a state workflow seeds it; CI enforces it). A state joins the weekly matrix automatically once it is published (`available: true`, see [ADDING_A_STATE.md](ADDING_A_STATE.md)).
 
 ## Weekly link check
 **Check links** (`.github/workflows/link-check.yml`) runs every Wednesday. It checks every URL in the site data and keeps **one** issue labelled `broken-links` up to date, closing it when everything passes. Sites that refuse or time out on automated checks (401/403/429, timeouts; often bot protection) are listed separately for a quick manual look. Only definite failures (404/410, server errors, unknown domains, bad certificates) count as broken.
@@ -96,3 +96,18 @@ Spec: [`specs/004-university-data-pipeline/`](../specs/004-university-data-pipel
 **Fixing a match:** in `data/universities/scorecard-ids.json`, set `"quality": "manual"` and the correct `"unitid"` (find it in the school's College Scorecard URL), then re-run the workflow.
 
 **Run locally:** `SCORECARD_API_KEY=… node scripts/fetch-scorecard.mjs`, then `node scripts/build-universities.mjs`. Behind an HTTPS proxy, add `NODE_USE_ENV_PROXY=1`. For a quick test, use the public `DEMO_KEY` with `--only rice,utaustin --no-discover`; it has a low hourly limit.
+
+# Draft a state (manual)
+
+**Actions → Draft a state** drafts a new state guide for human review (spec 006, `.github/workflows/draft-state.yml`).
+
+| | |
+|---|---|
+| **Inputs** | `state` (2-letter code), `count` (5–40 universities, default 25), `max_turns` (research limit, default 80), `replace` (discard an existing draft branch) |
+| **Secrets** | `SCORECARD_API_KEY`, plus `CLAUDE_CODE_OAUTH_TOKEN` or `ANTHROPIC_API_KEY`. It stops with an error naming any missing secret. |
+| **Steps** | Guard → seed from the College Scorecard (`scripts/seed-state.mjs`) → AI research per `.github/prompts/draft-state.md` → validate → PR body (`scripts/draft-report.mjs`) → **draft PR** on `automation/draft-state-<code>` |
+| **Output** | The state pack, research targets, Scorecard ID pins and a `STATE_LIST` entry with `available: false`. Sources, TODOs, national overlaps and validation results are listed in the PR body. |
+| **Never** | Pushes to `main`, sets `available: true` or edits `index.html`. Publishing is a separate human PR (see `docs/ADDING_A_STATE.md`). |
+
+A draft can be merged while it still has TODOs; it stays hidden. CI blocks publishing until none remain. The weekly research rotation only includes published states, and the monthly Scorecard refresh covers draft universities through their pins.
+
