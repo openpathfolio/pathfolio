@@ -23,8 +23,9 @@ This is the shared memory for AI agents (Claude Code, Copilot) and human contrib
 index.html                        Single page; sections are views (hash routing: #quiz, #path/<id>, #opportunities, #plan…)
 assets/app.js                     All UI logic (vanilla JS, one IIFE)
 assets/application.js             Application-builder pure logic (global PF_APP; limits, exports, backup migration), unit-tested in CI
+assets/residency.js               Residency rules (global PF_RES): costOf, fit, regional discounts, profile normalization; unit-tested in CI
 assets/styles.css                 Theme tokens (light/dark), responsive, print
-assets/data/common/registry.js    registerState(), STATE_LIST, AREAS (study-area keys)
+assets/data/common/registry.js    registerState(), US_STATES (50 + DC), STATE_LIST (live packs), AREAS (study-area keys)
 assets/data/common/paths.js       26 career paths + kits; employers keyed by state
 assets/data/common/content.js     Quiz, roadmap template, pillars, parent tips, national resources
 assets/data/states/<code>.js      One module per state (rules, essentials, regions, universities, pathways, links)
@@ -49,6 +50,7 @@ docs/                             PLAN, ROADMAP, AUTOMATION, ADDING_A_STATE
 ## Commands
 ```bash
 node scripts/test-application.mjs               # PF_APP unit tests: limits, exports, backup v1→v2 (CI)
+node scripts/test-residency.mjs                 # PF_RES unit tests: in/out-of-state costs, regional discounts, home/explore (CI)
 node scripts/test-universities.mjs              # Scorecard matching/normalization tests (CI)
 node scripts/build-universities.mjs --check     # CI: official university data valid + generated file current
 node scripts/validate-data.mjs                  # validate states, career paths, research targets, appHints (CI)
@@ -63,6 +65,7 @@ Manual UI check: open `index.html` in a browser at desktop width and at 390px ph
 ## Conventions
 - **No dependencies, no build.** Plain JS with `$`/`$$` helpers and `esc()` for every interpolated string (XSS safety).
 - localStorage keys use the prefix `pathfolio:` (`plan`, `profile`, `quiz`, `application`). The backup JSON is **version 2**: `{app:"pathfolio", version: 2, profile, plan, quiz, application}`. Plan items may carry `details`, `isActivity` and `isHonor`. Restores go through `PF_APP.migrateBackup`; keep v1 restorable (fixture: `scripts/fixtures/backup-v1.json`).
+- **Home vs. explore (spec 005):** `profile.state` = home state, any of `US_STATES` (50 + DC), with or without a pack; it alone decides residency. `profile.explore` = other live packs to browse. A home state without a pack gets `PF_RES.noGuidePack` (a "no guide yet" notice), never another state's content. Non-residents see official out-of-state tuition or "not listed"; privates show one rate.
 - Application field limits live only in `APP_LIMITS` (`common/content.js`). Optional per-state `appHints` (with https sources) feed the Application Tips tab.
 - Data facts carry a source. Use `≈` for approximate figures. Never invent dates.
 - Opportunity `states`: `["US"]` = open nationally; state codes = limited to residents of those states. By default families see national + their own state; other states appear only under Where → All locations. Automated additions that near-duplicate an existing listing (same site, similar title) are ignored by the build.

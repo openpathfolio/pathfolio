@@ -174,6 +174,13 @@ test("mergePlans keeps non-empty current details, fills empties, ORs flags", () 
 });
 test("mergeOrders keeps current order then new ids", () => same(A.mergeOrders(["b", "a"], ["a", "c"]), ["b", "a", "c"]));
 test("summaryLine", () => assert.equal(A.summaryLine(detailed[0]), "Build lead · Gr 10–11 · 10 h/wk · 30 wk/yr"));
+/* spec 005: home state + explore states ride along in the v2 profile; v1 keeps its state */
+test("migrateBackup keeps profile.state and profile.explore (spec 005)", () => {
+  const v2 = { app: "pathfolio", version: 2, profile: { state: "OH", explore: ["TX"], grade: 10 }, plan: [], application: {} };
+  same(A.migrateBackup(v2, 2).data.profile, { state: "OH", explore: ["TX"], grade: 10 });
+  const v1 = A.migrateBackup(clone(fixtureV1), 2).data.profile;
+  assert.equal(v1 && v1.state, fixtureV1.profile && fixtureV1.profile.state);
+});
 
 if (failed) { console.error(`\n✖ ${failed} failed, ${passed} passed`); process.exit(1); }
 console.log(`✓ ${passed} application-builder tests passed`);

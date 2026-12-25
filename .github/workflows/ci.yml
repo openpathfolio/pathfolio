@@ -20,6 +20,8 @@ jobs:
         run: for f in assets/*.js assets/data/*.js assets/data/*/*.js scripts/*.mjs scripts/lib/*.mjs scripts/sources/*.mjs; do node --check "$f"; done
       - name: Application builder unit tests
         run: node scripts/test-application.mjs
+      - name: Residency rules unit tests
+        run: node scripts/test-residency.mjs
       - name: University data unit tests
         run: node scripts/test-universities.mjs
       - name: Validate university data (official figures)

@@ -156,6 +156,39 @@ PATHS.forEach((p, i) => {
   else Object.keys(p.employers).forEach(c => { if (!listed.has(c)) err(w, `employers has unknown state "${c}"`); });
 });
 
+/* ---------- Home states & regional tuition programs (spec 005) ---------- */
+{
+  const US_STATES = get("US_STATES"), PROGRAMS = get("REGIONAL_PROGRAMS");
+  if (!Array.isArray(US_STATES)) err("registry.js", "US_STATES is not defined");
+  else {
+    const codes = new Set(US_STATES.map(s => s.code));
+    if (codes.size !== 51 || US_STATES.length !== 51) err("US_STATES", `expected 51 unique entries (50 states + DC), found ${US_STATES.length}`);
+    US_STATES.forEach(s => { if (!/^[A-Z]{2}$/.test(s.code) || !isStr(s.name)) err("US_STATES", `bad entry ${JSON.stringify(s)}`); });
+    STATE_LIST.forEach(s => { if (!codes.has(s.code)) err("STATE_LIST", `${s.code} is not in US_STATES`); });
+    if (!PROGRAMS || typeof PROGRAMS !== "object") err("content.js", "REGIONAL_PROGRAMS is not defined");
+    else Object.entries(PROGRAMS).forEach(([k, p]) => {
+      const w = `REGIONAL_PROGRAMS.${k}`;
+      if (!isStr(p.name)) err(w, "name is required");
+      if (!isStr(p.discount)) err(w, "discount is required (copy it from the official page)");
+      if (!isHttps(p.url)) err(w, "url must be an https link to the official program page");
+      if (!Array.isArray(p.members)) err(w, "members must be an array of state codes ([] hides the program)");
+      else p.members.forEach(c => { if (!codes.has(c)) err(w, `member "${c}" is not in US_STATES`); });
+      if (Array.isArray(p.members) && p.members.length && !/^\d{4}-\d{2}$/.test(p.asOf || "")) err(w, "asOf (YYYY-MM) is required once members are filled in");
+    });
+    const unis = [...Object.values(STATES).flatMap(st => (st.universities || []).map(u => [`states/${st.code}:${u.id}`, u])),
+      ...((get("NATIONAL") || {}).universities || []).map(u => [`national:${u.id}`, u])];
+    for (const [w, u] of unis) {
+      if (u.regional === undefined) continue;
+      if (!Array.isArray(u.regional)) { err(w, "regional must be an array"); continue; }
+      u.regional.forEach((r, i) => {
+        if (!PROGRAMS || !PROGRAMS[r.program]) err(w, `regional[${i}].program "${r.program}" is not a REGIONAL_PROGRAMS key`);
+        if (!isStr(r.note) || r.note.length > 160) err(w, `regional[${i}].note is required, 160 characters or fewer`);
+        if (!isHttps(r.url)) err(w, `regional[${i}].url must be an https official source`);
+      });
+    }
+  }
+}
+
 /* ---------- Opportunity research targets ---------- */
 const TDIR = join(ROOT, "data/opportunities/targets");
 const TARGET_KINDS = new Set(["university", "medical-center", "agency", "nonprofit", "fair", "company", "school-program"]);

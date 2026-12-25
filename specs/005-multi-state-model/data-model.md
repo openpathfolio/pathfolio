@@ -3,7 +3,7 @@
 ## Profile (browser `localStorage`, `pathfolio:profile`; included in the backup `profile`)
 | Field | Type | Rule |
 |---|---|---|
-| `state` | string (2-letter) | **Home state.** Must be in `US_STATES`. An invalid or missing value falls back to `"TX"` *only* when none is stored (first visit). An invalid stored value prompts the picker. |
+| `state` | string (2-letter) | **Home state.** Must be in `US_STATES`. A missing or invalid value falls back to `"TX"`; a valid state without a pack is kept (no silent fallback). |
 | `explore` | string[] (optional) | Each code must be a live pack (`STATES[code]` exists and is available) and ≠ `state`; no duplicates. Unknown or stale codes are dropped by `PF_RES.normalizeProfile`. Default `[]`. |
 | other existing fields | unchanged | `grade`, `gradYear`, `rank`, `region`… `region` only applies when the home pack exists. |
 

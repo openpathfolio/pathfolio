@@ -38,12 +38,16 @@ Add a script tag in `index.html` next to the Texas one:
 ## 3. Turn it on in the picker
 In `assets/data/common/registry.js`, set `available: true` for the state in `STATE_LIST`.
 
-## 3b. Residency and the national list
-- Each university in your module automatically gets `state: "<CODE>"`. Costs and automatic-admission rules then apply only to residents of that state (`costOf()` / `fitFor()` in `app.js`).
-- Some universities in your state may already be in `assets/data/national.js` (e.g., UC Berkeley when adding California), where families from other states see them with out-of-state costs. **Leave them there for now**, and don't reuse their `id` in your module (CI rejects duplicate ids). How state modules and the national list combine, so each family sees each school once with the right cost, is tracked in the data-model issue #13.
+## 3b. Residency, home state and explore states (spec 005)
+- Families choose a **home state** (any of the 50 states + DC, from `US_STATES`). It decides residency. Until your pack is live, families from your state see a "No <State> guide yet" notice, national universities, and out-of-state costs everywhere. Once you set `available: true`, they get your guide automatically.
+- Families from other states can add your state under **States to explore**. They then browse your universities at **out-of-state** cost. No extra code is needed.
+- Each university in your module automatically gets `state: "<CODE>"`. In-state costs, `autoPct`/`rankRules`, aid and `appHints` apply only to residents (`PF_RES` in `assets/residency.js`).
+- Keep `tuition` as the **resident** rate. Out-of-state costs come from official College Scorecard data (`assets/data/official.js`, refreshed monthly). If none exists, the card says "not listed". **Never add a guessed out-of-state figure.**
+- **Regional tuition discounts** (WUE, MSEP, SREB Academic Common Market): a university may add `regional: [{ program: "WUE", note: "…as published…", url: "https://…" }]`. The note shows only to families whose home state is a member (`REGIONAL_PROGRAMS` in `common/content.js`, maintained from the official program pages). CI requires an https source and a note of 160 characters or fewer.
+- Some universities in your state may already be in `assets/data/national.js` (e.g., UC Berkeley when adding California). **Leave them there for now**, and don't reuse their `id` in your module (CI rejects duplicate ids).
 
 ## 4. Optional: local employers
-In `assets/data/common/paths.js`, add the state to each path's `employers`, e.g. `employers: { TX: "...", CA: "..." }`. If a state is missing, the first listed state's employers are shown.
+In `assets/data/common/paths.js`, add the state to each path's `employers`, e.g. `employers: { TX: "...", CA: "..." }`. If the family's home state is missing, the page shows "Varies by region".
 
 ## 5. State-specific opportunities
 Add entries to `data/opportunities/curated.json` with `"states": ["CA"]`, then run `node scripts/build-opportunities.mjs`.

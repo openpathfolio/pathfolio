@@ -148,6 +148,16 @@ const PARENT_TIPS = [
   { icon: "❤️", title: "Well-being", items: ["Protect sleep, family time and hobbies.", "Watch for stress and anxiety. Talk to the school counselor early.", "There are many good paths. No single college decides a life."] }
 ];
 
+/* Regional tuition-discount programs (spec 005). Universities opt in with a sourced `regional` entry;
+   a note shows only to families whose HOME state is a member and differs from the university's state.
+   REVIEWERS: copy `members` (2-letter codes) and `discount` verbatim from the official program page,
+   then set `asOf` (YYYY-MM). Never fill these from memory. members: [] keeps the program hidden. */
+const REGIONAL_PROGRAMS = {
+  WUE: { name: "Western Undergraduate Exchange (WUE)", members: [], discount: "Reduced tuition at participating public colleges for students from member states; check the official page for the rate.", url: "https://www.wiche.edu/tuition-savings/wue/", asOf: null },
+  MSEP: { name: "Midwest Student Exchange Program (MSEP)", members: [], discount: "Reduced tuition at participating colleges for students from member states; check the official page for the rate.", url: "https://msep.mhec.org/", asOf: null },
+  ACM: { name: "SREB Academic Common Market", perProgram: true, members: [], discount: "In-state tuition for approved degree programs not offered in your home state; check the official page.", url: "https://www.sreb.org/academic-common-market", asOf: null }
+};
+
 /* Resources */
 const yt = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 
