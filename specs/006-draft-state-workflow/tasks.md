@@ -97,7 +97,7 @@
 - [X] T019 [P] Update `CLAUDE.md`: repo map entries (`seed-state.mjs`, `draft-report.mjs`, `lib/state-draft.mjs`, `draft-state.yml`, `prompts/draft-state.md`, CODEOWNERS), the command `node scripts/test-state-draft.mjs`, and the convention "draft packs: `available:false`, not loaded, `src` required, no TODOs to publish".
 - [X] T020 [P] Update `docs/AUTOMATION.md` with the draft-state workflow (secrets, inputs, outputs).
 - [X] T021 Run every check: `test-state-draft`, `test-residency`, `test-application`, `test-universities`, `validate-data`, `build-opportunities --check`, `build-universities --check`, plus `node --check` on all JS. Run quickstart C manually.
-- [ ] T022 Mark tasks `[X]`; commit; push; open a PR to `main` (`Closes #15`, spec link). Note that the first real run needs a maintainer to start **Actions → Draft a state**.
+- [X] T022 Mark tasks `[X]`; commit; push; open a PR to `main` (`Closes #15`, spec link). Note that the first real run needs a maintainer to start **Actions → Draft a state**.
 
 ---
 
