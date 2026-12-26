@@ -35,6 +35,186 @@
     "state": "RI",
     "unitid": 217156
   },
+  "california-davis": {
+    "city": "Davis",
+    "name": "University of California-Davis",
+    "ours": "University of California-Davis",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110644
+  },
+  "california-irvine": {
+    "city": "Irvine",
+    "name": "University of California-Irvine",
+    "ours": "University of California-Irvine",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110653
+  },
+  "california-polytechnic-state-san-luis-obispo": {
+    "city": "San Luis Obispo",
+    "name": "California Polytechnic State University-San Luis Obispo",
+    "ours": "California Polytechnic State University-San Luis Obispo",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110422
+  },
+  "california-riverside": {
+    "city": "Riverside",
+    "name": "University of California-Riverside",
+    "ours": "University of California-Riverside",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110671
+  },
+  "california-san-diego": {
+    "city": "La Jolla",
+    "name": "University of California-San Diego",
+    "ours": "University of California-San Diego",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110680
+  },
+  "california-santa-barbara": {
+    "city": "Santa Barbara",
+    "name": "University of California-Santa Barbara",
+    "ours": "University of California-Santa Barbara",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110705
+  },
+  "california-santa-cruz": {
+    "city": "Santa Cruz",
+    "name": "University of California-Santa Cruz",
+    "ours": "University of California-Santa Cruz",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110714
+  },
+  "california-state-bakersfield": {
+    "city": "Bakersfield",
+    "name": "California State University-Bakersfield",
+    "ours": "California State University-Bakersfield",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110486
+  },
+  "california-state-chico": {
+    "city": "Chico",
+    "name": "California State University-Chico",
+    "ours": "California State University-Chico",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110538
+  },
+  "california-state-dominguez-hills": {
+    "city": "Carson",
+    "name": "California State University-Dominguez Hills",
+    "ours": "California State University-Dominguez Hills",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110547
+  },
+  "california-state-east-bay": {
+    "city": "Hayward",
+    "name": "California State University-East Bay",
+    "ours": "California State University-East Bay",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110574
+  },
+  "california-state-fresno": {
+    "city": "Fresno",
+    "name": "California State University-Fresno",
+    "ours": "California State University-Fresno",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110556
+  },
+  "california-state-fullerton": {
+    "city": "Fullerton",
+    "name": "California State University-Fullerton",
+    "ours": "California State University-Fullerton",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110565
+  },
+  "california-state-long-beach": {
+    "city": "Long Beach",
+    "name": "California State University-Long Beach",
+    "ours": "California State University-Long Beach",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110583
+  },
+  "california-state-los-angeles": {
+    "city": "Los Angeles",
+    "name": "California State University-Los Angeles",
+    "ours": "California State University-Los Angeles",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110592
+  },
+  "california-state-northridge": {
+    "city": "Northridge",
+    "name": "California State University-Northridge",
+    "ours": "California State University-Northridge",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110608
+  },
+  "california-state-polytechnic-pomona": {
+    "city": "Pomona",
+    "name": "California State Polytechnic University-Pomona",
+    "ours": "California State Polytechnic University-Pomona",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110529
+  },
+  "california-state-sacramento": {
+    "city": "Sacramento",
+    "name": "California State University-Sacramento",
+    "ours": "California State University-Sacramento",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110617
+  },
+  "california-state-san-bernardino": {
+    "city": "San Bernardino",
+    "name": "California State University-San Bernardino",
+    "ours": "California State University-San Bernardino",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 110510
+  },
+  "california-state-san-marcos": {
+    "city": "San Marcos",
+    "name": "California State University-San Marcos",
+    "ours": "California State University-San Marcos",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 366711
+  },
   "caltech": {
     "city": "Pasadena",
     "name": "California Institute of Technology",
@@ -161,6 +341,15 @@
     "state": "MA",
     "unitid": 166683
   },
+  "national": {
+    "city": "San Diego",
+    "name": "National University",
+    "ours": "National University",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 119605
+  },
   "northeastern": {
     "city": "Boston",
     "name": "Northeastern University",
@@ -233,6 +422,33 @@
     "state": "TX",
     "unitid": 227757
   },
+  "san-diego-state": {
+    "city": "San Diego",
+    "name": "San Diego State University",
+    "ours": "San Diego State University",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 122409
+  },
+  "san-francisco-state": {
+    "city": "San Francisco",
+    "name": "San Francisco State University",
+    "ours": "San Francisco State University",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 122597
+  },
+  "san-jose-state": {
+    "city": "San Jose",
+    "name": "San Jose State University",
+    "ours": "San Jose State University",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 122755
+  },
   "sfa": {
     "city": "Nacogdoches",
     "name": "Stephen F Austin State University",
@@ -259,6 +475,15 @@
     "score": 1.1,
     "state": "TX",
     "unitid": 228246
+  },
+  "southern-california": {
+    "city": "Los Angeles",
+    "name": "University of Southern California",
+    "ours": "University of Southern California",
+    "quality": "strong",
+    "score": 1,
+    "state": "CA",
+    "unitid": 123961
   },
   "southwestern": {
     "city": "Georgetown",

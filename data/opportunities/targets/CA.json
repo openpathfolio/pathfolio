@@ -1,0 +1,291 @@
+{
+  "scope": "CA",
+  "note": "Official organizations and pages the weekly discover job checks first (draft, spec 006). Add state agencies and programs after human review.",
+  "targets": [
+    {
+      "id": "california-state-fullerton",
+      "org": "California State University-Fullerton",
+      "kind": "university",
+      "universityId": "california-state-fullerton",
+      "homepage": "https://www.fullerton.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:fullerton.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-state-long-beach",
+      "org": "California State University-Long Beach",
+      "kind": "university",
+      "universityId": "california-state-long-beach",
+      "homepage": "https://www.csulb.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:csulb.edu high school summer program"
+      ]
+    },
+    {
+      "id": "san-diego-state",
+      "org": "San Diego State University",
+      "kind": "university",
+      "universityId": "san-diego-state",
+      "homepage": "https://www.sdsu.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:sdsu.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-san-diego",
+      "org": "University of California-San Diego",
+      "kind": "university",
+      "universityId": "california-san-diego",
+      "homepage": "https://www.ucsd.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:ucsd.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-state-northridge",
+      "org": "California State University-Northridge",
+      "kind": "university",
+      "universityId": "california-state-northridge",
+      "homepage": "https://www.csun.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:csun.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-davis",
+      "org": "University of California-Davis",
+      "kind": "university",
+      "universityId": "california-davis",
+      "homepage": "https://ucdavis.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:ucdavis.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-irvine",
+      "org": "University of California-Irvine",
+      "kind": "university",
+      "universityId": "california-irvine",
+      "homepage": "https://www.uci.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:uci.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-state-sacramento",
+      "org": "California State University-Sacramento",
+      "kind": "university",
+      "universityId": "california-state-sacramento",
+      "homepage": "https://www.csus.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:csus.edu high school summer program"
+      ]
+    },
+    {
+      "id": "san-jose-state",
+      "org": "San Jose State University",
+      "kind": "university",
+      "universityId": "san-jose-state",
+      "homepage": "https://www.sjsu.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:sjsu.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-state-polytechnic-pomona",
+      "org": "California State Polytechnic University-Pomona",
+      "kind": "university",
+      "universityId": "california-state-polytechnic-pomona",
+      "homepage": "https://www.cpp.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:cpp.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-santa-barbara",
+      "org": "University of California-Santa Barbara",
+      "kind": "university",
+      "universityId": "california-santa-barbara",
+      "homepage": "https://www.ucsb.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:ucsb.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-riverside",
+      "org": "University of California-Riverside",
+      "kind": "university",
+      "universityId": "california-riverside",
+      "homepage": "https://www.ucr.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:ucr.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-polytechnic-state-san-luis-obispo",
+      "org": "California Polytechnic State University-San Luis Obispo",
+      "kind": "university",
+      "universityId": "california-polytechnic-state-san-luis-obispo",
+      "homepage": "https://calpoly.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:calpoly.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-state-fresno",
+      "org": "California State University-Fresno",
+      "kind": "university",
+      "universityId": "california-state-fresno",
+      "homepage": "https://www.fresnostate.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:fresnostate.edu high school summer program"
+      ]
+    },
+    {
+      "id": "southern-california",
+      "org": "University of Southern California",
+      "kind": "university",
+      "universityId": "southern-california",
+      "homepage": "https://www.usc.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:usc.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-state-los-angeles",
+      "org": "California State University-Los Angeles",
+      "kind": "university",
+      "universityId": "california-state-los-angeles",
+      "homepage": "https://www.calstatela.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:calstatela.edu high school summer program"
+      ]
+    },
+    {
+      "id": "san-francisco-state",
+      "org": "San Francisco State University",
+      "kind": "university",
+      "universityId": "san-francisco-state",
+      "homepage": "https://www.sfsu.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:sfsu.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-santa-cruz",
+      "org": "University of California-Santa Cruz",
+      "kind": "university",
+      "universityId": "california-santa-cruz",
+      "homepage": "https://www.ucsc.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:ucsc.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-state-san-bernardino",
+      "org": "California State University-San Bernardino",
+      "kind": "university",
+      "universityId": "california-state-san-bernardino",
+      "homepage": "https://www.csusb.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:csusb.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-state-san-marcos",
+      "org": "California State University-San Marcos",
+      "kind": "university",
+      "universityId": "california-state-san-marcos",
+      "homepage": "https://www.csusm.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:csusm.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-state-chico",
+      "org": "California State University-Chico",
+      "kind": "university",
+      "universityId": "california-state-chico",
+      "homepage": "https://www.csuchico.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:csuchico.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-state-dominguez-hills",
+      "org": "California State University-Dominguez Hills",
+      "kind": "university",
+      "universityId": "california-state-dominguez-hills",
+      "homepage": "https://www.csudh.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:csudh.edu high school summer program"
+      ]
+    },
+    {
+      "id": "national",
+      "org": "National University",
+      "kind": "university",
+      "universityId": "national",
+      "homepage": "https://www.nu.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:nu.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-state-east-bay",
+      "org": "California State University-East Bay",
+      "kind": "university",
+      "universityId": "california-state-east-bay",
+      "homepage": "https://www.csueastbay.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:csueastbay.edu high school summer program"
+      ]
+    },
+    {
+      "id": "california-state-bakersfield",
+      "org": "California State University-Bakersfield",
+      "kind": "university",
+      "universityId": "california-state-bakersfield",
+      "homepage": "https://www.csub.edu/",
+      "pages": [],
+      "searchHints": [
+        "site:csub.edu high school summer program"
+      ]
+    },
+    {
+      "id": "csac",
+      "org": "California Student Aid Commission",
+      "kind": "agency",
+      "homepage": "https://www.csac.ca.gov/",
+      "pages": [],
+      "searchHints": [
+        "site:csac.ca.gov scholarship high school students"
+      ]
+    }
+  ]
+}
