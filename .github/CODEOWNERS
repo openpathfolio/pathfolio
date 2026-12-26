@@ -1,0 +1,9 @@
+# State captains (spec 006)
+#
+# Each accepted State captain sign-up adds one line here, so the captain is automatically requested
+# as a reviewer on pull requests that change their state's guide and research targets.
+# There is deliberately NO global owner ("*"): review requests for everything else are unchanged,
+# and maintainers keep full authority through repository permissions.
+#
+# Format (one line per state; use GitHub usernames or teams):
+# assets/data/states/ca.js  data/opportunities/targets/CA.json  <captain-username>

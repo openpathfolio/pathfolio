@@ -42,8 +42,10 @@ scripts/fetch-opportunities.mjs   Runs source adapters in scripts/sources/
 scripts/check-links.mjs           Weekly link checker → one `broken-links` issue
 scripts/fetch-scorecard.mjs       Monthly: resolve UNITIDs, fetch official figures, discover candidates (needs SCORECARD_API_KEY)
 scripts/build-universities.mjs    Validate + generate assets/data/official.js (--check, --summary); helpers in scripts/lib/scorecard.mjs
-.github/prompts/                  opportunity-verify.md, opportunity-discover.md (AI research instructions)
-.github/workflows/                ci.yml, refresh-opportunities.yml (plan → research matrix → publish PR), refresh-universities.yml (monthly Scorecard PR), link-check.yml
+scripts/seed-state.mjs            Draft a state pack from the Scorecard (spec 006); draft-report.mjs = PR body; helpers in scripts/lib/state-draft.mjs
+.github/prompts/                  opportunity-verify.md, opportunity-discover.md, draft-state.md (AI + human research checklists)
+.github/workflows/                ci.yml, refresh-opportunities.yml (plan → research matrix → publish PR), refresh-universities.yml (monthly Scorecard PR), draft-state.yml (manual draft-state PR), link-check.yml
+.github/CODEOWNERS                Per-state captain reviewers only (no global owner)
 docs/                             PLAN, ROADMAP, AUTOMATION, ADDING_A_STATE
 ```
 
@@ -52,6 +54,7 @@ docs/                             PLAN, ROADMAP, AUTOMATION, ADDING_A_STATE
 node scripts/test-application.mjs               # PF_APP unit tests: limits, exports, backup v1→v2 (CI)
 node scripts/test-residency.mjs                 # PF_RES unit tests: in/out-of-state costs, regional discounts, home/explore (CI)
 node scripts/test-universities.mjs              # Scorecard matching/normalization tests (CI)
+node scripts/test-state-draft.mjs               # Draft-a-state seeding, report and validation gates (CI)
 node scripts/build-universities.mjs --check     # CI: official university data valid + generated file current
 node scripts/validate-data.mjs                  # validate states, career paths, research targets, appHints (CI)
 node scripts/build-opportunities.mjs            # rebuild opportunities after editing data
@@ -66,6 +69,7 @@ Manual UI check: open `index.html` in a browser at desktop width and at 390px ph
 - **No dependencies, no build.** Plain JS with `$`/`$$` helpers and `esc()` for every interpolated string (XSS safety).
 - localStorage keys use the prefix `pathfolio:` (`plan`, `profile`, `quiz`, `application`). The backup JSON is **version 2**: `{app:"pathfolio", version: 2, profile, plan, quiz, application}`. Plan items may carry `details`, `isActivity` and `isHonor`. Restores go through `PF_APP.migrateBackup`; keep v1 restorable (fixture: `scripts/fixtures/backup-v1.json`).
 - **Home vs. explore (spec 005):** `profile.state` = home state, any of `US_STATES` (50 + DC), with or without a pack; it alone decides residency. `profile.explore` = other live packs to browse. A home state without a pack gets `PF_RES.noGuidePack` (a "no guide yet" notice), never another state's content. Non-residents see official out-of-state tuition or "not listed"; privates show one rate.
+- **Draft vs. published states (spec 006):** a draft pack is registered with `available: false`, NOT loaded by `index.html`, needs an https `src` on every essential, rank rule and university, and may contain `TODO`. Publishing (`available: true` + `<script>` in `index.html`) is a separate human PR, and CI blocks it while any `TODO` remains.
 - Application field limits live only in `APP_LIMITS` (`common/content.js`). Optional per-state `appHints` (with https sources) feed the Application Tips tab.
 - Data facts carry a source. Use `≈` for approximate figures. Never invent dates.
 - Opportunity `states`: `["US"]` = open nationally; state codes = limited to residents of those states. By default families see national + their own state; other states appear only under Where → All locations. Automated additions that near-duplicate an existing listing (same site, similar title) are ignored by the build.
@@ -73,7 +77,7 @@ Manual UI check: open `index.html` in a browser at desktop width and at 390px ph
 - State-specific text belongs in the state module, never in `common/` or `app.js`.
 - **Residency:** every university has a `state` (state modules get it automatically from `registerState`). Use `costOf(u)` for any displayed cost (in-state for the family's own state, else out-of-state) and never apply `autoPct`/rank rules to non-residents. National entries never set `autoPct`; CI enforces it.
 - **Official data:** never scrape US News or College Board. Official figures come from the College Scorecard via the monthly reviewed PR. In the app, use `officialOf(u)`; official figures replace ≈ estimates only for estimated (national) entries, while curated state-module tuition stays primary for residents.
-- Every live scope needs `data/opportunities/targets/<SCOPE>.json` with a target for each university in that state (CI enforces this).
+- Every live or draft state needs `data/opportunities/targets/<SCOPE>.json` with a target for each university in that state (CI enforces this).
 - Research files `sources/research-<verify|discover>-<SCOPE>.json` are merge-safe: agents start from the existing file. Adapter names must not start with `research-`.
 - Commit messages: imperative subject, with a body explaining why. No model names in commits or PRs.
 

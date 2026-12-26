@@ -22,6 +22,8 @@ jobs:
         run: node scripts/test-application.mjs
       - name: Residency rules unit tests
         run: node scripts/test-residency.mjs
+      - name: State draft tooling tests
+        run: node scripts/test-state-draft.mjs
       - name: University data unit tests
         run: node scripts/test-universities.mjs
       - name: Validate university data (official figures)
