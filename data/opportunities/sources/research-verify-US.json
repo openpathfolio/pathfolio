@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-28",
   "scope": "US",
   "job": "verify",
   "updates": [
@@ -130,6 +130,38 @@
       "lastVerified": "2026-12-25",
       "evidenceUrl": "https://promys.org/programs/",
       "deadlineNote": "2027 application dates not shown on the programs page; see the To Apply pages"
+    },
+    {
+      "id": "nih-summer-internship-program",
+      "lastVerified": "2026-12-28",
+      "deadline": "2027-01-26",
+      "cycle": "Summer 2027",
+      "status": "open",
+      "evidenceUrl": "https://www.training.nih.gov/programs/sip",
+      "deadlineNote": "Deadline noon ET; reference letters due Feb 2, 2027. Must be 18 by Sept 30, 2027 (17-year-old seniors only if living within 40 miles of an NIH campus)."
+    },
+    {
+      "id": "ucsf-summer-student-research",
+      "lastVerified": "2026-12-28",
+      "deadline": "2027-02-12",
+      "cycle": "Summer 2027",
+      "status": "open",
+      "evidenceUrl": "https://summerstudents.ucsf.edu/"
+    },
+    {
+      "id": "ai4all-ucsf",
+      "lastVerified": "2026-12-28",
+      "cycle": "2026-27",
+      "status": "upcoming",
+      "evidenceUrl": "https://ai4all.ucsf.edu/apply.html",
+      "deadlineNote": "2026 deadline was Mar 25, 2026; 2027 dates not yet announced"
+    },
+    {
+      "id": "hosa",
+      "lastVerified": "2026-12-28",
+      "status": "unknown",
+      "evidenceUrl": "https://hosa.org",
+      "deadlineNote": "2027 scholarship application banner shown; no deadlines published on the home page. See hosa.org/ilc for conference dates"
     }
   ],
   "additions": [],
@@ -137,10 +169,6 @@
     {
       "id": "gencyber",
       "reason": "public.cyber.mil/gencyber redirects to cyber.mil page with no readable content; not recorded"
-    },
-    {
-      "id": "hosa",
-      "reason": "not reached this run (topic focus: stem; limited budget)"
     },
     {
       "id": "john-locke-essay",

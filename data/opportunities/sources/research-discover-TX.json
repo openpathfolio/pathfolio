@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-28",
   "scope": "TX",
   "job": "discover",
-  "topic": "stem",
+  "topic": "health",
   "updates": [],
   "additions": [
     {
@@ -309,6 +309,68 @@
       "description": "Five-day on-campus engineering camp run by the Engineering Opportunities Center for high school sophomores, juniors and seniors. The 2026 camp ran June 14-18. 2027 dates are not yet published.",
       "recurring": true,
       "evidenceUrl": "https://www.depts.ttu.edu/coe/eoc/explore/camp.php"
+    },
+    {
+      "id": "duke-cook-childrens-rise-star-texas",
+      "title": "Duke-Cook Children's RISE-STAR Affiliate Program",
+      "org": "Cook Children's Medical Center / Duke Clinical Research Institute",
+      "type": "internship",
+      "states": [
+        "TX"
+      ],
+      "location": "Fort Worth, TX",
+      "grades": [
+        10,
+        11,
+        12
+      ],
+      "minAge": 16,
+      "cost": "stipend",
+      "costNote": "Free to participants; students receive a stipend (amount not published)",
+      "deadline": "2027-01-04",
+      "opens": "2026-12-01",
+      "cycle": "Summer 2027",
+      "areas": [
+        "health",
+        "sci"
+      ],
+      "url": "https://dcri.org/duke-cook-childrens-rise-star-affiliate-program",
+      "description": "In-person clinical research mentorship and training (June 7 to July 9, 2027) at Cook Children's. Open to Texas high school students, including homeschoolers, who are 16+ on day one. Needs transcript, two non-relative recommendations and a personal statement.",
+      "recurring": true,
+      "lastVerified": "2026-12-28",
+      "evidenceUrl": "https://dcri.org/duke-cook-childrens-rise-star-affiliate-program",
+      "status": "open",
+      "source": "web-research"
+    },
+    {
+      "id": "uthealth-mcgovern-impact-program",
+      "title": "UTHealth McGovern IMPACT Program",
+      "org": "McGovern Medical School at UTHealth Houston",
+      "type": "summer-program",
+      "states": [
+        "TX"
+      ],
+      "location": "Houston, TX",
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "cost": "fee",
+      "costNote": "$1,200 covers meals, health certifications, simulations, mentor and scrub set. Financial aid is not stated on the program page; ask the program office.",
+      "deadline": null,
+      "deadlineNote": "Application dates not stated on the program details page; see the Application Information page.",
+      "cycle": "Summer 2027",
+      "areas": [
+        "health"
+      ],
+      "url": "https://med.uth.edu/professionalism/our-curricula/pathway-programs/impact-program-new/program-details/",
+      "description": "One-week, full-day (June 7-11, 2027) medical school pathway program for students entering grades 9-12 with an interest in healthcare. Includes simulations, specialty sessions and a mentor. No minimum GPA.",
+      "recurring": true,
+      "lastVerified": "2026-12-28",
+      "evidenceUrl": "https://med.uth.edu/professionalism/our-curricula/pathway-programs/impact-program-new/program-details/",
+      "source": "web-research"
     }
   ],
   "targetSuggestions": [
@@ -353,6 +415,24 @@
       "url": "https://nanotech.utdallas.edu/for-students/nanoexplorers",
       "kind": "research",
       "note": "Paid ($5,000) 8-week research program, 2026 closed; watch for 2027 round"
+    },
+    {
+      "org": "UTHealth McGovern Medical School",
+      "url": "https://med.uth.edu/professionalism/our-curricula/pathway-programs/impact-program-new/program-details/",
+      "kind": "research",
+      "note": "IMPACT pathway program; check yearly"
+    },
+    {
+      "org": "UT Health San Antonio Outreach",
+      "url": "https://outreach.uthscsa.edu/programs/high-school/",
+      "kind": "research",
+      "note": "Index of high school research programs (VBRA, BEAT, NISD mentorship)"
+    },
+    {
+      "org": "Cook Children's / Duke RISE-STAR",
+      "url": "https://dcri.org/duke-cook-childrens-rise-star-affiliate-program",
+      "kind": "research",
+      "note": "Paid clinical research program for Texas students"
     }
   ]
 }
