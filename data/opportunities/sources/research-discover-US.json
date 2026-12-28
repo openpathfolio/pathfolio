@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-28",
   "scope": "US",
   "job": "discover",
-  "topic": "stem (Engineering, computing, math & physical sciences)",
+  "topic": "health (Health, medicine, life sciences & psychology)",
   "updates": [],
   "additions": [
     {
@@ -454,6 +454,71 @@
       "evidenceUrl": "https://math.mit.edu/research/highschool/primes/apply.php",
       "status": "upcoming",
       "source": "web-research"
+    },
+    {
+      "id": "usabo-usa-biolympiad",
+      "title": "USA Biology Olympiad (USABO)",
+      "org": "Center for Excellence in Education",
+      "type": "competition",
+      "states": [
+        "US"
+      ],
+      "location": "Online, then residential finals",
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "cost": "fee",
+      "costNote": "Schools pay a $125 registration fee; ask the school or the organizers about fee help.",
+      "deadline": null,
+      "cycle": "2027",
+      "deadlineNote": "2027 registration is closed; 2028 registration opens August 2, 2027.",
+      "areas": [
+        "sci",
+        "health"
+      ],
+      "url": "https://www.usabo-trc.org",
+      "description": "National biology competition run in two online exam rounds. Twenty finalists are invited to a residential training program, and top performers can represent the U.S. at the International Biology Olympiad.",
+      "recurring": true,
+      "lastVerified": "2026-12-28",
+      "evidenceUrl": "https://www.usabo-trc.org",
+      "status": "closed",
+      "source": "web-research"
+    },
+    {
+      "id": "doe-national-science-bowl",
+      "title": "DOE National Science Bowl (High School)",
+      "org": "U.S. Department of Energy Office of Science",
+      "type": "competition",
+      "states": [
+        "US"
+      ],
+      "location": "Regional events, then national finals",
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "cost": "free",
+      "costNote": "No registration fee is listed for the nationwide virtual regional; check your regional event.",
+      "deadline": null,
+      "cycle": "2027",
+      "deadlineNote": "Registration closes 3 weeks before each regional. Team 1 deadline for the nationwide virtual regional was November 23, 2026; that event is February 27, 2027.",
+      "areas": [
+        "sci",
+        "health",
+        "eng"
+      ],
+      "url": "https://science.osti.gov/wdts/nsb/regional-competitions",
+      "description": "Team quiz competition on science and math, including biology. School teams enter through a coach at a regional event; winners advance to the national finals.",
+      "recurring": true,
+      "lastVerified": "2026-12-28",
+      "evidenceUrl": "https://science.osti.gov/wdts/nsb/Regional-Competitions/High-School-Regionals/Nationwide-High-School-Regional-Science-Bowl",
+      "status": "upcoming",
+      "source": "web-research"
     }
   ],
   "targetSuggestions": [
@@ -528,6 +593,18 @@
       "url": "https://math.mit.edu/research/highschool/primes/",
       "kind": "research",
       "note": "Free math research program."
+    },
+    {
+      "org": "CEE USA Biolympiad",
+      "url": "https://www.usabo-trc.org",
+      "kind": "competition",
+      "note": "Annual national biology olympiad; registration opens each August."
+    },
+    {
+      "org": "DOE National Science Bowl",
+      "url": "https://science.osti.gov/wdts/nsb/regional-competitions",
+      "kind": "competition",
+      "note": "Regional registration opens each October."
     }
   ]
 }

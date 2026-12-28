@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-28",
   "scope": "TX",
   "job": "verify",
   "updates": [
@@ -45,9 +45,10 @@
       "deadline": "2027-01-22",
       "cycle": "Summer 2027",
       "status": "open",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "evidenceUrl": "https://www.utsouthwestern.edu/education/programs/stars/programs/summer-research-opportunities.html",
-      "deadlineNote": "Applications open Nov 16, 2026 and close Jan 22, 2027"
+      "deadlineNote": "Applications open Nov 16, 2026 and close Jan 22, 2027; must be 16 by June 1 and a high school junior; no prior research experience; stipend paid (amount not stated)",
+      "minAge": 16
     },
     {
       "id": "texas-aerospace-scholars-junior",
@@ -64,22 +65,43 @@
       "opens": "2027-01-20",
       "cycle": "Summer 2027",
       "status": "upcoming",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-28",
       "evidenceUrl": "https://fri.cns.utexas.edu/community-outreach/high-school-research-academy",
       "cost": "fee",
-      "deadlineNote": "Application opens Jan 20, 2027 (page also says mid-January); deadline listed only as March 2027, no day given. Program June 7 - July 14, 2027",
-      "costNote": "$4,500 tuition (Summer 2027), due only after a placement is accepted"
+      "deadlineNote": "2027 applications open Jan 20, 2027 (page also says mid-January); deadline is in March 2027, day not published; program June 7 to July 14, 2027",
+      "costNote": "Tuition $4,500, due only after placement is accepted; limited need-based scholarships (free tuition plus stipend)",
+      "minAge": 15
     }
   ],
   "additions": [],
   "skipped": [
     {
       "id": "tamu-viz-summer-camp",
-      "reason": "outside stem topic; not re-checked this run"
+      "reason": "Outside this run topic (health); not re-checked, earlier lastVerified retained"
     },
     {
       "id": "txdot-aviation-art-contest",
-      "reason": "outside stem topic; not re-checked this run"
+      "reason": "Outside this run topic (health); not re-checked, earlier lastVerified retained"
+    },
+    {
+      "id": "eaa-chapter-35-air-academy-scholarship",
+      "reason": "Outside this run topic (health); not re-checked, earlier lastVerified retained"
+    },
+    {
+      "id": "txsef",
+      "reason": "Outside this run topic (health); not re-checked, earlier lastVerified retained"
+    },
+    {
+      "id": "texas-aerospace-scholars-junior",
+      "reason": "Outside this run topic (health); not re-checked, earlier lastVerified retained"
+    },
+    {
+      "id": "ut-austin-longhorn-engineering-summer-camp",
+      "reason": "Outside this run topic (health); not re-checked, earlier lastVerified retained"
+    },
+    {
+      "id": "ttu-explore-engineering-camp",
+      "reason": "Outside this run topic (health); not re-checked, earlier lastVerified retained"
     }
   ]
 }

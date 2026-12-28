@@ -139,7 +139,7 @@ const OPPORTUNITIES = [
   "cost": "varies",
   "costNote": "Check the official site for cost and financial aid",
   "deadline": null,
-  "deadlineNote": "Usually around March 1 (community-reported); confirm on the official site",
+  "deadlineNote": "2026 deadline was Mar 25, 2026; 2027 dates not yet announced",
   "areas": [
    "cs",
    "health"
@@ -147,8 +147,11 @@ const OPPORTUNITIES = [
   "url": "https://ai4all.ucsf.edu/apply.html",
   "description": "Summer program introducing artificial intelligence applied to biology and medicine.",
   "recurring": true,
-  "lastVerified": null,
-  "source": "curated"
+  "lastVerified": "2026-12-28",
+  "source": "curated",
+  "cycle": "2026-27",
+  "status": "upcoming",
+  "evidenceUrl": "https://ai4all.ucsf.edu/apply.html"
  },
  {
   "id": "clark-scholars",
@@ -690,6 +693,71 @@ const OPPORTUNITIES = [
   "cycle": "2026-27",
   "status": "unknown",
   "evidenceUrl": "https://www.uscyberpatriot.org/competition-schedule/"
+ },
+ {
+  "id": "doe-national-science-bowl",
+  "title": "DOE National Science Bowl (High School)",
+  "org": "U.S. Department of Energy Office of Science",
+  "type": "competition",
+  "states": [
+   "US"
+  ],
+  "location": "Regional events, then national finals",
+  "grades": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "cost": "free",
+  "costNote": "No registration fee is listed for the nationwide virtual regional; check your regional event.",
+  "deadline": null,
+  "cycle": "2027",
+  "deadlineNote": "Registration closes 3 weeks before each regional. Team 1 deadline for the nationwide virtual regional was November 23, 2026; that event is February 27, 2027.",
+  "areas": [
+   "sci",
+   "health",
+   "eng"
+  ],
+  "url": "https://science.osti.gov/wdts/nsb/regional-competitions",
+  "description": "Team quiz competition on science and math, including biology. School teams enter through a coach at a regional event; winners advance to the national finals.",
+  "recurring": true,
+  "lastVerified": "2026-12-28",
+  "evidenceUrl": "https://science.osti.gov/wdts/nsb/Regional-Competitions/High-School-Regionals/Nationwide-High-School-Regional-Science-Bowl",
+  "status": "upcoming",
+  "source": "web-research"
+ },
+ {
+  "id": "duke-cook-childrens-rise-star-texas",
+  "title": "Duke-Cook Children's RISE-STAR Affiliate Program",
+  "org": "Cook Children's Medical Center / Duke Clinical Research Institute",
+  "type": "internship",
+  "states": [
+   "TX"
+  ],
+  "location": "Fort Worth, TX",
+  "grades": [
+   10,
+   11,
+   12
+  ],
+  "minAge": 16,
+  "cost": "stipend",
+  "costNote": "Free to participants; students receive a stipend (amount not published)",
+  "deadline": "2027-01-04",
+  "opens": "2026-12-01",
+  "cycle": "Summer 2027",
+  "areas": [
+   "health",
+   "sci"
+  ],
+  "url": "https://dcri.org/duke-cook-childrens-rise-star-affiliate-program",
+  "description": "In-person clinical research mentorship and training (June 7 to July 9, 2027) at Cook Children's. Open to Texas high school students, including homeschoolers, who are 16+ on day one. Needs transcript, two non-relative recommendations and a personal statement.",
+  "recurring": true,
+  "lastVerified": "2026-12-28",
+  "evidenceUrl": "https://dcri.org/duke-cook-childrens-rise-star-affiliate-program",
+  "status": "open",
+  "source": "web-research"
  },
  {
   "id": "eaa-chapter-35-air-academy-scholarship",
@@ -1298,9 +1366,9 @@ const OPPORTUNITIES = [
   ],
   "minAge": 15,
   "cost": "fee",
-  "costNote": "$4,500 tuition (Summer 2027), due only after a placement is accepted",
+  "costNote": "Tuition $4,500, due only after placement is accepted; limited need-based scholarships (free tuition plus stipend)",
   "deadline": null,
-  "deadlineNote": "Application opens Jan 20, 2027 (page also says mid-January); deadline listed only as March 2027, no day given. Program June 7 - July 14, 2027",
+  "deadlineNote": "2027 applications open Jan 20, 2027 (page also says mid-January); deadline is in March 2027, day not published; program June 7 to July 14, 2027",
   "cycle": "Summer 2027",
   "areas": [
    "sci",
@@ -1309,7 +1377,7 @@ const OPPORTUNITIES = [
   "url": "https://fri.cns.utexas.edu/community-outreach/high-school-research-academy",
   "description": "Five-week in-person research placement in a UT Austin lab, June 7 to July 14, 2027, earning UT course credit. Texas residents prioritized; applicants must be 15 by June 1, 2027. Housing and transport not provided.",
   "recurring": true,
-  "lastVerified": "2026-12-25",
+  "lastVerified": "2026-12-28",
   "evidenceUrl": "https://fri.cns.utexas.edu/community-outreach/high-school-research-academy",
   "status": "upcoming",
   "source": "web-research",
@@ -1470,7 +1538,7 @@ const OPPORTUNITIES = [
   "cost": "fee",
   "costNote": "Chapter membership dues",
   "deadline": null,
-  "deadlineNote": "Join in fall; area/state conferences in winter–spring",
+  "deadlineNote": "2027 scholarship application banner shown; no deadlines published on the home page. See hosa.org/ilc for conference dates",
   "areas": [
    "health",
    "nursing"
@@ -1478,8 +1546,10 @@ const OPPORTUNITIES = [
   "url": "https://hosa.org",
   "description": "Student organization with health-science competitions, leadership and service.",
   "recurring": true,
-  "lastVerified": null,
-  "source": "curated"
+  "lastVerified": "2026-12-28",
+  "source": "curated",
+  "status": "unknown",
+  "evidenceUrl": "https://hosa.org"
  },
  {
   "id": "hutton-junior-fisheries",
@@ -2253,8 +2323,8 @@ const OPPORTUNITIES = [
   "cost": "stipend",
   "costNote": "Paid stipend that varies by education level; NIH does not provide housing.",
   "deadline": "2027-01-26",
-  "cycle": "2027",
-  "deadlineNote": "Application closes noon ET; reference letters due Feb 2, 2027. Internship runs between May 10 and Aug 31, 2027.",
+  "cycle": "Summer 2027",
+  "deadlineNote": "Deadline noon ET; reference letters due Feb 2, 2027. Must be 18 by Sept 30, 2027 (17-year-old seniors only if living within 40 miles of an NIH campus).",
   "areas": [
    "health",
    "sci",
@@ -2263,7 +2333,7 @@ const OPPORTUNITIES = [
   "url": "https://www.training.nih.gov/programs/sip",
   "description": "Full-time, in-person summer research internship in an NIH lab. Applicants must be U.S. citizens or permanent residents who are 18 by Sept 30, 2027 and enrolled at least half-time as high school seniors; 17-year-olds living within 40 miles of an NIH campus may qualify.",
   "status": "open",
-  "lastVerified": "2026-12-21",
+  "lastVerified": "2026-12-28",
   "source": "web-research",
   "recurring": true,
   "evidenceUrl": "https://www.training.nih.gov/programs/sip"
@@ -3267,7 +3337,7 @@ const OPPORTUNITIES = [
   "minAge": null,
   "cost": "stipend",
   "costNote": "Stipend",
-  "deadline": null,
+  "deadline": "2027-02-12",
   "deadlineNote": "Usually around February 14 (community-reported); confirm on the official site",
   "areas": [
    "health",
@@ -3276,8 +3346,11 @@ const OPPORTUNITIES = [
   "url": "https://summerstudents.ucsf.edu/",
   "description": "Summer biomedical research at UCSF with mentorship, with a focus on students from underrepresented backgrounds.",
   "recurring": true,
-  "lastVerified": null,
-  "source": "curated"
+  "lastVerified": "2026-12-28",
+  "source": "curated",
+  "cycle": "Summer 2027",
+  "status": "open",
+  "evidenceUrl": "https://summerstudents.ucsf.edu/"
  },
  {
   "id": "georgetown-lombardi-summer-volunteer",
@@ -3644,6 +3717,38 @@ const OPPORTUNITIES = [
   "source": "curated"
  },
  {
+  "id": "usabo-usa-biolympiad",
+  "title": "USA Biology Olympiad (USABO)",
+  "org": "Center for Excellence in Education",
+  "type": "competition",
+  "states": [
+   "US"
+  ],
+  "location": "Online, then residential finals",
+  "grades": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "cost": "fee",
+  "costNote": "Schools pay a $125 registration fee; ask the school or the organizers about fee help.",
+  "deadline": null,
+  "cycle": "2027",
+  "deadlineNote": "2027 registration is closed; 2028 registration opens August 2, 2027.",
+  "areas": [
+   "sci",
+   "health"
+  ],
+  "url": "https://www.usabo-trc.org",
+  "description": "National biology competition run in two online exam rounds. Twenty finalists are invited to a residential training program, and top performers can represent the U.S. at the International Biology Olympiad.",
+  "recurring": true,
+  "lastVerified": "2026-12-28",
+  "evidenceUrl": "https://www.usabo-trc.org",
+  "status": "closed",
+  "source": "web-research"
+ },
+ {
   "id": "usaco",
   "title": "USA Computing Olympiad (USACO)",
   "org": "USACO",
@@ -3700,11 +3805,41 @@ const OPPORTUNITIES = [
   "url": "https://www.utsouthwestern.edu/education/programs/stars/programs/summer-research-opportunities.html",
   "description": "Eight-week, non-residential biomedical research program in a UT Southwestern lab with a faculty host. For North Texas juniors, 16+ by June 1, with no prior research experience. Students present results at the end.",
   "recurring": true,
-  "lastVerified": "2026-12-21",
+  "lastVerified": "2026-12-28",
   "evidenceUrl": "https://www.utsouthwestern.edu/education/programs/stars/programs/summer-research-opportunities.html",
   "status": "open",
   "source": "web-research",
-  "deadlineNote": "Applications open Nov 16, 2026 and close Jan 22, 2027"
+  "deadlineNote": "Applications open Nov 16, 2026 and close Jan 22, 2027; must be 16 by June 1 and a high school junior; no prior research experience; stipend paid (amount not stated)"
+ },
+ {
+  "id": "uthealth-mcgovern-impact-program",
+  "title": "UTHealth McGovern IMPACT Program",
+  "org": "McGovern Medical School at UTHealth Houston",
+  "type": "summer-program",
+  "states": [
+   "TX"
+  ],
+  "location": "Houston, TX",
+  "grades": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "cost": "fee",
+  "costNote": "$1,200 covers meals, health certifications, simulations, mentor and scrub set. Financial aid is not stated on the program page; ask the program office.",
+  "deadline": null,
+  "deadlineNote": "Application dates not stated on the program details page; see the Application Information page.",
+  "cycle": "Summer 2027",
+  "areas": [
+   "health"
+  ],
+  "url": "https://med.uth.edu/professionalism/our-curricula/pathway-programs/impact-program-new/program-details/",
+  "description": "One-week, full-day (June 7-11, 2027) medical school pathway program for students entering grades 9-12 with an interest in healthcare. Includes simulations, specialty sessions and a mentor. No minimum GPA.",
+  "recurring": true,
+  "lastVerified": "2026-12-28",
+  "evidenceUrl": "https://med.uth.edu/professionalism/our-curricula/pathway-programs/impact-program-new/program-details/",
+  "source": "web-research"
  },
  {
   "id": "vahlen-stem-academy",
